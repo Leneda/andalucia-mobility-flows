@@ -1,0 +1,546 @@
+openapi: 3.1.0
+info:
+  # Do not change the title, if the title changes, the import paths will be broken
+  title: Api
+  version: 0.1.0
+  description: API de Movilidad Intermunicipal de Andalucía (MITMA + DERA)
+servers:
+  - url: /api
+    description: Base API path
+tags:
+  - name: health
+    description: Health operations
+  - name: mobility
+    description: Análisis de movilidad intermunicipal MITMA y cartografía DERA
+paths:
+  /healthz:
+    get:
+      operationId: healthCheck
+      tags: [health]
+      summary: Health check
+      description: Returns server health status
+      responses:
+        "200":
+          description: Healthy
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/HealthStatus"
+  /mobility/summary:
+    get:
+      operationId: getMobilitySummary
+      tags: [mobility]
+      summary: Resumen KPI de movilidad por provincia y tipo de día
+      parameters:
+        - name: province
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [sevilla, malaga]
+            default: sevilla
+        - name: dayType
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [laborable, festivo]
+            default: laborable
+        - name: threshold
+          in: query
+          required: false
+          schema:
+            type: number
+            default: 40
+            minimum: 15
+            maximum: 80
+      responses:
+        "200":
+          description: KPIs agregados de movilidad
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/MobilitySummary"
+  /mobility/flows:
+    get:
+      operationId: getMobilityFlows
+      tags: [mobility]
+      summary: Ranking Top N de flujos origen-destino entre municipios
+      parameters:
+        - name: province
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [sevilla, malaga]
+            default: sevilla
+        - name: dayType
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [laborable, festivo]
+            default: laborable
+        - name: topN
+          in: query
+          required: false
+          schema:
+            type: integer
+            default: 10
+            minimum: 5
+            maximum: 25
+      responses:
+        "200":
+          description: Flujos principales entre municipios
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/FlowsResponse"
+  /mobility/dormitory-towns:
+    get:
+      operationId: getDormitoryTowns
+      tags: [mobility]
+      summary: Detección de pueblos dormitorio y métricas municipales con geometría DERA
+      parameters:
+        - name: province
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [sevilla, malaga]
+            default: sevilla
+        - name: dayType
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [laborable, festivo]
+            default: laborable
+        - name: threshold
+          in: query
+          required: false
+          schema:
+            type: number
+            default: 40
+            minimum: 15
+            maximum: 80
+        - name: topN
+          in: query
+          required: false
+          schema:
+            type: integer
+            default: 15
+            minimum: 5
+            maximum: 30
+      responses:
+        "200":
+          description: Municipios clasificados según dependencia de la capital y umbral configurable
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DormitoryTownsResponse"
+  /mobility/comparison:
+    get:
+      operationId: getDayComparison
+      tags: [mobility]
+      summary: Comparativa de movilidad entre días laborables y festivos
+      parameters:
+        - name: province
+          in: query
+          required: false
+          schema:
+            type: string
+            enum: [sevilla, malaga]
+            default: sevilla
+      responses:
+        "200":
+          description: Perfil horario, comparativa por comarca y distribución de distancias
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/DayComparisonResponse"
+  /mobility/pipeline-info:
+    get:
+      operationId: getPipelineInfo
+      tags: [mobility]
+      summary: Estado y metadatos del pipeline Python MITMA + DERA
+      responses:
+        "200":
+          description: Información técnica del pipeline ETL en Python
+          content:
+            application/json:
+              schema:
+                $ref: "#/components/schemas/PipelineInfo"
+components:
+  schemas:
+    HealthStatus:
+      type: object
+      properties:
+        status:
+          type: string
+      required:
+        - status
+    MobilitySummary:
+      type: object
+      required:
+        - province
+        - provinceName
+        - capitalName
+        - dayType
+        - threshold
+        - totalTrips
+        - interMunicipalTrips
+        - capitalInboundTrips
+        - capitalOutboundTrips
+        - dormitoryCount
+        - totalMunicipalities
+        - avgDistanceKm
+        - peakHour
+        - laborableVsFestivoDeltaPct
+        - topOriginName
+        - topOriginTrips
+        - pipelineLastRun
+        - dataSource
+      properties:
+        province:
+          type: string
+          enum: [sevilla, malaga]
+        provinceName:
+          type: string
+        capitalName:
+          type: string
+        dayType:
+          type: string
+          enum: [laborable, festivo]
+        threshold:
+          type: number
+        totalTrips:
+          type: integer
+        interMunicipalTrips:
+          type: integer
+        capitalInboundTrips:
+          type: integer
+        capitalOutboundTrips:
+          type: integer
+        dormitoryCount:
+          type: integer
+        totalMunicipalities:
+          type: integer
+        avgDistanceKm:
+          type: number
+        peakHour:
+          type: string
+        laborableVsFestivoDeltaPct:
+          type: number
+        topOriginName:
+          type: string
+        topOriginTrips:
+          type: integer
+        pipelineLastRun:
+          type: string
+        dataSource:
+          type: string
+    MobilityFlow:
+      type: object
+      required:
+        - id
+        - originCode
+        - originName
+        - originLat
+        - originLng
+        - destCode
+        - destName
+        - destLat
+        - destLng
+        - trips
+        - tripsLaborable
+        - tripsFestivo
+        - deltaPct
+        - distanceKm
+        - isToCapital
+        - comarca
+      properties:
+        id:
+          type: string
+        originCode:
+          type: string
+        originName:
+          type: string
+        originLat:
+          type: number
+        originLng:
+          type: number
+        destCode:
+          type: string
+        destName:
+          type: string
+        destLat:
+          type: number
+        destLng:
+          type: number
+        trips:
+          type: integer
+        tripsLaborable:
+          type: integer
+        tripsFestivo:
+          type: integer
+        deltaPct:
+          type: number
+        distanceKm:
+          type: number
+        isToCapital:
+          type: boolean
+        comarca:
+          type: string
+    FlowsResponse:
+      type: object
+      required:
+        - province
+        - dayType
+        - topN
+        - totalFlows
+        - flows
+      properties:
+        province:
+          type: string
+          enum: [sevilla, malaga]
+        dayType:
+          type: string
+          enum: [laborable, festivo]
+        topN:
+          type: integer
+        totalFlows:
+          type: integer
+        flows:
+          type: array
+          items:
+            $ref: "#/components/schemas/MobilityFlow"
+    CoordPair:
+      type: array
+      items:
+        type: number
+      minItems: 2
+      maxItems: 2
+    MunicipalityMobility:
+      type: object
+      required:
+        - ineCode
+        - name
+        - comarca
+        - province
+        - lat
+        - lng
+        - population
+        - outboundTrips
+        - inboundTrips
+        - tripsToCapital
+        - capitalDependencyPct
+        - netOutflowRatio
+        - dormitoryScore
+        - isDormitory
+        - isCapital
+        - laborableOutbound
+        - festivoOutbound
+        - workdayIndex
+        - avgDistanceKm
+        - boundaryCoords
+      properties:
+        ineCode:
+          type: string
+        name:
+          type: string
+        comarca:
+          type: string
+        province:
+          type: string
+        lat:
+          type: number
+        lng:
+          type: number
+        population:
+          type: integer
+        outboundTrips:
+          type: integer
+        inboundTrips:
+          type: integer
+        tripsToCapital:
+          type: integer
+        capitalDependencyPct:
+          type: number
+        netOutflowRatio:
+          type: number
+        dormitoryScore:
+          type: number
+        isDormitory:
+          type: boolean
+        isCapital:
+          type: boolean
+        laborableOutbound:
+          type: integer
+        festivoOutbound:
+          type: integer
+        workdayIndex:
+          type: number
+        avgDistanceKm:
+          type: number
+        boundaryCoords:
+          type: array
+          items:
+            $ref: "#/components/schemas/CoordPair"
+    DormitoryTownsResponse:
+      type: object
+      required:
+        - province
+        - dayType
+        - threshold
+        - dormitoryCount
+        - totalEvaluated
+        - municipalities
+      properties:
+        province:
+          type: string
+          enum: [sevilla, malaga]
+        dayType:
+          type: string
+          enum: [laborable, festivo]
+        threshold:
+          type: number
+        dormitoryCount:
+          type: integer
+        totalEvaluated:
+          type: integer
+        municipalities:
+          type: array
+          items:
+            $ref: "#/components/schemas/MunicipalityMobility"
+    HourlyComparisonPoint:
+      type: object
+      required:
+        - hour
+        - laborableTrips
+        - festivoTrips
+        - capitalInboundLaborable
+        - capitalInboundFestivo
+      properties:
+        hour:
+          type: string
+        laborableTrips:
+          type: integer
+        festivoTrips:
+          type: integer
+        capitalInboundLaborable:
+          type: integer
+        capitalInboundFestivo:
+          type: integer
+    ComarcaComparisonItem:
+      type: object
+      required:
+        - comarca
+        - laborableTrips
+        - festivoTrips
+        - deltaPct
+        - dormitoryCount
+      properties:
+        comarca:
+          type: string
+        laborableTrips:
+          type: integer
+        festivoTrips:
+          type: integer
+        deltaPct:
+          type: number
+        dormitoryCount:
+          type: integer
+    DistanceBucket:
+      type: object
+      required:
+        - bucket
+        - laborableTrips
+        - festivoTrips
+      properties:
+        bucket:
+          type: string
+        laborableTrips:
+          type: integer
+        festivoTrips:
+          type: integer
+    DayComparisonResponse:
+      type: object
+      required:
+        - province
+        - provinceName
+        - hourlyProfile
+        - comarcaComparison
+        - distanceDistribution
+      properties:
+        province:
+          type: string
+          enum: [sevilla, malaga]
+        provinceName:
+          type: string
+        hourlyProfile:
+          type: array
+          items:
+            $ref: "#/components/schemas/HourlyComparisonPoint"
+        comarcaComparison:
+          type: array
+          items:
+            $ref: "#/components/schemas/ComarcaComparisonItem"
+        distanceDistribution:
+          type: array
+          items:
+            $ref: "#/components/schemas/DistanceBucket"
+    PipelineStep:
+      type: object
+      required:
+        - id
+        - name
+        - tool
+        - status
+        - records
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        tool:
+          type: string
+        status:
+          type: string
+        records:
+          type: integer
+    PipelineInfo:
+      type: object
+      required:
+        - pythonVersion
+        - scriptPath
+        - streamlitPath
+        - mitmaDataset
+        - deraLayer
+        - provincesCovered
+        - totalRecordsProcessed
+        - generatedAt
+        - steps
+      properties:
+        pythonVersion:
+          type: string
+        scriptPath:
+          type: string
+        streamlitPath:
+          type: string
+        mitmaDataset:
+          type: string
+        deraLayer:
+          type: string
+        provincesCovered:
+          type: array
+          items:
+            type: string
+        totalRecordsProcessed:
+          type: integer
+        generatedAt:
+          type: string
+        steps:
+          type: array
+          items:
+            $ref: "#/components/schemas/PipelineStep"

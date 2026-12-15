@@ -1,0 +1,3709 @@
+{
+  "province": "sevilla",
+  "provinceName": "Sevilla",
+  "capitalCode": "41091",
+  "capitalName": "Sevilla",
+  "generatedAt": "2026-12-15T10:53:00.784884+00:00",
+  "dataSource": "MITMA Estudio de Movilidad con Big Data (v2) + Cartografía DERA (IECA Andalucía)",
+  "totalMunicipalities": 24,
+  "totalFlows": 115,
+  "flows": [
+    {
+      "id": "41038-41091",
+      "originCode": "41038",
+      "originName": "Dos Hermanas",
+      "originLat": 37.2829,
+      "originLng": -5.9209,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 52924,
+      "tripsFestivo": 23329,
+      "deltaPct": -55.9,
+      "distanceKm": 13.1,
+      "isToCapital": true,
+      "comarca": "Comarca Metropolitana"
+    },
+    {
+      "id": "41059-41091",
+      "originCode": "41059",
+      "originName": "Mairena del Aljarafe",
+      "originLat": 37.3444,
+      "originLng": -6.0652,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 26119,
+      "tripsFestivo": 10719,
+      "deltaPct": -59.0,
+      "distanceKm": 8.7,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41091-41038",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41038",
+      "destName": "Dos Hermanas",
+      "destLat": 37.2829,
+      "destLng": -5.9209,
+      "tripsLaborable": 25594,
+      "tripsFestivo": 17517,
+      "deltaPct": -31.6,
+      "distanceKm": 13.1,
+      "isToCapital": false,
+      "comarca": "Comarca Metropolitana"
+    },
+    {
+      "id": "41004-41091",
+      "originCode": "41004",
+      "originName": "Alcalá de Guadaíra",
+      "originLat": 37.3422,
+      "originLng": -5.8403,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 24024,
+      "tripsFestivo": 10955,
+      "deltaPct": -54.4,
+      "distanceKm": 13.8,
+      "isToCapital": true,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41038-41004",
+      "originCode": "41038",
+      "originName": "Dos Hermanas",
+      "originLat": 37.2829,
+      "originLng": -5.9209,
+      "destCode": "41004",
+      "destName": "Alcalá de Guadaíra",
+      "destLat": 37.3422,
+      "destLng": -5.8403,
+      "tripsLaborable": 20792,
+      "tripsFestivo": 15742,
+      "deltaPct": -24.3,
+      "distanceKm": 9.7,
+      "isToCapital": false,
+      "comarca": "Comarca Metropolitana"
+    },
+    {
+      "id": "41021-41091",
+      "originCode": "41021",
+      "originName": "Camas",
+      "originLat": 37.4021,
+      "originLng": -6.0332,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 17435,
+      "tripsFestivo": 7420,
+      "deltaPct": -57.4,
+      "distanceKm": 4.5,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41081-41091",
+      "originCode": "41081",
+      "originName": "La Rinconada",
+      "originLat": 37.4876,
+      "originLng": -5.9794,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 17394,
+      "tripsFestivo": 7535,
+      "deltaPct": -56.7,
+      "distanceKm": 11.0,
+      "isToCapital": true,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41093-41091",
+      "originCode": "41093",
+      "originName": "Tomares",
+      "originLat": 37.3728,
+      "originLng": -6.0462,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 16523,
+      "tripsFestivo": 6655,
+      "deltaPct": -59.7,
+      "distanceKm": 5.7,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41091-41004",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41004",
+      "destName": "Alcalá de Guadaíra",
+      "destLat": 37.3422,
+      "destLng": -5.8403,
+      "tripsLaborable": 14616,
+      "tripsFestivo": 10348,
+      "deltaPct": -29.2,
+      "distanceKm": 13.8,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41086-41091",
+      "originCode": "41086",
+      "originName": "San Juan de Aznalfarache",
+      "originLat": 37.3596,
+      "originLng": -6.0329,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 13402,
+      "tripsFestivo": 5602,
+      "deltaPct": -58.2,
+      "distanceKm": 5.4,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41004-41058",
+      "originCode": "41004",
+      "originName": "Alcalá de Guadaíra",
+      "originLat": 37.3422,
+      "originLng": -5.8403,
+      "destCode": "41058",
+      "destName": "Mairena del Alcor",
+      "destLat": 37.3742,
+      "destLng": -5.7478,
+      "tripsLaborable": 12502,
+      "tripsFestivo": 9231,
+      "deltaPct": -26.2,
+      "distanceKm": 8.9,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41038-41034",
+      "originCode": "41038",
+      "originName": "Dos Hermanas",
+      "originLat": 37.2829,
+      "originLng": -5.9209,
+      "destCode": "41034",
+      "destName": "Coria del Río",
+      "destLat": 37.2877,
+      "destLng": -6.0537,
+      "tripsLaborable": 12475,
+      "tripsFestivo": 9446,
+      "deltaPct": -24.3,
+      "distanceKm": 11.8,
+      "isToCapital": false,
+      "comarca": "Comarca Metropolitana"
+    },
+    {
+      "id": "41017-41091",
+      "originCode": "41017",
+      "originName": "Bormujos",
+      "originLat": 37.3739,
+      "originLng": -6.0715,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 11809,
+      "tripsFestivo": 5205,
+      "deltaPct": -55.9,
+      "distanceKm": 7.9,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41091-41059",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41059",
+      "destName": "Mairena del Aljarafe",
+      "destLat": 37.3444,
+      "destLng": -6.0652,
+      "tripsLaborable": 11001,
+      "tripsFestivo": 7010,
+      "deltaPct": -36.3,
+      "distanceKm": 8.7,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41034-41091",
+      "originCode": "41034",
+      "originName": "Coria del Río",
+      "originLat": 37.2877,
+      "originLng": -6.0537,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 10119,
+      "tripsFestivo": 4768,
+      "deltaPct": -52.9,
+      "distanceKm": 12.8,
+      "isToCapital": true,
+      "comarca": "Comarca Metropolitana"
+    },
+    {
+      "id": "41029-41091",
+      "originCode": "41029",
+      "originName": "Castilleja de la Cuesta",
+      "originLat": 37.3863,
+      "originLng": -6.0518,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 10068,
+      "tripsFestivo": 4361,
+      "deltaPct": -56.7,
+      "distanceKm": 6.0,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41091-41021",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41021",
+      "destName": "Camas",
+      "destLat": 37.4021,
+      "destLng": -6.0332,
+      "tripsLaborable": 8704,
+      "tripsFestivo": 5752,
+      "deltaPct": -33.9,
+      "distanceKm": 4.5,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41095-41091",
+      "originCode": "41095",
+      "originName": "Utrera",
+      "originLat": 37.1856,
+      "originLng": -5.781,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 8440,
+      "tripsFestivo": 4426,
+      "deltaPct": -47.6,
+      "distanceKm": 28.9,
+      "isToCapital": true,
+      "comarca": "Campiña de Sevilla"
+    },
+    {
+      "id": "41038-41070",
+      "originCode": "41038",
+      "originName": "Dos Hermanas",
+      "originLat": 37.2829,
+      "originLng": -5.9209,
+      "destCode": "41070",
+      "destName": "Palomares del Río",
+      "destLat": 37.3227,
+      "destLng": -6.0581,
+      "tripsLaborable": 8317,
+      "tripsFestivo": 6297,
+      "deltaPct": -24.3,
+      "distanceKm": 12.9,
+      "isToCapital": false,
+      "comarca": "Comarca Metropolitana"
+    },
+    {
+      "id": "41095-41069",
+      "originCode": "41095",
+      "originName": "Utrera",
+      "originLat": 37.1856,
+      "originLng": -5.781,
+      "destCode": "41069",
+      "destName": "Los Palacios y Villafranca",
+      "destLat": 37.1607,
+      "destLng": -5.9242,
+      "tripsLaborable": 8192,
+      "tripsFestivo": 6352,
+      "deltaPct": -22.5,
+      "distanceKm": 13.0,
+      "isToCapital": false,
+      "comarca": "Campiña de Sevilla"
+    },
+    {
+      "id": "41007-41091",
+      "originCode": "41007",
+      "originName": "La Algaba",
+      "originLat": 37.4616,
+      "originLng": -6.0137,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 8116,
+      "tripsFestivo": 3454,
+      "deltaPct": -57.4,
+      "distanceKm": 8.5,
+      "isToCapital": true,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41091-41081",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41081",
+      "destName": "La Rinconada",
+      "destLat": 37.4876,
+      "destLng": -5.9794,
+      "tripsLaborable": 7869,
+      "tripsFestivo": 5293,
+      "deltaPct": -32.7,
+      "distanceKm": 11.0,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41040-41091",
+      "originCode": "41040",
+      "originName": "Espartinas",
+      "originLat": 37.3812,
+      "originLng": -6.1257,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 7765,
+      "tripsFestivo": 3246,
+      "deltaPct": -58.2,
+      "distanceKm": 12.5,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41047-41091",
+      "originCode": "41047",
+      "originName": "Gines",
+      "originLat": 37.3879,
+      "originLng": -6.0778,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 7609,
+      "tripsFestivo": 3238,
+      "deltaPct": -57.4,
+      "distanceKm": 8.2,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41004-41038",
+      "originCode": "41004",
+      "originName": "Alcalá de Guadaíra",
+      "originLat": 37.3422,
+      "originLng": -5.8403,
+      "destCode": "41038",
+      "destName": "Dos Hermanas",
+      "destLat": 37.2829,
+      "destLng": -5.9209,
+      "tripsLaborable": 7501,
+      "tripsFestivo": 5539,
+      "deltaPct": -26.2,
+      "distanceKm": 9.7,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41069-41091",
+      "originCode": "41069",
+      "originName": "Los Palacios y Villafranca",
+      "originLat": 37.1607,
+      "originLng": -5.9242,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 7446,
+      "tripsFestivo": 3791,
+      "deltaPct": -49.1,
+      "distanceKm": 26.0,
+      "isToCapital": true,
+      "comarca": "Bajo Guadalquivir"
+    },
+    {
+      "id": "41091-41093",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41093",
+      "destName": "Tomares",
+      "destLat": 37.3728,
+      "destLng": -6.0462,
+      "tripsLaborable": 6702,
+      "tripsFestivo": 4191,
+      "deltaPct": -37.5,
+      "distanceKm": 5.7,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41058-41091",
+      "originCode": "41058",
+      "originName": "Mairena del Alcor",
+      "originLat": 37.3742,
+      "originLng": -5.7478,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 6622,
+      "tripsFestivo": 3120,
+      "deltaPct": -52.9,
+      "distanceKm": 21.0,
+      "isToCapital": true,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41059-41070",
+      "originCode": "41059",
+      "originName": "Mairena del Aljarafe",
+      "originLat": 37.3444,
+      "originLng": -6.0652,
+      "destCode": "41070",
+      "destName": "Palomares del Río",
+      "destLat": 37.3227,
+      "destLng": -6.0581,
+      "tripsLaborable": 6432,
+      "tripsFestivo": 5166,
+      "deltaPct": -19.7,
+      "distanceKm": 2.5,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41091-41086",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41086",
+      "destName": "San Juan de Aznalfarache",
+      "destLat": 37.3596,
+      "destLng": -6.0329,
+      "tripsLaborable": 6377,
+      "tripsFestivo": 4139,
+      "deltaPct": -35.1,
+      "distanceKm": 5.4,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41069-41095",
+      "originCode": "41069",
+      "originName": "Los Palacios y Villafranca",
+      "originLat": 37.1607,
+      "originLng": -5.9242,
+      "destCode": "41095",
+      "destName": "Utrera",
+      "destLat": 37.1856,
+      "destLng": -5.781,
+      "tripsLaborable": 6338,
+      "tripsFestivo": 4846,
+      "deltaPct": -23.5,
+      "distanceKm": 13.0,
+      "isToCapital": false,
+      "comarca": "Bajo Guadalquivir"
+    },
+    {
+      "id": "41091-41017",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41017",
+      "destName": "Bormujos",
+      "destLat": 37.3739,
+      "destLng": -6.0715,
+      "tripsLaborable": 5987,
+      "tripsFestivo": 4098,
+      "deltaPct": -31.6,
+      "distanceKm": 7.9,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41081-41007",
+      "originCode": "41081",
+      "originName": "La Rinconada",
+      "originLat": 37.4876,
+      "originLng": -5.9794,
+      "destCode": "41007",
+      "destName": "La Algaba",
+      "destLat": 37.4616,
+      "destLng": -6.0137,
+      "tripsLaborable": 5560,
+      "tripsFestivo": 4360,
+      "deltaPct": -21.6,
+      "distanceKm": 4.2,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41049-41091",
+      "originCode": "41049",
+      "originName": "Guillena",
+      "originLat": 37.5435,
+      "originLng": -6.0558,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 5229,
+      "tripsFestivo": 2503,
+      "deltaPct": -52.1,
+      "distanceKm": 18.3,
+      "isToCapital": true,
+      "comarca": "Vega Media"
+    },
+    {
+      "id": "41091-41095",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41095",
+      "destName": "Utrera",
+      "destLat": 37.1856,
+      "destLng": -5.781,
+      "tripsLaborable": 5201,
+      "tripsFestivo": 4235,
+      "deltaPct": -18.6,
+      "distanceKm": 28.9,
+      "isToCapital": false,
+      "comarca": "Campiña de Sevilla"
+    },
+    {
+      "id": "41091-41029",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41029",
+      "destName": "Castilleja de la Cuesta",
+      "destLat": 37.3863,
+      "destLng": -6.0518,
+      "tripsLaborable": 5183,
+      "tripsFestivo": 3486,
+      "deltaPct": -32.7,
+      "distanceKm": 6.0,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41004-41102",
+      "originCode": "41004",
+      "originName": "Alcalá de Guadaíra",
+      "originLat": 37.3422,
+      "originLng": -5.8403,
+      "destCode": "41102",
+      "destName": "El Viso del Alcor",
+      "destLat": 37.3886,
+      "destLng": -5.7186,
+      "tripsLaborable": 5001,
+      "tripsFestivo": 3692,
+      "deltaPct": -26.2,
+      "distanceKm": 11.9,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41095-41038",
+      "originCode": "41095",
+      "originName": "Utrera",
+      "originLat": 37.1856,
+      "originLng": -5.781,
+      "destCode": "41038",
+      "destName": "Dos Hermanas",
+      "destLat": 37.2829,
+      "destLng": -5.9209,
+      "tripsLaborable": 4916,
+      "tripsFestivo": 3811,
+      "deltaPct": -22.5,
+      "distanceKm": 16.4,
+      "isToCapital": false,
+      "comarca": "Campiña de Sevilla"
+    },
+    {
+      "id": "41070-41091",
+      "originCode": "41070",
+      "originName": "Palomares del Río",
+      "originLat": 37.3227,
+      "originLng": -6.0581,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 4731,
+      "tripsFestivo": 1942,
+      "deltaPct": -59.0,
+      "distanceKm": 9.8,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41034-41070",
+      "originCode": "41034",
+      "originName": "Coria del Río",
+      "originLat": 37.2877,
+      "originLng": -6.0537,
+      "destCode": "41070",
+      "destName": "Palomares del Río",
+      "destLat": 37.3227,
+      "destLng": -6.0581,
+      "tripsLaborable": 4670,
+      "tripsFestivo": 3648,
+      "deltaPct": -21.9,
+      "distanceKm": 3.9,
+      "isToCapital": false,
+      "comarca": "Comarca Metropolitana"
+    },
+    {
+      "id": "41091-41034",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41034",
+      "destName": "Coria del Río",
+      "destLat": 37.2877,
+      "destLng": -6.0537,
+      "tripsLaborable": 4657,
+      "tripsFestivo": 3407,
+      "deltaPct": -26.8,
+      "distanceKm": 12.8,
+      "isToCapital": false,
+      "comarca": "Comarca Metropolitana"
+    },
+    {
+      "id": "41024-41102",
+      "originCode": "41024",
+      "originName": "Carmona",
+      "originLat": 37.4712,
+      "originLng": -5.6461,
+      "destCode": "41102",
+      "destName": "El Viso del Alcor",
+      "destLat": 37.3886,
+      "destLng": -5.7186,
+      "tripsLaborable": 4356,
+      "tripsFestivo": 3458,
+      "deltaPct": -20.6,
+      "distanceKm": 11.2,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41024-41091",
+      "originCode": "41024",
+      "originName": "Carmona",
+      "originLat": 37.4712,
+      "originLng": -5.6461,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 4291,
+      "tripsFestivo": 2315,
+      "deltaPct": -46.0,
+      "distanceKm": 31.2,
+      "isToCapital": true,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41102-41091",
+      "originCode": "41102",
+      "originName": "El Viso del Alcor",
+      "originLat": 37.3886,
+      "originLng": -5.7186,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 4208,
+      "tripsFestivo": 2047,
+      "deltaPct": -51.4,
+      "distanceKm": 23.5,
+      "isToCapital": true,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41091-41069",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41069",
+      "destName": "Los Palacios y Villafranca",
+      "destLat": 37.1607,
+      "destLng": -5.9242,
+      "tripsLaborable": 4182,
+      "tripsFestivo": 3306,
+      "deltaPct": -20.9,
+      "distanceKm": 26.0,
+      "isToCapital": false,
+      "comarca": "Bajo Guadalquivir"
+    },
+    {
+      "id": "41016-41091",
+      "originCode": "41016",
+      "originName": "Bollullos de la Mitación",
+      "originLat": 37.3397,
+      "originLng": -6.1375,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 4114,
+      "tripsFestivo": 1876,
+      "deltaPct": -54.4,
+      "distanceKm": 14.6,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41018-41091",
+      "originCode": "41018",
+      "originName": "Brenes",
+      "originLat": 37.5504,
+      "originLng": -5.8729,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 4048,
+      "tripsFestivo": 1877,
+      "deltaPct": -53.6,
+      "distanceKm": 20.5,
+      "isToCapital": true,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41058-41102",
+      "originCode": "41058",
+      "originName": "Mairena del Alcor",
+      "originLat": 37.3742,
+      "originLng": -5.7478,
+      "destCode": "41102",
+      "destName": "El Viso del Alcor",
+      "destLat": 37.3886,
+      "destLng": -5.7186,
+      "tripsLaborable": 4047,
+      "tripsFestivo": 3002,
+      "deltaPct": -25.8,
+      "distanceKm": 3.0,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41059-41017",
+      "originCode": "41059",
+      "originName": "Mairena del Aljarafe",
+      "originLat": 37.3444,
+      "originLng": -6.0652,
+      "destCode": "41017",
+      "destName": "Bormujos",
+      "destLat": 37.3739,
+      "destLng": -6.0715,
+      "tripsLaborable": 3860,
+      "tripsFestivo": 3100,
+      "deltaPct": -19.7,
+      "distanceKm": 3.3,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41069-41038",
+      "originCode": "41069",
+      "originName": "Los Palacios y Villafranca",
+      "originLat": 37.1607,
+      "originLng": -5.9242,
+      "destCode": "41038",
+      "destName": "Dos Hermanas",
+      "destLat": 37.2829,
+      "destLng": -5.9209,
+      "tripsLaborable": 3803,
+      "tripsFestivo": 2907,
+      "deltaPct": -23.6,
+      "distanceKm": 13.6,
+      "isToCapital": false,
+      "comarca": "Bajo Guadalquivir"
+    },
+    {
+      "id": "41087-41091",
+      "originCode": "41087",
+      "originName": "Sanlúcar la Mayor",
+      "originLat": 37.3863,
+      "originLng": -6.2022,
+      "destCode": "41091",
+      "destName": "Sevilla",
+      "destLat": 37.3891,
+      "destLng": -5.9845,
+      "tripsLaborable": 3615,
+      "tripsFestivo": 1759,
+      "deltaPct": -51.3,
+      "distanceKm": 19.2,
+      "isToCapital": true,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41021-41029",
+      "originCode": "41021",
+      "originName": "Camas",
+      "originLat": 37.4021,
+      "originLng": -6.0332,
+      "destCode": "41029",
+      "destName": "Castilleja de la Cuesta",
+      "destLat": 37.3863,
+      "destLng": -6.0518,
+      "tripsLaborable": 3390,
+      "tripsFestivo": 3070,
+      "deltaPct": -9.4,
+      "distanceKm": 2.4,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41081-41049",
+      "originCode": "41081",
+      "originName": "La Rinconada",
+      "originLat": 37.4876,
+      "originLng": -5.9794,
+      "destCode": "41049",
+      "destName": "Guillena",
+      "destLat": 37.5435,
+      "destLng": -6.0558,
+      "tripsLaborable": 3336,
+      "tripsFestivo": 2616,
+      "deltaPct": -21.6,
+      "distanceKm": 9.2,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41017-41047",
+      "originCode": "41017",
+      "originName": "Bormujos",
+      "originLat": 37.3739,
+      "originLng": -6.0715,
+      "destCode": "41047",
+      "destName": "Gines",
+      "destLat": 37.3879,
+      "destLng": -6.0778,
+      "tripsLaborable": 3322,
+      "tripsFestivo": 2748,
+      "deltaPct": -17.3,
+      "distanceKm": 1.7,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41102-41058",
+      "originCode": "41102",
+      "originName": "El Viso del Alcor",
+      "originLat": 37.3886,
+      "originLng": -5.7186,
+      "destCode": "41058",
+      "destName": "Mairena del Alcor",
+      "destLat": 37.3742,
+      "destLng": -5.7478,
+      "tripsLaborable": 3290,
+      "tripsFestivo": 2429,
+      "deltaPct": -26.2,
+      "distanceKm": 3.0,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41095-41004",
+      "originCode": "41095",
+      "originName": "Utrera",
+      "originLat": 37.1856,
+      "originLng": -5.781,
+      "destCode": "41004",
+      "destName": "Alcalá de Guadaíra",
+      "destLat": 37.3422,
+      "destLng": -5.8403,
+      "tripsLaborable": 3277,
+      "tripsFestivo": 2541,
+      "deltaPct": -22.5,
+      "distanceKm": 18.2,
+      "isToCapital": false,
+      "comarca": "Campiña de Sevilla"
+    },
+    {
+      "id": "41091-41047",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41047",
+      "destName": "Gines",
+      "destLat": 37.3879,
+      "destLng": -6.0778,
+      "tripsLaborable": 3264,
+      "tripsFestivo": 2157,
+      "deltaPct": -33.9,
+      "distanceKm": 8.2,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41091-41007",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41007",
+      "destName": "La Algaba",
+      "destLat": 37.4616,
+      "destLng": -6.0137,
+      "tripsLaborable": 3229,
+      "tripsFestivo": 2134,
+      "deltaPct": -33.9,
+      "distanceKm": 8.5,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41091-41058",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41058",
+      "destName": "Mairena del Alcor",
+      "destLat": 37.3742,
+      "destLng": -5.7478,
+      "tripsLaborable": 3151,
+      "tripsFestivo": 2305,
+      "deltaPct": -26.8,
+      "distanceKm": 21.0,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41093-41029",
+      "originCode": "41093",
+      "originName": "Tomares",
+      "originLat": 37.3728,
+      "originLng": -6.0462,
+      "destCode": "41029",
+      "destName": "Castilleja de la Cuesta",
+      "destLat": 37.3863,
+      "destLng": -6.0518,
+      "tripsLaborable": 2903,
+      "tripsFestivo": 2590,
+      "deltaPct": -10.8,
+      "distanceKm": 1.6,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41034-41059",
+      "originCode": "41034",
+      "originName": "Coria del Río",
+      "originLat": 37.2877,
+      "originLng": -6.0537,
+      "destCode": "41059",
+      "destName": "Mairena del Aljarafe",
+      "destLat": 37.3444,
+      "destLng": -6.0652,
+      "tripsLaborable": 2802,
+      "tripsFestivo": 2189,
+      "deltaPct": -21.9,
+      "distanceKm": 6.4,
+      "isToCapital": false,
+      "comarca": "Comarca Metropolitana"
+    },
+    {
+      "id": "41091-41040",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41040",
+      "destName": "Espartinas",
+      "destLat": 37.3812,
+      "destLng": -6.1257,
+      "tripsLaborable": 2786,
+      "tripsFestivo": 1808,
+      "deltaPct": -35.1,
+      "distanceKm": 12.5,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41086-41093",
+      "originCode": "41086",
+      "originName": "San Juan de Aznalfarache",
+      "originLat": 37.3596,
+      "originLng": -6.0329,
+      "destCode": "41093",
+      "destName": "Tomares",
+      "destLat": 37.3728,
+      "destLng": -6.0462,
+      "tripsLaborable": 2737,
+      "tripsFestivo": 2390,
+      "deltaPct": -12.7,
+      "distanceKm": 1.9,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41091-41024",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41024",
+      "destName": "Carmona",
+      "destLat": 37.4712,
+      "destLng": -5.6461,
+      "tripsLaborable": 2711,
+      "tripsFestivo": 2271,
+      "deltaPct": -16.2,
+      "distanceKm": 31.2,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41024-41058",
+      "originCode": "41024",
+      "originName": "Carmona",
+      "originLat": 37.4712,
+      "originLng": -5.6461,
+      "destCode": "41058",
+      "destName": "Mairena del Alcor",
+      "destLat": 37.3742,
+      "destLng": -5.7478,
+      "tripsLaborable": 2613,
+      "tripsFestivo": 2075,
+      "deltaPct": -20.6,
+      "distanceKm": 14.0,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41059-41086",
+      "originCode": "41059",
+      "originName": "Mairena del Aljarafe",
+      "originLat": 37.3444,
+      "originLng": -6.0652,
+      "destCode": "41086",
+      "destName": "San Juan de Aznalfarache",
+      "destLat": 37.3596,
+      "destLng": -6.0329,
+      "tripsLaborable": 2573,
+      "tripsFestivo": 2066,
+      "deltaPct": -19.7,
+      "distanceKm": 3.3,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41069-41034",
+      "originCode": "41069",
+      "originName": "Los Palacios y Villafranca",
+      "originLat": 37.1607,
+      "originLng": -5.9242,
+      "destCode": "41034",
+      "destName": "Coria del Río",
+      "destLat": 37.2877,
+      "destLng": -6.0537,
+      "tripsLaborable": 2535,
+      "tripsFestivo": 1938,
+      "deltaPct": -23.6,
+      "distanceKm": 18.2,
+      "isToCapital": false,
+      "comarca": "Bajo Guadalquivir"
+    },
+    {
+      "id": "41058-41004",
+      "originCode": "41058",
+      "originName": "Mairena del Alcor",
+      "originLat": 37.3742,
+      "originLng": -5.7478,
+      "destCode": "41004",
+      "destName": "Alcalá de Guadaíra",
+      "destLat": 37.3422,
+      "destLng": -5.8403,
+      "tripsLaborable": 2428,
+      "tripsFestivo": 1801,
+      "deltaPct": -25.8,
+      "distanceKm": 8.9,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41040-41047",
+      "originCode": "41040",
+      "originName": "Espartinas",
+      "originLat": 37.3812,
+      "originLng": -6.1257,
+      "destCode": "41047",
+      "destName": "Gines",
+      "destLat": 37.3879,
+      "destLng": -6.0778,
+      "tripsLaborable": 2380,
+      "tripsFestivo": 1821,
+      "deltaPct": -23.5,
+      "distanceKm": 4.3,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41087-41040",
+      "originCode": "41087",
+      "originName": "Sanlúcar la Mayor",
+      "originLat": 37.3863,
+      "originLng": -6.2022,
+      "destCode": "41040",
+      "destName": "Espartinas",
+      "destLat": 37.3812,
+      "destLng": -6.1257,
+      "tripsLaborable": 2301,
+      "tripsFestivo": 1750,
+      "deltaPct": -23.9,
+      "distanceKm": 6.8,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41029-41093",
+      "originCode": "41029",
+      "originName": "Castilleja de la Cuesta",
+      "originLat": 37.3863,
+      "originLng": -6.0518,
+      "destCode": "41093",
+      "destName": "Tomares",
+      "destLat": 37.3728,
+      "destLng": -6.0462,
+      "tripsLaborable": 2262,
+      "tripsFestivo": 1978,
+      "deltaPct": -12.6,
+      "distanceKm": 1.6,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41081-41021",
+      "originCode": "41081",
+      "originName": "La Rinconada",
+      "originLat": 37.4876,
+      "originLng": -5.9794,
+      "destCode": "41021",
+      "destName": "Camas",
+      "destLat": 37.4021,
+      "destLng": -6.0332,
+      "tripsLaborable": 2224,
+      "tripsFestivo": 1744,
+      "deltaPct": -21.6,
+      "distanceKm": 10.6,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41091-41102",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41102",
+      "destName": "El Viso del Alcor",
+      "destLat": 37.3886,
+      "destLng": -5.7186,
+      "tripsLaborable": 2166,
+      "tripsFestivo": 1636,
+      "deltaPct": -24.5,
+      "distanceKm": 23.5,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41007-41081",
+      "originCode": "41007",
+      "originName": "La Algaba",
+      "originLat": 37.4616,
+      "originLng": -6.0137,
+      "destCode": "41081",
+      "destName": "La Rinconada",
+      "destLat": 37.4876,
+      "destLng": -5.9794,
+      "tripsLaborable": 2090,
+      "tripsFestivo": 1716,
+      "deltaPct": -17.9,
+      "distanceKm": 4.2,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41021-41093",
+      "originCode": "41021",
+      "originName": "Camas",
+      "originLat": 37.4021,
+      "originLng": -6.0332,
+      "destCode": "41093",
+      "destName": "Tomares",
+      "destLat": 37.3728,
+      "destLng": -6.0462,
+      "tripsLaborable": 2034,
+      "tripsFestivo": 1842,
+      "deltaPct": -9.4,
+      "distanceKm": 3.5,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41091-41049",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41049",
+      "destName": "Guillena",
+      "destLat": 37.5435,
+      "destLng": -6.0558,
+      "tripsLaborable": 1999,
+      "tripsFestivo": 1486,
+      "deltaPct": -25.7,
+      "distanceKm": 18.3,
+      "isToCapital": false,
+      "comarca": "Vega Media"
+    },
+    {
+      "id": "41017-41093",
+      "originCode": "41017",
+      "originName": "Bormujos",
+      "originLat": 37.3739,
+      "originLng": -6.0715,
+      "destCode": "41093",
+      "destName": "Tomares",
+      "destLat": 37.3728,
+      "destLng": -6.0462,
+      "tripsLaborable": 1993,
+      "tripsFestivo": 1649,
+      "deltaPct": -17.3,
+      "distanceKm": 2.2,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41102-41024",
+      "originCode": "41102",
+      "originName": "El Viso del Alcor",
+      "originLat": 37.3886,
+      "originLng": -5.7186,
+      "destCode": "41024",
+      "destName": "Carmona",
+      "destLat": 37.4712,
+      "destLng": -5.6461,
+      "tripsLaborable": 1974,
+      "tripsFestivo": 1457,
+      "deltaPct": -26.2,
+      "distanceKm": 11.2,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41049-41081",
+      "originCode": "41049",
+      "originName": "Guillena",
+      "originLat": 37.5435,
+      "originLng": -6.0558,
+      "destCode": "41081",
+      "destName": "La Rinconada",
+      "destLat": 37.4876,
+      "destLng": -5.9794,
+      "tripsLaborable": 1972,
+      "tripsFestivo": 1638,
+      "deltaPct": -16.9,
+      "distanceKm": 9.2,
+      "isToCapital": false,
+      "comarca": "Vega Media"
+    },
+    {
+      "id": "41018-41081",
+      "originCode": "41018",
+      "originName": "Brenes",
+      "originLat": 37.5504,
+      "originLng": -5.8729,
+      "destCode": "41081",
+      "destName": "La Rinconada",
+      "destLat": 37.4876,
+      "destLng": -5.9794,
+      "tripsLaborable": 1944,
+      "tripsFestivo": 1482,
+      "deltaPct": -23.8,
+      "distanceKm": 11.7,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41091-41087",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41087",
+      "destName": "Sanlúcar la Mayor",
+      "destLat": 37.3863,
+      "destLng": -6.2022,
+      "tripsLaborable": 1917,
+      "tripsFestivo": 1448,
+      "deltaPct": -24.5,
+      "distanceKm": 19.2,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41034-41086",
+      "originCode": "41034",
+      "originName": "Coria del Río",
+      "originLat": 37.2877,
+      "originLng": -6.0537,
+      "destCode": "41086",
+      "destName": "San Juan de Aznalfarache",
+      "destLat": 37.3596,
+      "destLng": -6.0329,
+      "tripsLaborable": 1868,
+      "tripsFestivo": 1459,
+      "deltaPct": -21.9,
+      "distanceKm": 8.2,
+      "isToCapital": false,
+      "comarca": "Comarca Metropolitana"
+    },
+    {
+      "id": "41091-41016",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41016",
+      "destName": "Bollullos de la Mitación",
+      "destLat": 37.3397,
+      "destLng": -6.1375,
+      "tripsLaborable": 1829,
+      "tripsFestivo": 1295,
+      "deltaPct": -29.2,
+      "distanceKm": 14.6,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41016-41040",
+      "originCode": "41016",
+      "originName": "Bollullos de la Mitación",
+      "originLat": 37.3397,
+      "originLng": -6.1375,
+      "destCode": "41040",
+      "destName": "Espartinas",
+      "destLat": 37.3812,
+      "destLng": -6.1257,
+      "tripsLaborable": 1824,
+      "tripsFestivo": 1391,
+      "deltaPct": -23.7,
+      "distanceKm": 4.7,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41047-41017",
+      "originCode": "41047",
+      "originName": "Gines",
+      "originLat": 37.3879,
+      "originLng": -6.0778,
+      "destCode": "41017",
+      "destName": "Bormujos",
+      "destLat": 37.3739,
+      "destLng": -6.0715,
+      "tripsLaborable": 1790,
+      "tripsFestivo": 1514,
+      "deltaPct": -15.4,
+      "distanceKm": 1.7,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41093-41086",
+      "originCode": "41093",
+      "originName": "Tomares",
+      "originLat": 37.3728,
+      "originLng": -6.0462,
+      "destCode": "41086",
+      "destName": "San Juan de Aznalfarache",
+      "destLat": 37.3596,
+      "destLng": -6.0329,
+      "tripsLaborable": 1742,
+      "tripsFestivo": 1554,
+      "deltaPct": -10.8,
+      "distanceKm": 1.9,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41024-41018",
+      "originCode": "41024",
+      "originName": "Carmona",
+      "originLat": 37.4712,
+      "originLng": -5.6461,
+      "destCode": "41018",
+      "destName": "Brenes",
+      "destLat": 37.5504,
+      "destLng": -5.8729,
+      "tripsLaborable": 1742,
+      "tripsFestivo": 1383,
+      "deltaPct": -20.6,
+      "distanceKm": 21.9,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41091-41018",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41018",
+      "destName": "Brenes",
+      "destLat": 37.5504,
+      "destLng": -5.8729,
+      "tripsLaborable": 1673,
+      "tripsFestivo": 1204,
+      "deltaPct": -28.0,
+      "distanceKm": 20.5,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41086-41059",
+      "originCode": "41086",
+      "originName": "San Juan de Aznalfarache",
+      "originLat": 37.3596,
+      "originLng": -6.0329,
+      "destCode": "41059",
+      "destName": "Mairena del Aljarafe",
+      "destLat": 37.3444,
+      "destLng": -6.0652,
+      "tripsLaborable": 1642,
+      "tripsFestivo": 1434,
+      "deltaPct": -12.7,
+      "distanceKm": 3.3,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41091-41070",
+      "originCode": "41091",
+      "originName": "Sevilla",
+      "originLat": 37.3891,
+      "originLng": -5.9845,
+      "destCode": "41070",
+      "destName": "Palomares del Río",
+      "destLat": 37.3227,
+      "destLng": -6.0581,
+      "tripsLaborable": 1624,
+      "tripsFestivo": 1035,
+      "deltaPct": -36.3,
+      "distanceKm": 9.8,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41058-41024",
+      "originCode": "41058",
+      "originName": "Mairena del Alcor",
+      "originLat": 37.3742,
+      "originLng": -5.7478,
+      "destCode": "41024",
+      "destName": "Carmona",
+      "destLat": 37.4712,
+      "destLng": -5.6461,
+      "tripsLaborable": 1619,
+      "tripsFestivo": 1201,
+      "deltaPct": -25.8,
+      "distanceKm": 14.0,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41040-41016",
+      "originCode": "41040",
+      "originName": "Espartinas",
+      "originLat": 37.3812,
+      "originLng": -6.1257,
+      "destCode": "41016",
+      "destName": "Bollullos de la Mitación",
+      "destLat": 37.3397,
+      "destLng": -6.1375,
+      "tripsLaborable": 1428,
+      "tripsFestivo": 1093,
+      "deltaPct": -23.5,
+      "distanceKm": 4.7,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41087-41016",
+      "originCode": "41087",
+      "originName": "Sanlúcar la Mayor",
+      "originLat": 37.3863,
+      "originLng": -6.2022,
+      "destCode": "41016",
+      "destName": "Bollullos de la Mitación",
+      "destLat": 37.3397,
+      "destLng": -6.1375,
+      "tripsLaborable": 1381,
+      "tripsFestivo": 1050,
+      "deltaPct": -24.0,
+      "distanceKm": 7.7,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41029-41017",
+      "originCode": "41029",
+      "originName": "Castilleja de la Cuesta",
+      "originLat": 37.3863,
+      "originLng": -6.0518,
+      "destCode": "41017",
+      "destName": "Bormujos",
+      "destLat": 37.3739,
+      "destLng": -6.0715,
+      "tripsLaborable": 1357,
+      "tripsFestivo": 1187,
+      "deltaPct": -12.5,
+      "distanceKm": 2.2,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41021-41047",
+      "originCode": "41021",
+      "originName": "Camas",
+      "originLat": 37.4021,
+      "originLng": -6.0332,
+      "destCode": "41047",
+      "destName": "Gines",
+      "destLat": 37.3879,
+      "destLng": -6.0778,
+      "tripsLaborable": 1356,
+      "tripsFestivo": 1228,
+      "deltaPct": -9.4,
+      "distanceKm": 4.2,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41017-41029",
+      "originCode": "41017",
+      "originName": "Bormujos",
+      "originLat": 37.3739,
+      "originLng": -6.0715,
+      "destCode": "41029",
+      "destName": "Castilleja de la Cuesta",
+      "destLat": 37.3863,
+      "destLng": -6.0518,
+      "tripsLaborable": 1329,
+      "tripsFestivo": 1099,
+      "deltaPct": -17.3,
+      "distanceKm": 2.2,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41102-41004",
+      "originCode": "41102",
+      "originName": "El Viso del Alcor",
+      "originLat": 37.3886,
+      "originLng": -5.7186,
+      "destCode": "41004",
+      "destName": "Alcalá de Guadaíra",
+      "destLat": 37.3422,
+      "destLng": -5.8403,
+      "tripsLaborable": 1316,
+      "tripsFestivo": 972,
+      "deltaPct": -26.1,
+      "distanceKm": 11.9,
+      "isToCapital": false,
+      "comarca": "Los Alcores"
+    },
+    {
+      "id": "41070-41059",
+      "originCode": "41070",
+      "originName": "Palomares del Río",
+      "originLat": 37.3227,
+      "originLng": -6.0581,
+      "destCode": "41059",
+      "destName": "Mairena del Aljarafe",
+      "destLat": 37.3444,
+      "destLng": -6.0652,
+      "tripsLaborable": 1274,
+      "tripsFestivo": 994,
+      "deltaPct": -22.0,
+      "distanceKm": 2.5,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41007-41021",
+      "originCode": "41007",
+      "originName": "La Algaba",
+      "originLat": 37.4616,
+      "originLng": -6.0137,
+      "destCode": "41021",
+      "destName": "Camas",
+      "destLat": 37.4021,
+      "destLng": -6.0332,
+      "tripsLaborable": 1254,
+      "tripsFestivo": 1030,
+      "deltaPct": -17.9,
+      "distanceKm": 6.8,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41049-41007",
+      "originCode": "41049",
+      "originName": "Guillena",
+      "originLat": 37.5435,
+      "originLng": -6.0558,
+      "destCode": "41007",
+      "destName": "La Algaba",
+      "destLat": 37.4616,
+      "destLng": -6.0137,
+      "tripsLaborable": 1183,
+      "tripsFestivo": 983,
+      "deltaPct": -16.9,
+      "distanceKm": 9.8,
+      "isToCapital": false,
+      "comarca": "Vega Media"
+    },
+    {
+      "id": "41018-41007",
+      "originCode": "41018",
+      "originName": "Brenes",
+      "originLat": 37.5504,
+      "originLng": -5.8729,
+      "destCode": "41007",
+      "destName": "La Algaba",
+      "destLat": 37.4616,
+      "destLng": -6.0137,
+      "tripsLaborable": 1167,
+      "tripsFestivo": 890,
+      "deltaPct": -23.7,
+      "distanceKm": 15.9,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41093-41017",
+      "originCode": "41093",
+      "originName": "Tomares",
+      "originLat": 37.3728,
+      "originLng": -6.0462,
+      "destCode": "41017",
+      "destName": "Bormujos",
+      "destLat": 37.3739,
+      "destLng": -6.0715,
+      "tripsLaborable": 1161,
+      "tripsFestivo": 1036,
+      "deltaPct": -10.8,
+      "distanceKm": 2.2,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41086-41029",
+      "originCode": "41086",
+      "originName": "San Juan de Aznalfarache",
+      "originLat": 37.3596,
+      "originLng": -6.0329,
+      "destCode": "41029",
+      "destName": "Castilleja de la Cuesta",
+      "destLat": 37.3863,
+      "destLng": -6.0518,
+      "tripsLaborable": 1095,
+      "tripsFestivo": 956,
+      "deltaPct": -12.7,
+      "distanceKm": 3.4,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41016-41059",
+      "originCode": "41016",
+      "originName": "Bollullos de la Mitación",
+      "originLat": 37.3397,
+      "originLng": -6.1375,
+      "destCode": "41059",
+      "destName": "Mairena del Aljarafe",
+      "destLat": 37.3444,
+      "destLng": -6.0652,
+      "tripsLaborable": 1095,
+      "tripsFestivo": 835,
+      "deltaPct": -23.7,
+      "distanceKm": 6.4,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41047-41029",
+      "originCode": "41047",
+      "originName": "Gines",
+      "originLat": 37.3879,
+      "originLng": -6.0778,
+      "destCode": "41029",
+      "destName": "Castilleja de la Cuesta",
+      "destLat": 37.3863,
+      "destLng": -6.0518,
+      "tripsLaborable": 1074,
+      "tripsFestivo": 908,
+      "deltaPct": -15.5,
+      "distanceKm": 2.3,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41040-41017",
+      "originCode": "41040",
+      "originName": "Espartinas",
+      "originLat": 37.3812,
+      "originLng": -6.1257,
+      "destCode": "41017",
+      "destName": "Bormujos",
+      "destLat": 37.3739,
+      "destLng": -6.0715,
+      "tripsLaborable": 952,
+      "tripsFestivo": 728,
+      "deltaPct": -23.5,
+      "distanceKm": 4.9,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41087-41047",
+      "originCode": "41087",
+      "originName": "Sanlúcar la Mayor",
+      "originLat": 37.3863,
+      "originLng": -6.2022,
+      "destCode": "41047",
+      "destName": "Gines",
+      "destLat": 37.3879,
+      "destLng": -6.0778,
+      "tripsLaborable": 920,
+      "tripsFestivo": 700,
+      "deltaPct": -23.9,
+      "distanceKm": 11.0,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41029-41047",
+      "originCode": "41029",
+      "originName": "Castilleja de la Cuesta",
+      "originLat": 37.3863,
+      "originLng": -6.0518,
+      "destCode": "41047",
+      "destName": "Gines",
+      "destLat": 37.3879,
+      "destLng": -6.0778,
+      "tripsLaborable": 905,
+      "tripsFestivo": 791,
+      "deltaPct": -12.6,
+      "distanceKm": 2.3,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41007-41029",
+      "originCode": "41007",
+      "originName": "La Algaba",
+      "originLat": 37.4616,
+      "originLng": -6.0137,
+      "destCode": "41029",
+      "destName": "Castilleja de la Cuesta",
+      "destLat": 37.3863,
+      "destLng": -6.0518,
+      "tripsLaborable": 836,
+      "tripsFestivo": 686,
+      "deltaPct": -17.9,
+      "distanceKm": 9.0,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41049-41021",
+      "originCode": "41049",
+      "originName": "Guillena",
+      "originLat": 37.5435,
+      "originLng": -6.0558,
+      "destCode": "41021",
+      "destName": "Camas",
+      "destLat": 37.4021,
+      "destLng": -6.0332,
+      "tripsLaborable": 789,
+      "tripsFestivo": 655,
+      "deltaPct": -17.0,
+      "distanceKm": 15.8,
+      "isToCapital": false,
+      "comarca": "Vega Media"
+    },
+    {
+      "id": "41018-41049",
+      "originCode": "41018",
+      "originName": "Brenes",
+      "originLat": 37.5504,
+      "originLng": -5.8729,
+      "destCode": "41049",
+      "destName": "Guillena",
+      "destLat": 37.5435,
+      "destLng": -6.0558,
+      "tripsLaborable": 778,
+      "tripsFestivo": 593,
+      "deltaPct": -23.8,
+      "distanceKm": 16.1,
+      "isToCapital": false,
+      "comarca": "La Vega"
+    },
+    {
+      "id": "41070-41034",
+      "originCode": "41070",
+      "originName": "Palomares del Río",
+      "originLat": 37.3227,
+      "originLng": -6.0581,
+      "destCode": "41034",
+      "destName": "Coria del Río",
+      "destLat": 37.2877,
+      "destLng": -6.0537,
+      "tripsLaborable": 764,
+      "tripsFestivo": 597,
+      "deltaPct": -21.9,
+      "distanceKm": 3.9,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41016-41017",
+      "originCode": "41016",
+      "originName": "Bollullos de la Mitación",
+      "originLat": 37.3397,
+      "originLng": -6.1375,
+      "destCode": "41017",
+      "destName": "Bormujos",
+      "destLat": 37.3739,
+      "destLng": -6.0715,
+      "tripsLaborable": 730,
+      "tripsFestivo": 556,
+      "deltaPct": -23.8,
+      "distanceKm": 7.0,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41047-41093",
+      "originCode": "41047",
+      "originName": "Gines",
+      "originLat": 37.3879,
+      "originLng": -6.0778,
+      "destCode": "41093",
+      "destName": "Tomares",
+      "destLat": 37.3728,
+      "destLng": -6.0462,
+      "tripsLaborable": 716,
+      "tripsFestivo": 606,
+      "deltaPct": -15.4,
+      "distanceKm": 3.3,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    },
+    {
+      "id": "41070-41086",
+      "originCode": "41070",
+      "originName": "Palomares del Río",
+      "originLat": 37.3227,
+      "originLng": -6.0581,
+      "destCode": "41086",
+      "destName": "San Juan de Aznalfarache",
+      "destLat": 37.3596,
+      "destLng": -6.0329,
+      "tripsLaborable": 510,
+      "tripsFestivo": 398,
+      "deltaPct": -22.0,
+      "distanceKm": 4.7,
+      "isToCapital": false,
+      "comarca": "El Aljarafe"
+    }
+  ],
+  "municipalities": [
+    {
+      "ineCode": "41091",
+      "name": "Sevilla",
+      "comarca": "Comarca Metropolitana",
+      "province": "sevilla",
+      "lat": 37.3891,
+      "lng": -5.9845,
+      "population": 684025,
+      "isCapital": true,
+      "outboundLaborable": 132422,
+      "inboundLaborable": 276051,
+      "outboundFestivo": 91561,
+      "inboundFestivo": 122143,
+      "tripsToCapitalLaborable": 0,
+      "tripsToCapitalFestivo": 0,
+      "capitalDependencyLaborable": 0.0,
+      "capitalDependencyFestivo": 0.0,
+      "netOutflowRatioLaborable": 0.48,
+      "netOutflowRatioFestivo": 0.75,
+      "dormitoryScoreLaborable": 0.0,
+      "dormitoryScoreFestivo": 0.0,
+      "workdayIndex": 1.45,
+      "avgDistanceKm": 12.6,
+      "boundaryCoords": [
+        [
+          37.3891,
+          -5.91196
+        ],
+        [
+          37.41945,
+          -5.9463
+        ],
+        [
+          37.44431,
+          -5.9845
+        ],
+        [
+          37.43038,
+          -6.03646
+        ],
+        [
+          37.3891,
+          -6.041
+        ],
+        [
+          37.35101,
+          -6.03244
+        ],
+        [
+          37.33017,
+          -5.9845
+        ],
+        [
+          37.35599,
+          -5.94283
+        ],
+        [
+          37.3891,
+          -5.91196
+        ]
+      ]
+    },
+    {
+      "ineCode": "41038",
+      "name": "Dos Hermanas",
+      "comarca": "Comarca Metropolitana",
+      "province": "sevilla",
+      "lat": 37.2829,
+      "lng": -5.9209,
+      "population": 138981,
+      "isCapital": false,
+      "outboundLaborable": 94508,
+      "inboundLaborable": 41814,
+      "outboundFestivo": 54814,
+      "inboundFestivo": 29774,
+      "tripsToCapitalLaborable": 52924,
+      "tripsToCapitalFestivo": 23329,
+      "capitalDependencyLaborable": 56.0,
+      "capitalDependencyFestivo": 42.6,
+      "netOutflowRatioLaborable": 2.26,
+      "netOutflowRatioFestivo": 1.84,
+      "dormitoryScoreLaborable": 79.3,
+      "dormitoryScoreFestivo": 63.8,
+      "workdayIndex": 1.72,
+      "avgDistanceKm": 12.2,
+      "boundaryCoords": [
+        [
+          37.2829,
+          -5.87082
+        ],
+        [
+          37.31284,
+          -5.88327
+        ],
+        [
+          37.31561,
+          -5.9209
+        ],
+        [
+          37.31038,
+          -5.95544
+        ],
+        [
+          37.2829,
+          -5.97459
+        ],
+        [
+          37.25879,
+          -5.9512
+        ],
+        [
+          37.24514,
+          -5.9209
+        ],
+        [
+          37.25254,
+          -5.88274
+        ],
+        [
+          37.2829,
+          -5.87082
+        ]
+      ]
+    },
+    {
+      "ineCode": "41004",
+      "name": "Alcalá de Guadaíra",
+      "comarca": "Los Alcores",
+      "province": "sevilla",
+      "lat": 37.3422,
+      "lng": -5.8403,
+      "population": 76606,
+      "isCapital": false,
+      "outboundLaborable": 49028,
+      "inboundLaborable": 42429,
+      "outboundFestivo": 29417,
+      "inboundFestivo": 31404,
+      "tripsToCapitalLaborable": 24024,
+      "tripsToCapitalFestivo": 10955,
+      "capitalDependencyLaborable": 49.0,
+      "capitalDependencyFestivo": 37.2,
+      "netOutflowRatioLaborable": 1.16,
+      "netOutflowRatioFestivo": 0.94,
+      "dormitoryScoreLaborable": 60.6,
+      "dormitoryScoreFestivo": 47.4,
+      "workdayIndex": 1.67,
+      "avgDistanceKm": 11.7,
+      "boundaryCoords": [
+        [
+          37.3422,
+          -5.80087
+        ],
+        [
+          37.36827,
+          -5.80751
+        ],
+        [
+          37.38292,
+          -5.8403
+        ],
+        [
+          37.36529,
+          -5.86935
+        ],
+        [
+          37.3422,
+          -5.88534
+        ],
+        [
+          37.31327,
+          -5.87669
+        ],
+        [
+          37.30828,
+          -5.8403
+        ],
+        [
+          37.31769,
+          -5.80947
+        ],
+        [
+          37.3422,
+          -5.80087
+        ]
+      ]
+    },
+    {
+      "ineCode": "41059",
+      "name": "Mairena del Aljarafe",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.3444,
+      "lng": -6.0652,
+      "population": 47541,
+      "isCapital": false,
+      "outboundLaborable": 38984,
+      "inboundLaborable": 17814,
+      "outboundFestivo": 21051,
+      "inboundFestivo": 12462,
+      "tripsToCapitalLaborable": 26119,
+      "tripsToCapitalFestivo": 10719,
+      "capitalDependencyLaborable": 67.0,
+      "capitalDependencyFestivo": 50.9,
+      "netOutflowRatioLaborable": 2.19,
+      "netOutflowRatioFestivo": 1.69,
+      "dormitoryScoreLaborable": 87.4,
+      "dormitoryScoreFestivo": 67.8,
+      "workdayIndex": 1.85,
+      "avgDistanceKm": 6.8,
+      "boundaryCoords": [
+        [
+          37.3444,
+          -6.03572
+        ],
+        [
+          37.35775,
+          -6.0484
+        ],
+        [
+          37.3649,
+          -6.0652
+        ],
+        [
+          37.36104,
+          -6.08613
+        ],
+        [
+          37.3444,
+          -6.08986
+        ],
+        [
+          37.33038,
+          -6.08284
+        ],
+        [
+          37.32085,
+          -6.0652
+        ],
+        [
+          37.33006,
+          -6.04716
+        ],
+        [
+          37.3444,
+          -6.03572
+        ]
+      ]
+    },
+    {
+      "ineCode": "41081",
+      "name": "La Rinconada",
+      "comarca": "La Vega",
+      "province": "sevilla",
+      "lat": 37.4876,
+      "lng": -5.9794,
+      "population": 40162,
+      "isCapital": false,
+      "outboundLaborable": 28514,
+      "inboundLaborable": 13875,
+      "outboundFestivo": 16255,
+      "inboundFestivo": 10129,
+      "tripsToCapitalLaborable": 17394,
+      "tripsToCapitalFestivo": 7535,
+      "capitalDependencyLaborable": 61.0,
+      "capitalDependencyFestivo": 46.4,
+      "netOutflowRatioLaborable": 2.06,
+      "netOutflowRatioFestivo": 1.6,
+      "dormitoryScoreLaborable": 81.6,
+      "dormitoryScoreFestivo": 63.1,
+      "workdayIndex": 1.75,
+      "avgDistanceKm": 9.4,
+      "boundaryCoords": [
+        [
+          37.4876,
+          -5.94362
+        ],
+        [
+          37.51076,
+          -5.95021
+        ],
+        [
+          37.51501,
+          -5.9794
+        ],
+        [
+          37.50702,
+          -6.00387
+        ],
+        [
+          37.4876,
+          -6.02068
+        ],
+        [
+          37.46755,
+          -6.00467
+        ],
+        [
+          37.46113,
+          -5.9794
+        ],
+        [
+          37.46452,
+          -5.95031
+        ],
+        [
+          37.4876,
+          -5.94362
+        ]
+      ]
+    },
+    {
+      "ineCode": "41034",
+      "name": "Coria del Río",
+      "comarca": "Comarca Metropolitana",
+      "province": "sevilla",
+      "lat": 37.2877,
+      "lng": -6.0537,
+      "population": 30887,
+      "isCapital": false,
+      "outboundLaborable": 19459,
+      "inboundLaborable": 20431,
+      "outboundFestivo": 12064,
+      "inboundFestivo": 15388,
+      "tripsToCapitalLaborable": 10119,
+      "tripsToCapitalFestivo": 4768,
+      "capitalDependencyLaborable": 52.0,
+      "capitalDependencyFestivo": 39.5,
+      "netOutflowRatioLaborable": 0.95,
+      "netOutflowRatioFestivo": 0.78,
+      "dormitoryScoreLaborable": 59.2,
+      "dormitoryScoreFestivo": 46.3,
+      "workdayIndex": 1.61,
+      "avgDistanceKm": 9.3,
+      "boundaryCoords": [
+        [
+          37.2877,
+          -6.02556
+        ],
+        [
+          37.3034,
+          -6.03397
+        ],
+        [
+          37.31431,
+          -6.0537
+        ],
+        [
+          37.30406,
+          -6.07427
+        ],
+        [
+          37.2877,
+          -6.08058
+        ],
+        [
+          37.26896,
+          -6.07725
+        ],
+        [
+          37.26386,
+          -6.0537
+        ],
+        [
+          37.27318,
+          -6.03545
+        ],
+        [
+          37.2877,
+          -6.02556
+        ]
+      ]
+    },
+    {
+      "ineCode": "41021",
+      "name": "Camas",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.4021,
+      "lng": -6.0332,
+      "population": 28157,
+      "isCapital": false,
+      "outboundLaborable": 24215,
+      "inboundLaborable": 12971,
+      "outboundFestivo": 13560,
+      "inboundFestivo": 9181,
+      "tripsToCapitalLaborable": 17435,
+      "tripsToCapitalFestivo": 7420,
+      "capitalDependencyLaborable": 72.0,
+      "capitalDependencyFestivo": 54.7,
+      "netOutflowRatioLaborable": 1.87,
+      "netOutflowRatioFestivo": 1.48,
+      "dormitoryScoreLaborable": 86.4,
+      "dormitoryScoreFestivo": 67.0,
+      "workdayIndex": 1.79,
+      "avgDistanceKm": 4.1,
+      "boundaryCoords": [
+        [
+          37.4021,
+          -6.01002
+        ],
+        [
+          37.41348,
+          -6.01888
+        ],
+        [
+          37.41682,
+          -6.0332
+        ],
+        [
+          37.41506,
+          -6.04952
+        ],
+        [
+          37.4021,
+          -6.05406
+        ],
+        [
+          37.39211,
+          -6.04578
+        ],
+        [
+          37.38392,
+          -6.0332
+        ],
+        [
+          37.39008,
+          -6.01807
+        ],
+        [
+          37.4021,
+          -6.01002
+        ]
+      ]
+    },
+    {
+      "ineCode": "41093",
+      "name": "Tomares",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.3728,
+      "lng": -6.0462,
+      "population": 25374,
+      "isCapital": false,
+      "outboundLaborable": 22329,
+      "inboundLaborable": 16444,
+      "outboundFestivo": 11835,
+      "inboundFestivo": 12656,
+      "tripsToCapitalLaborable": 16523,
+      "tripsToCapitalFestivo": 6655,
+      "capitalDependencyLaborable": 74.0,
+      "capitalDependencyFestivo": 56.2,
+      "netOutflowRatioLaborable": 1.36,
+      "netOutflowRatioFestivo": 0.94,
+      "dormitoryScoreLaborable": 81.3,
+      "dormitoryScoreFestivo": 61.0,
+      "workdayIndex": 1.89,
+      "avgDistanceKm": 4.7,
+      "boundaryCoords": [
+        [
+          37.3728,
+          -6.02983
+        ],
+        [
+          37.38431,
+          -6.03172
+        ],
+        [
+          37.38759,
+          -6.0462
+        ],
+        [
+          37.38163,
+          -6.05731
+        ],
+        [
+          37.3728,
+          -6.06651
+        ],
+        [
+          37.36208,
+          -6.05969
+        ],
+        [
+          37.36086,
+          -6.0462
+        ],
+        [
+          37.36153,
+          -6.03202
+        ],
+        [
+          37.3728,
+          -6.02983
+        ]
+      ]
+    },
+    {
+      "ineCode": "41017",
+      "name": "Bormujos",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.3739,
+      "lng": -6.0715,
+      "population": 22780,
+      "isCapital": false,
+      "outboundLaborable": 18453,
+      "inboundLaborable": 15837,
+      "outboundFestivo": 10701,
+      "inboundFestivo": 12219,
+      "tripsToCapitalLaborable": 11809,
+      "tripsToCapitalFestivo": 5205,
+      "capitalDependencyLaborable": 64.0,
+      "capitalDependencyFestivo": 48.6,
+      "netOutflowRatioLaborable": 1.17,
+      "netOutflowRatioFestivo": 0.88,
+      "dormitoryScoreLaborable": 70.9,
+      "dormitoryScoreFestivo": 54.2,
+      "workdayIndex": 1.72,
+      "avgDistanceKm": 5.8,
+      "boundaryCoords": [
+        [
+          37.3739,
+          -6.05166
+        ],
+        [
+          37.38322,
+          -6.05977
+        ],
+        [
+          37.39102,
+          -6.0715
+        ],
+        [
+          37.38533,
+          -6.08588
+        ],
+        [
+          37.3739,
+          -6.08736
+        ],
+        [
+          37.36195,
+          -6.08654
+        ],
+        [
+          37.35739,
+          -6.0715
+        ],
+        [
+          37.3654,
+          -6.0608
+        ],
+        [
+          37.3739,
+          -6.05166
+        ]
+      ]
+    },
+    {
+      "ineCode": "41086",
+      "name": "San Juan de Aznalfarache",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.3596,
+      "lng": -6.0329,
+      "population": 22472,
+      "isCapital": false,
+      "outboundLaborable": 18876,
+      "inboundLaborable": 13070,
+      "outboundFestivo": 10382,
+      "inboundFestivo": 9616,
+      "tripsToCapitalLaborable": 13402,
+      "tripsToCapitalFestivo": 5602,
+      "capitalDependencyLaborable": 71.0,
+      "capitalDependencyFestivo": 54.0,
+      "netOutflowRatioLaborable": 1.44,
+      "netOutflowRatioFestivo": 1.08,
+      "dormitoryScoreLaborable": 80.0,
+      "dormitoryScoreFestivo": 61.1,
+      "workdayIndex": 1.82,
+      "avgDistanceKm": 4.6,
+      "boundaryCoords": [
+        [
+          37.3596,
+          -6.01645
+        ],
+        [
+          37.36837,
+          -6.02187
+        ],
+        [
+          37.36918,
+          -6.0329
+        ],
+        [
+          37.36872,
+          -6.04438
+        ],
+        [
+          37.3596,
+          -6.04883
+        ],
+        [
+          37.35314,
+          -6.04102
+        ],
+        [
+          37.34692,
+          -6.0329
+        ],
+        [
+          37.35049,
+          -6.02144
+        ],
+        [
+          37.3596,
+          -6.01645
+        ]
+      ]
+    },
+    {
+      "ineCode": "41029",
+      "name": "Castilleja de la Cuesta",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.3863,
+      "lng": -6.0518,
+      "population": 17167,
+      "isCapital": false,
+      "outboundLaborable": 14592,
+      "inboundLaborable": 15810,
+      "outboundFestivo": 8317,
+      "inboundFestivo": 12795,
+      "tripsToCapitalLaborable": 10068,
+      "tripsToCapitalFestivo": 4361,
+      "capitalDependencyLaborable": 69.0,
+      "capitalDependencyFestivo": 52.4,
+      "netOutflowRatioLaborable": 0.92,
+      "netOutflowRatioFestivo": 0.65,
+      "dormitoryScoreLaborable": 70.9,
+      "dormitoryScoreFestivo": 53.7,
+      "workdayIndex": 1.75,
+      "avgDistanceKm": 4.7,
+      "boundaryCoords": [
+        [
+          37.3863,
+          -6.04075
+        ],
+        [
+          37.3947,
+          -6.04123
+        ],
+        [
+          37.39802,
+          -6.0518
+        ],
+        [
+          37.39227,
+          -6.05932
+        ],
+        [
+          37.3863,
+          -6.0665
+        ],
+        [
+          37.37787,
+          -6.0624
+        ],
+        [
+          37.37744,
+          -6.0518
+        ],
+        [
+          37.37821,
+          -6.04162
+        ],
+        [
+          37.3863,
+          -6.04075
+        ]
+      ]
+    },
+    {
+      "ineCode": "41040",
+      "name": "Espartinas",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.3812,
+      "lng": -6.1257,
+      "population": 16479,
+      "isCapital": false,
+      "outboundLaborable": 12525,
+      "inboundLaborable": 6911,
+      "outboundFestivo": 6888,
+      "inboundFestivo": 4949,
+      "tripsToCapitalLaborable": 7765,
+      "tripsToCapitalFestivo": 3246,
+      "capitalDependencyLaborable": 62.0,
+      "capitalDependencyFestivo": 47.1,
+      "netOutflowRatioLaborable": 1.81,
+      "netOutflowRatioFestivo": 1.39,
+      "dormitoryScoreLaborable": 79.3,
+      "dormitoryScoreFestivo": 61.0,
+      "workdayIndex": 1.82,
+      "avgDistanceKm": 9.5,
+      "boundaryCoords": [
+        [
+          37.3812,
+          -6.09613
+        ],
+        [
+          37.39323,
+          -6.11056
+        ],
+        [
+          37.40449,
+          -6.1257
+        ],
+        [
+          37.39809,
+          -6.14695
+        ],
+        [
+          37.3812,
+          -6.14815
+        ],
+        [
+          37.36508,
+          -6.14598
+        ],
+        [
+          37.35702,
+          -6.1257
+        ],
+        [
+          37.36801,
+          -6.1091
+        ],
+        [
+          37.3812,
+          -6.09613
+        ]
+      ]
+    },
+    {
+      "ineCode": "41047",
+      "name": "Gines",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.3879,
+      "lng": -6.0778,
+      "population": 13481,
+      "isCapital": false,
+      "outboundLaborable": 11189,
+      "inboundLaborable": 12147,
+      "outboundFestivo": 6266,
+      "inboundFestivo": 9445,
+      "tripsToCapitalLaborable": 7609,
+      "tripsToCapitalFestivo": 3238,
+      "capitalDependencyLaborable": 68.0,
+      "capitalDependencyFestivo": 51.7,
+      "netOutflowRatioLaborable": 0.92,
+      "netOutflowRatioFestivo": 0.66,
+      "dormitoryScoreLaborable": 70.5,
+      "dormitoryScoreFestivo": 53.6,
+      "workdayIndex": 1.79,
+      "avgDistanceKm": 6.3,
+      "boundaryCoords": [
+        [
+          37.3879,
+          -6.06197
+        ],
+        [
+          37.39707,
+          -6.06626
+        ],
+        [
+          37.39763,
+          -6.0778
+        ],
+        [
+          37.3966,
+          -6.08875
+        ],
+        [
+          37.3879,
+          -6.09431
+        ],
+        [
+          37.38071,
+          -6.08685
+        ],
+        [
+          37.3759,
+          -6.0778
+        ],
+        [
+          37.37854,
+          -6.06603
+        ],
+        [
+          37.3879,
+          -6.06197
+        ]
+      ]
+    },
+    {
+      "ineCode": "41069",
+      "name": "Los Palacios y Villafranca",
+      "comarca": "Bajo Guadalquivir",
+      "province": "sevilla",
+      "lat": 37.1607,
+      "lng": -5.9242,
+      "population": 38698,
+      "isCapital": false,
+      "outboundLaborable": 20122,
+      "inboundLaborable": 12374,
+      "outboundFestivo": 13482,
+      "inboundFestivo": 9658,
+      "tripsToCapitalLaborable": 7446,
+      "tripsToCapitalFestivo": 3791,
+      "capitalDependencyLaborable": 37.0,
+      "capitalDependencyFestivo": 28.1,
+      "netOutflowRatioLaborable": 1.63,
+      "netOutflowRatioFestivo": 1.4,
+      "dormitoryScoreLaborable": 58.0,
+      "dormitoryScoreFestivo": 46.8,
+      "workdayIndex": 1.49,
+      "avgDistanceKm": 18.6,
+      "boundaryCoords": [
+        [
+          37.1607,
+          -5.89112
+        ],
+        [
+          37.18405,
+          -5.8949
+        ],
+        [
+          37.19607,
+          -5.9242
+        ],
+        [
+          37.18017,
+          -5.94863
+        ],
+        [
+          37.1607,
+          -5.96457
+        ],
+        [
+          37.13549,
+          -5.95583
+        ],
+        [
+          37.13201,
+          -5.9242
+        ],
+        [
+          37.13861,
+          -5.89648
+        ],
+        [
+          37.1607,
+          -5.89112
+        ]
+      ]
+    },
+    {
+      "ineCode": "41095",
+      "name": "Utrera",
+      "comarca": "Campiña de Sevilla",
+      "province": "sevilla",
+      "lat": 37.1856,
+      "lng": -5.781,
+      "population": 51718,
+      "isCapital": false,
+      "outboundLaborable": 24825,
+      "inboundLaborable": 11539,
+      "outboundFestivo": 17130,
+      "inboundFestivo": 9081,
+      "tripsToCapitalLaborable": 8440,
+      "tripsToCapitalFestivo": 4426,
+      "capitalDependencyLaborable": 34.0,
+      "capitalDependencyFestivo": 25.8,
+      "netOutflowRatioLaborable": 2.15,
+      "netOutflowRatioFestivo": 1.89,
+      "dormitoryScoreLaborable": 63.0,
+      "dormitoryScoreFestivo": 51.9,
+      "workdayIndex": 1.45,
+      "avgDistanceKm": 19.8,
+      "boundaryCoords": [
+        [
+          37.1856,
+          -5.72384
+        ],
+        [
+          37.21079,
+          -5.74938
+        ],
+        [
+          37.2268,
+          -5.781
+        ],
+        [
+          37.21804,
+          -5.82172
+        ],
+        [
+          37.1856,
+          -5.82755
+        ],
+        [
+          37.15733,
+          -5.81649
+        ],
+        [
+          37.13954,
+          -5.781
+        ],
+        [
+          37.15838,
+          -5.74684
+        ],
+        [
+          37.1856,
+          -5.72384
+        ]
+      ]
+    },
+    {
+      "ineCode": "41024",
+      "name": "Carmona",
+      "comarca": "Los Alcores",
+      "province": "sevilla",
+      "lat": 37.4712,
+      "lng": -5.6461,
+      "population": 29551,
+      "isCapital": false,
+      "outboundLaborable": 13002,
+      "inboundLaborable": 6304,
+      "outboundFestivo": 9231,
+      "inboundFestivo": 4929,
+      "tripsToCapitalLaborable": 4291,
+      "tripsToCapitalFestivo": 2315,
+      "capitalDependencyLaborable": 33.0,
+      "capitalDependencyFestivo": 25.1,
+      "netOutflowRatioLaborable": 2.06,
+      "netOutflowRatioFestivo": 1.87,
+      "dormitoryScoreLaborable": 60.9,
+      "dormitoryScoreFestivo": 51.0,
+      "workdayIndex": 1.41,
+      "avgDistanceKm": 19.8,
+      "boundaryCoords": [
+        [
+          37.4712,
+          -5.59785
+        ],
+        [
+          37.5015,
+          -5.60792
+        ],
+        [
+          37.506,
+          -5.6461
+        ],
+        [
+          37.49747,
+          -5.6792
+        ],
+        [
+          37.4712,
+          -5.70028
+        ],
+        [
+          37.44567,
+          -5.67827
+        ],
+        [
+          37.43529,
+          -5.6461
+        ],
+        [
+          37.4408,
+          -5.6078
+        ],
+        [
+          37.4712,
+          -5.59785
+        ]
+      ]
+    },
+    {
+      "ineCode": "41018",
+      "name": "Brenes",
+      "comarca": "La Vega",
+      "province": "sevilla",
+      "lat": 37.5504,
+      "lng": -5.8729,
+      "population": 12801,
+      "isCapital": false,
+      "outboundLaborable": 7937,
+      "inboundLaborable": 3415,
+      "outboundFestivo": 4842,
+      "inboundFestivo": 2587,
+      "tripsToCapitalLaborable": 4048,
+      "tripsToCapitalFestivo": 1877,
+      "capitalDependencyLaborable": 51.0,
+      "capitalDependencyFestivo": 38.8,
+      "netOutflowRatioLaborable": 2.32,
+      "netOutflowRatioFestivo": 1.87,
+      "dormitoryScoreLaborable": 75.5,
+      "dormitoryScoreFestivo": 61.2,
+      "workdayIndex": 1.64,
+      "avgDistanceKm": 17.2,
+      "boundaryCoords": [
+        [
+          37.5504,
+          -5.84978
+        ],
+        [
+          37.5641,
+          -5.85562
+        ],
+        [
+          37.57293,
+          -5.8729
+        ],
+        [
+          37.56384,
+          -5.88985
+        ],
+        [
+          37.5504,
+          -5.89651
+        ],
+        [
+          37.53448,
+          -5.89298
+        ],
+        [
+          37.53076,
+          -5.8729
+        ],
+        [
+          37.53765,
+          -5.85682
+        ],
+        [
+          37.5504,
+          -5.84978
+        ]
+      ]
+    },
+    {
+      "ineCode": "41049",
+      "name": "Guillena",
+      "comarca": "Vega Media",
+      "province": "sevilla",
+      "lat": 37.5435,
+      "lng": -6.0558,
+      "population": 13691,
+      "isCapital": false,
+      "outboundLaborable": 9173,
+      "inboundLaborable": 6113,
+      "outboundFestivo": 5779,
+      "inboundFestivo": 4695,
+      "tripsToCapitalLaborable": 5229,
+      "tripsToCapitalFestivo": 2503,
+      "capitalDependencyLaborable": 57.0,
+      "capitalDependencyFestivo": 43.3,
+      "netOutflowRatioLaborable": 1.5,
+      "netOutflowRatioFestivo": 1.23,
+      "dormitoryScoreLaborable": 70.0,
+      "dormitoryScoreFestivo": 54.9,
+      "workdayIndex": 1.59,
+      "avgDistanceKm": 15.0,
+      "boundaryCoords": [
+        [
+          37.5435,
+          -6.01318
+        ],
+        [
+          37.56376,
+          -6.03025
+        ],
+        [
+          37.57143,
+          -6.0558
+        ],
+        [
+          37.56736,
+          -6.0859
+        ],
+        [
+          37.5435,
+          -6.09312
+        ],
+        [
+          37.52449,
+          -6.07978
+        ],
+        [
+          37.50992,
+          -6.0558
+        ],
+        [
+          37.52196,
+          -6.02864
+        ],
+        [
+          37.5435,
+          -6.01318
+        ]
+      ]
+    },
+    {
+      "ineCode": "41007",
+      "name": "La Algaba",
+      "comarca": "La Vega",
+      "province": "sevilla",
+      "lat": 37.4616,
+      "lng": -6.0137,
+      "population": 16618,
+      "isCapital": false,
+      "outboundLaborable": 12296,
+      "inboundLaborable": 11139,
+      "outboundFestivo": 6886,
+      "inboundFestivo": 8367,
+      "tripsToCapitalLaborable": 8116,
+      "tripsToCapitalFestivo": 3454,
+      "capitalDependencyLaborable": 66.0,
+      "capitalDependencyFestivo": 50.2,
+      "netOutflowRatioLaborable": 1.1,
+      "netOutflowRatioFestivo": 0.82,
+      "dormitoryScoreLaborable": 71.7,
+      "dormitoryScoreFestivo": 54.9,
+      "workdayIndex": 1.79,
+      "avgDistanceKm": 7.6,
+      "boundaryCoords": [
+        [
+          37.4616,
+          -5.99142
+        ],
+        [
+          37.47678,
+          -5.99458
+        ],
+        [
+          37.48051,
+          -6.0137
+        ],
+        [
+          37.47363,
+          -6.02886
+        ],
+        [
+          37.4616,
+          -6.0406
+        ],
+        [
+          37.44784,
+          -6.03103
+        ],
+        [
+          37.44528,
+          -6.0137
+        ],
+        [
+          37.44664,
+          -5.99485
+        ],
+        [
+          37.4616,
+          -5.99142
+        ]
+      ]
+    },
+    {
+      "ineCode": "41058",
+      "name": "Mairena del Alcor",
+      "comarca": "Los Alcores",
+      "province": "sevilla",
+      "lat": 37.3742,
+      "lng": -5.7478,
+      "population": 24125,
+      "isCapital": false,
+      "outboundLaborable": 14716,
+      "inboundLaborable": 21556,
+      "outboundFestivo": 9124,
+      "inboundFestivo": 16040,
+      "tripsToCapitalLaborable": 6622,
+      "tripsToCapitalFestivo": 3120,
+      "capitalDependencyLaborable": 45.0,
+      "capitalDependencyFestivo": 34.2,
+      "netOutflowRatioLaborable": 0.68,
+      "netOutflowRatioFestivo": 0.57,
+      "dormitoryScoreLaborable": 50.8,
+      "dormitoryScoreFestivo": 39.9,
+      "workdayIndex": 1.61,
+      "avgDistanceKm": 13.3,
+      "boundaryCoords": [
+        [
+          37.3742,
+          -5.71707
+        ],
+        [
+          37.38958,
+          -5.72845
+        ],
+        [
+          37.40162,
+          -5.7478
+        ],
+        [
+          37.39196,
+          -5.77014
+        ],
+        [
+          37.3742,
+          -5.77404
+        ],
+        [
+          37.35499,
+          -5.77197
+        ],
+        [
+          37.34847,
+          -5.7478
+        ],
+        [
+          37.3601,
+          -5.73006
+        ],
+        [
+          37.3742,
+          -5.71707
+        ]
+      ]
+    },
+    {
+      "ineCode": "41102",
+      "name": "El Viso del Alcor",
+      "comarca": "Los Alcores",
+      "province": "sevilla",
+      "lat": 37.3886,
+      "lng": -5.7186,
+      "population": 19266,
+      "isCapital": false,
+      "outboundLaborable": 10788,
+      "inboundLaborable": 15570,
+      "outboundFestivo": 6905,
+      "inboundFestivo": 11788,
+      "tripsToCapitalLaborable": 4208,
+      "tripsToCapitalFestivo": 2047,
+      "capitalDependencyLaborable": 39.0,
+      "capitalDependencyFestivo": 29.6,
+      "netOutflowRatioLaborable": 0.69,
+      "netOutflowRatioFestivo": 0.59,
+      "dormitoryScoreLaborable": 46.7,
+      "dormitoryScoreFestivo": 36.9,
+      "workdayIndex": 1.56,
+      "avgDistanceKm": 13.6,
+      "boundaryCoords": [
+        [
+          37.3886,
+          -5.69179
+        ],
+        [
+          37.40246,
+          -5.70115
+        ],
+        [
+          37.40472,
+          -5.7186
+        ],
+        [
+          37.40351,
+          -5.73737
+        ],
+        [
+          37.3886,
+          -5.74387
+        ],
+        [
+          37.37771,
+          -5.73231
+        ],
+        [
+          37.36779,
+          -5.7186
+        ],
+        [
+          37.37411,
+          -5.70036
+        ],
+        [
+          37.3886,
+          -5.69179
+        ]
+      ]
+    },
+    {
+      "ineCode": "41016",
+      "name": "Bollullos de la Mitación",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.3397,
+      "lng": -6.1375,
+      "population": 11251,
+      "isCapital": false,
+      "outboundLaborable": 7763,
+      "inboundLaborable": 4638,
+      "outboundFestivo": 4658,
+      "inboundFestivo": 3438,
+      "tripsToCapitalLaborable": 4114,
+      "tripsToCapitalFestivo": 1876,
+      "capitalDependencyLaborable": 53.0,
+      "capitalDependencyFestivo": 40.3,
+      "netOutflowRatioLaborable": 1.67,
+      "netOutflowRatioFestivo": 1.35,
+      "dormitoryScoreLaborable": 70.4,
+      "dormitoryScoreFestivo": 55.1,
+      "workdayIndex": 1.67,
+      "avgDistanceKm": 10.4,
+      "boundaryCoords": [
+        [
+          37.3397,
+          -6.11256
+        ],
+        [
+          37.35813,
+          -6.11432
+        ],
+        [
+          37.36464,
+          -6.1375
+        ],
+        [
+          37.35309,
+          -6.15435
+        ],
+        [
+          37.3397,
+          -6.16983
+        ],
+        [
+          37.32171,
+          -6.16012
+        ],
+        [
+          37.32131,
+          -6.1375
+        ],
+        [
+          37.32184,
+          -6.11504
+        ],
+        [
+          37.3397,
+          -6.11256
+        ]
+      ]
+    },
+    {
+      "ineCode": "41070",
+      "name": "Palomares del Río",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.3227,
+      "lng": -6.0581,
+      "population": 9214,
+      "isCapital": false,
+      "outboundLaborable": 7279,
+      "inboundLaborable": 21043,
+      "outboundFestivo": 3931,
+      "inboundFestivo": 16146,
+      "tripsToCapitalLaborable": 4731,
+      "tripsToCapitalFestivo": 1942,
+      "capitalDependencyLaborable": 65.0,
+      "capitalDependencyFestivo": 49.4,
+      "netOutflowRatioLaborable": 0.35,
+      "netOutflowRatioFestivo": 0.24,
+      "dormitoryScoreLaborable": 61.0,
+      "dormitoryScoreFestivo": 46.6,
+      "workdayIndex": 1.85,
+      "avgDistanceKm": 7.5,
+      "boundaryCoords": [
+        [
+          37.3227,
+          -6.03875
+        ],
+        [
+          37.33089,
+          -6.04781
+        ],
+        [
+          37.33848,
+          -6.0581
+        ],
+        [
+          37.3338,
+          -6.07205
+        ],
+        [
+          37.3227,
+          -6.07243
+        ],
+        [
+          37.31174,
+          -6.07188
+        ],
+        [
+          37.30676,
+          -6.0581
+        ],
+        [
+          37.31425,
+          -6.04748
+        ],
+        [
+          37.3227,
+          -6.03875
+        ]
+      ]
+    },
+    {
+      "ineCode": "41087",
+      "name": "Sanlúcar la Mayor",
+      "comarca": "El Aljarafe",
+      "province": "sevilla",
+      "lat": 37.3863,
+      "lng": -6.2022,
+      "population": 14168,
+      "isCapital": false,
+      "outboundLaborable": 8217,
+      "inboundLaborable": 1917,
+      "outboundFestivo": 5259,
+      "inboundFestivo": 1448,
+      "tripsToCapitalLaborable": 3615,
+      "tripsToCapitalFestivo": 1759,
+      "capitalDependencyLaborable": 44.0,
+      "capitalDependencyFestivo": 33.4,
+      "netOutflowRatioLaborable": 4.29,
+      "netOutflowRatioFestivo": 3.63,
+      "dormitoryScoreLaborable": 70.3,
+      "dormitoryScoreFestivo": 61.1,
+      "workdayIndex": 1.56,
+      "avgDistanceKm": 12.9,
+      "boundaryCoords": [
+        [
+          37.3863,
+          -6.16381
+        ],
+        [
+          37.40785,
+          -6.17507
+        ],
+        [
+          37.40853,
+          -6.2022
+        ],
+        [
+          37.40747,
+          -6.22884
+        ],
+        [
+          37.3863,
+          -6.24115
+        ],
+        [
+          37.36983,
+          -6.22293
+        ],
+        [
+          37.35702,
+          -6.2022
+        ],
+        [
+          37.36416,
+          -6.17433
+        ],
+        [
+          37.3863,
+          -6.16381
+        ]
+      ]
+    }
+  ],
+  "comparison": {
+    "province": "sevilla",
+    "provinceName": "Sevilla",
+    "hourlyProfile": [
+      {
+        "hour": "00:00",
+        "laborableTrips": 4970,
+        "festivoTrips": 6085,
+        "capitalInboundLaborable": 2120,
+        "capitalInboundFestivo": 1954
+      },
+      {
+        "hour": "01:00",
+        "laborableTrips": 3106,
+        "festivoTrips": 4564,
+        "capitalInboundLaborable": 1325,
+        "capitalInboundFestivo": 1466
+      },
+      {
+        "hour": "02:00",
+        "laborableTrips": 2485,
+        "festivoTrips": 3423,
+        "capitalInboundLaborable": 1060,
+        "capitalInboundFestivo": 1099
+      },
+      {
+        "hour": "03:00",
+        "laborableTrips": 2485,
+        "festivoTrips": 2662,
+        "capitalInboundLaborable": 1060,
+        "capitalInboundFestivo": 855
+      },
+      {
+        "hour": "04:00",
+        "laborableTrips": 3727,
+        "festivoTrips": 2282,
+        "capitalInboundLaborable": 1590,
+        "capitalInboundFestivo": 733
+      },
+      {
+        "hour": "05:00",
+        "laborableTrips": 9318,
+        "festivoTrips": 2662,
+        "capitalInboundLaborable": 3975,
+        "capitalInboundFestivo": 855
+      },
+      {
+        "hour": "06:00",
+        "laborableTrips": 26091,
+        "festivoTrips": 3803,
+        "capitalInboundLaborable": 11130,
+        "capitalInboundFestivo": 1221
+      },
+      {
+        "hour": "07:00",
+        "laborableTrips": 55288,
+        "festivoTrips": 6085,
+        "capitalInboundLaborable": 35624,
+        "capitalInboundFestivo": 1954
+      },
+      {
+        "hour": "08:00",
+        "laborableTrips": 64606,
+        "festivoTrips": 10649,
+        "capitalInboundLaborable": 41628,
+        "capitalInboundFestivo": 3420
+      },
+      {
+        "hour": "09:00",
+        "laborableTrips": 44727,
+        "festivoTrips": 18637,
+        "capitalInboundLaborable": 28820,
+        "capitalInboundFestivo": 5985
+      },
+      {
+        "hour": "10:00",
+        "laborableTrips": 34788,
+        "festivoTrips": 28145,
+        "capitalInboundLaborable": 14841,
+        "capitalInboundFestivo": 9039
+      },
+      {
+        "hour": "11:00",
+        "laborableTrips": 33545,
+        "festivoTrips": 34611,
+        "capitalInboundLaborable": 14310,
+        "capitalInboundFestivo": 11115
+      },
+      {
+        "hour": "12:00",
+        "laborableTrips": 36030,
+        "festivoTrips": 36512,
+        "capitalInboundLaborable": 15371,
+        "capitalInboundFestivo": 11726
+      },
+      {
+        "hour": "13:00",
+        "laborableTrips": 41000,
+        "festivoTrips": 33470,
+        "capitalInboundLaborable": 17491,
+        "capitalInboundFestivo": 10749
+      },
+      {
+        "hour": "14:00",
+        "laborableTrips": 48455,
+        "festivoTrips": 28145,
+        "capitalInboundLaborable": 15503,
+        "capitalInboundFestivo": 9039
+      },
+      {
+        "hour": "15:00",
+        "laborableTrips": 38515,
+        "festivoTrips": 22060,
+        "capitalInboundLaborable": 12323,
+        "capitalInboundFestivo": 7084
+      },
+      {
+        "hour": "16:00",
+        "laborableTrips": 31682,
+        "festivoTrips": 21679,
+        "capitalInboundLaborable": 13515,
+        "capitalInboundFestivo": 6962
+      },
+      {
+        "hour": "17:00",
+        "laborableTrips": 34167,
+        "festivoTrips": 24342,
+        "capitalInboundLaborable": 14575,
+        "capitalInboundFestivo": 7817
+      },
+      {
+        "hour": "18:00",
+        "laborableTrips": 36652,
+        "festivoTrips": 25863,
+        "capitalInboundLaborable": 11727,
+        "capitalInboundFestivo": 8306
+      },
+      {
+        "hour": "19:00",
+        "laborableTrips": 29818,
+        "festivoTrips": 23201,
+        "capitalInboundLaborable": 9540,
+        "capitalInboundFestivo": 7451
+      },
+      {
+        "hour": "20:00",
+        "laborableTrips": 19879,
+        "festivoTrips": 17496,
+        "capitalInboundLaborable": 8480,
+        "capitalInboundFestivo": 5619
+      },
+      {
+        "hour": "21:00",
+        "laborableTrips": 10561,
+        "festivoTrips": 11790,
+        "capitalInboundLaborable": 4505,
+        "capitalInboundFestivo": 3786
+      },
+      {
+        "hour": "22:00",
+        "laborableTrips": 5591,
+        "festivoTrips": 7226,
+        "capitalInboundLaborable": 2385,
+        "capitalInboundFestivo": 2321
+      },
+      {
+        "hour": "23:00",
+        "laborableTrips": 3727,
+        "festivoTrips": 4944,
+        "capitalInboundLaborable": 1590,
+        "capitalInboundFestivo": 1588
+      }
+    ],
+    "comarcaComparison": [
+      {
+        "comarca": "El Aljarafe",
+        "laborableTrips": 184422,
+        "festivoTrips": 102848,
+        "deltaPct": -44.2,
+        "dormitoryCount": 11
+      },
+      {
+        "comarca": "Comarca Metropolitana",
+        "laborableTrips": 113967,
+        "festivoTrips": 66878,
+        "deltaPct": -41.3,
+        "dormitoryCount": 2
+      },
+      {
+        "comarca": "Los Alcores",
+        "laborableTrips": 87534,
+        "festivoTrips": 54677,
+        "deltaPct": -37.5,
+        "dormitoryCount": 2
+      },
+      {
+        "comarca": "La Vega",
+        "laborableTrips": 48747,
+        "festivoTrips": 27983,
+        "deltaPct": -42.6,
+        "dormitoryCount": 3
+      },
+      {
+        "comarca": "Campiña de Sevilla",
+        "laborableTrips": 24825,
+        "festivoTrips": 17130,
+        "deltaPct": -31.0,
+        "dormitoryCount": 0
+      },
+      {
+        "comarca": "Bajo Guadalquivir",
+        "laborableTrips": 20122,
+        "festivoTrips": 13482,
+        "deltaPct": -33.0,
+        "dormitoryCount": 0
+      },
+      {
+        "comarca": "Vega Media",
+        "laborableTrips": 9173,
+        "festivoTrips": 5779,
+        "deltaPct": -37.0,
+        "dormitoryCount": 1
+      }
+    ],
+    "distanceDistribution": [
+      {
+        "bucket": "< 5 km",
+        "laborableTrips": 100601,
+        "festivoTrips": 74261
+      },
+      {
+        "bucket": "5–10 km",
+        "laborableTrips": 203725,
+        "festivoTrips": 116531
+      },
+      {
+        "bucket": "10–20 km",
+        "laborableTrips": 261005,
+        "festivoTrips": 155630
+      },
+      {
+        "bucket": "20–35 km",
+        "laborableTrips": 55881,
+        "festivoTrips": 33916
+      },
+      {
+        "bucket": "> 35 km",
+        "laborableTrips": 0,
+        "festivoTrips": 0
+      }
+    ]
+  }
+}

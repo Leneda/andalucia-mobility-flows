@@ -1,0 +1,44 @@
+{
+  "pythonVersion": "3.13",
+  "engine": "python-stdlib (pandas-compatible)",
+  "scriptPath": "pipeline/run_pipeline.py",
+  "streamlitPath": "pipeline/streamlit_app.py",
+  "mitmaDataset": "MITMA Matrices OD Municipales (Laborable vs Festivo)",
+  "deraLayer": "DERA 13_01_TerminoMunicipal (IECA Andalucía, WGS84)",
+  "provincesCovered": [
+    "Sevilla",
+    "Málaga"
+  ],
+  "totalRecordsProcessed": 261,
+  "generatedAt": "2026-12-15T10:53:00.783254+00:00",
+  "steps": [
+    {
+      "id": "ingest-mitma",
+      "name": "Ingesta y normalización de matrices OD del MITMA",
+      "tool": "Python + Pandas",
+      "status": "completado",
+      "records": 261
+    },
+    {
+      "id": "join-dera",
+      "name": "Cruce espacial con cartografía municipal DERA (IECA)",
+      "tool": "GeoPandas / WGS84",
+      "status": "completado",
+      "records": 46
+    },
+    {
+      "id": "detect-dormitory",
+      "name": "Cálculo de dependencia de capital y detección de pueblos dormitorio",
+      "tool": "Python ETL",
+      "status": "completado",
+      "records": 44
+    },
+    {
+      "id": "export-artifacts",
+      "name": "Exportación de datasets JSON/CSV para Dashboard y Streamlit",
+      "tool": "CSV / JSON",
+      "status": "completado",
+      "records": 6
+    }
+  ]
+}

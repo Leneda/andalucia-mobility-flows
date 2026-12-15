@@ -1,0 +1,23 @@
+ineCode,name,comarca,population,outboundLaborable,inboundLaborable,tripsToCapitalLaborable,capitalDependencyLaborable,netOutflowRatioLaborable,dormitoryScoreLaborable,outboundFestivo,workdayIndex,avgDistanceKm
+29067,Málaga,Málaga - Costa del Sol,586384,126645,239895,0,0.0,0.53,0.0,113910,1.11,24.4
+29082,Rincón de la Victoria,La Axarquía,51300,40527,20006,27558,68.0,2.03,84.9,24721,1.64,11.2
+29901,Torremolinos,Costa del Sol Occidental,70434,53529,36374,32653,61.0,1.47,69.2,44965,1.19,10.4
+29007,Alhaurín de la Torre,Valle del Guadalhorce,43674,35376,34947,24409,69.0,1.01,72.4,19811,1.79,12.0
+29025,Benalmádena,Costa del Sol Occidental,75801,54577,40108,29472,54.0,1.36,63.3,44753,1.22,11.4
+29038,Cártama,Valle del Guadalhorce,28412,21877,13890,14001,64.0,1.58,76.8,12470,1.75,15.1
+29054,Fuengirola,Costa del Sol Occidental,85598,54782,42487,19722,36.0,1.29,50.2,47113,1.16,15.7
+29070,Mijas,Costa del Sol Occidental,91691,60516,42210,22996,38.0,1.43,53.9,49018,1.23,13.5
+29069,Marbella,Costa del Sol Occidental,156295,70334,24407,14770,21.0,2.88,51.9,64003,1.1,27.2
+29094,Vélez-Málaga,La Axarquía,85377,43541,16555,16981,39.0,2.63,65.5,32221,1.35,20.9
+29008,Alhaurín el Grande,Valle del Guadalhorce,26825,16364,50549,7200,44.0,0.32,44.8,10472,1.56,15.2
+29042,Coín,Valle del Guadalhorce,25023,13763,43850,5092,37.0,0.31,39.8,9084,1.52,17.5
+29012,Álora,Valle del Guadalhorce,13512,7837,3503,3762,48.0,2.24,73.3,4859,1.61,18.6
+29080,Pizarra,Valle del Guadalhorce,9945,6365,7635,3373,53.0,0.83,58.6,3818,1.67,17.8
+29092,Totalán,La Axarquía,769,387,12427,387,100.0,0.03,80.4,171,2.26,12.1
+29071,Moclinejo,La Axarquía,1245,711,19839,539,75.8,0.04,62.9,408,1.74,12.9
+29039,Casabermeja,Montes de Málaga,3994,2716,8027,1630,60.0,0.34,56.5,1602,1.7,16.1
+29011,Almogía,Montes de Málaga,4012,2648,5488,1536,58.0,0.48,56.7,1616,1.64,14.8
+29043,Colmenar,La Axarquía,3538,2087,3487,981,47.0,0.6,50.5,1357,1.54,16.7
+29051,Estepona,Costa del Sol Occidental,76975,32329,3551,5173,16.0,9.1,48.6,29744,1.09,41.0
+29015,Antequera,Comarca de Antequera,41318,17767,3794,5152,29.0,4.68,59.9,12083,1.47,24.7
+29075,Nerja,La Axarquía,21811,10033,1682,2508,25.0,5.96,54.1,9531,1.05,32.9

@@ -1,0 +1,3316 @@
+{
+  "province": "malaga",
+  "provinceName": "Málaga",
+  "capitalCode": "29067",
+  "capitalName": "Málaga",
+  "generatedAt": "2026-12-15T10:53:00.792881+00:00",
+  "dataSource": "MITMA Estudio de Movilidad con Big Data (v2) + Cartografía DERA (IECA Andalucía)",
+  "totalMunicipalities": 22,
+  "totalFlows": 100,
+  "flows": [
+    {
+      "id": "29901-29067",
+      "originCode": "29901",
+      "originName": "Torremolinos",
+      "originLat": 36.6203,
+      "originLng": -4.4998,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 32653,
+      "tripsFestivo": 23314,
+      "deltaPct": -28.6,
+      "distanceKm": 13.2,
+      "isToCapital": true,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29025-29067",
+      "originCode": "29025",
+      "originName": "Benalmádena",
+      "originLat": 36.5988,
+      "originLng": -4.5168,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 29472,
+      "tripsFestivo": 20542,
+      "deltaPct": -30.3,
+      "distanceKm": 16.1,
+      "isToCapital": true,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29069-29042",
+      "originCode": "29069",
+      "originName": "Marbella",
+      "originLat": 36.5099,
+      "originLng": -4.8864,
+      "destCode": "29042",
+      "destName": "Coín",
+      "destLat": 36.6591,
+      "destLng": -4.7586,
+      "tripsLaborable": 27782,
+      "tripsFestivo": 26241,
+      "deltaPct": -5.5,
+      "distanceKm": 20.1,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29082-29067",
+      "originCode": "29082",
+      "originName": "Rincón de la Victoria",
+      "originLat": 36.7172,
+      "originLng": -4.2797,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 27558,
+      "tripsFestivo": 12776,
+      "deltaPct": -53.6,
+      "distanceKm": 12.6,
+      "isToCapital": true,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29007-29067",
+      "originCode": "29007",
+      "originName": "Alhaurín de la Torre",
+      "originLat": 36.6623,
+      "originLng": -4.5606,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 24409,
+      "tripsFestivo": 10389,
+      "deltaPct": -57.4,
+      "distanceKm": 14.0,
+      "isToCapital": true,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29070-29067",
+      "originCode": "29070",
+      "originName": "Mijas",
+      "originLat": 36.5957,
+      "originLng": -4.6373,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 22996,
+      "tripsFestivo": 15833,
+      "deltaPct": -31.1,
+      "distanceKm": 23.8,
+      "isToCapital": true,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29054-29067",
+      "originCode": "29054",
+      "originName": "Fuengirola",
+      "originLat": 36.5399,
+      "originLng": -4.6247,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 19722,
+      "tripsFestivo": 14417,
+      "deltaPct": -26.9,
+      "distanceKm": 27.1,
+      "isToCapital": true,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29070-29054",
+      "originCode": "29070",
+      "originName": "Mijas",
+      "originLat": 36.5957,
+      "originLng": -4.6373,
+      "destCode": "29054",
+      "destName": "Fuengirola",
+      "destLat": 36.5399,
+      "destLng": -4.6247,
+      "tripsLaborable": 18760,
+      "tripsFestivo": 16592,
+      "deltaPct": -11.6,
+      "distanceKm": 6.3,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29067-29901",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29901",
+      "destName": "Torremolinos",
+      "destLat": 36.6203,
+      "destLng": -4.4998,
+      "tripsLaborable": 18338,
+      "tripsFestivo": 18177,
+      "deltaPct": -0.9,
+      "distanceKm": 13.2,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29054-29070",
+      "originCode": "29054",
+      "originName": "Fuengirola",
+      "originLat": 36.5399,
+      "originLng": -4.6247,
+      "destCode": "29070",
+      "destName": "Mijas",
+      "destLat": 36.5957,
+      "destLng": -4.6373,
+      "tripsLaborable": 17530,
+      "tripsFestivo": 16348,
+      "deltaPct": -6.7,
+      "distanceKm": 6.3,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29094-29067",
+      "originCode": "29094",
+      "originName": "Vélez-Málaga",
+      "originLat": 36.7824,
+      "originLng": -4.1024,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 16981,
+      "tripsFestivo": 9550,
+      "deltaPct": -43.8,
+      "distanceKm": 29.2,
+      "isToCapital": true,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29069-29008",
+      "originCode": "29069",
+      "originName": "Marbella",
+      "originLat": 36.5099,
+      "originLng": -4.8864,
+      "destCode": "29008",
+      "destName": "Alhaurín el Grande",
+      "destLat": 36.6431,
+      "destLng": -4.6873,
+      "tripsLaborable": 16669,
+      "tripsFestivo": 15745,
+      "deltaPct": -5.5,
+      "distanceKm": 23.1,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29067-29025",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29025",
+      "destName": "Benalmádena",
+      "destLat": 36.5988,
+      "destLng": -4.5168,
+      "tripsLaborable": 15862,
+      "tripsFestivo": 15348,
+      "deltaPct": -3.2,
+      "distanceKm": 16.1,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29069-29067",
+      "originCode": "29069",
+      "originName": "Marbella",
+      "originLat": 36.5099,
+      "originLng": -4.8864,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 14770,
+      "tripsFestivo": 11521,
+      "deltaPct": -22.0,
+      "distanceKm": 47.7,
+      "isToCapital": true,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29038-29067",
+      "originCode": "29038",
+      "originName": "Cártama",
+      "originLat": 36.7115,
+      "originLng": -4.6305,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 14001,
+      "tripsFestivo": 6065,
+      "deltaPct": -56.7,
+      "distanceKm": 18.7,
+      "isToCapital": true,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29051-29069",
+      "originCode": "29051",
+      "originName": "Estepona",
+      "originLat": 36.4256,
+      "originLng": -5.1459,
+      "destCode": "29069",
+      "destName": "Marbella",
+      "destLat": 36.5099,
+      "destLng": -4.8864,
+      "tripsLaborable": 13578,
+      "tripsFestivo": 12195,
+      "deltaPct": -10.2,
+      "distanceKm": 25.0,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29094-29071",
+      "originCode": "29094",
+      "originName": "Vélez-Málaga",
+      "originLat": 36.7824,
+      "originLng": -4.1024,
+      "destCode": "29071",
+      "destName": "Moclinejo",
+      "destLat": 36.7717,
+      "destLng": -4.2557,
+      "tripsLaborable": 13280,
+      "tripsFestivo": 11336,
+      "deltaPct": -14.6,
+      "distanceKm": 13.7,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29067-29070",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29070",
+      "destName": "Mijas",
+      "destLat": 36.5957,
+      "destLng": -4.6373,
+      "tripsLaborable": 12735,
+      "tripsFestivo": 12172,
+      "deltaPct": -4.4,
+      "distanceKm": 23.8,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29067-29054",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29054",
+      "destName": "Fuengirola",
+      "destLat": 36.5399,
+      "destLng": -4.6247,
+      "tripsLaborable": 12614,
+      "tripsFestivo": 12801,
+      "deltaPct": 1.5,
+      "distanceKm": 27.1,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29025-29901",
+      "originCode": "29025",
+      "originName": "Benalmádena",
+      "originLat": 36.5988,
+      "originLng": -4.5168,
+      "destCode": "29901",
+      "destName": "Torremolinos",
+      "destLat": 36.6203,
+      "destLng": -4.4998,
+      "tripsLaborable": 12552,
+      "tripsFestivo": 12106,
+      "deltaPct": -3.6,
+      "distanceKm": 2.8,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29070-29008",
+      "originCode": "29070",
+      "originName": "Mijas",
+      "originLat": 36.5957,
+      "originLng": -4.6373,
+      "destCode": "29008",
+      "destName": "Alhaurín el Grande",
+      "destLat": 36.6431,
+      "destLng": -4.6873,
+      "tripsLaborable": 11256,
+      "tripsFestivo": 9956,
+      "deltaPct": -11.5,
+      "distanceKm": 6.9,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29069-29054",
+      "originCode": "29069",
+      "originName": "Marbella",
+      "originLat": 36.5099,
+      "originLng": -4.8864,
+      "destCode": "29054",
+      "destName": "Fuengirola",
+      "destLat": 36.5399,
+      "destLng": -4.6247,
+      "tripsLaborable": 11113,
+      "tripsFestivo": 10496,
+      "deltaPct": -5.6,
+      "distanceKm": 23.6,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29067-29069",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29069",
+      "destName": "Marbella",
+      "destLat": 36.5099,
+      "destLng": -4.8864,
+      "tripsLaborable": 10829,
+      "tripsFestivo": 11628,
+      "deltaPct": 7.4,
+      "distanceKm": 47.7,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29067-29082",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29082",
+      "destName": "Rincón de la Victoria",
+      "destLat": 36.7172,
+      "destLng": -4.2797,
+      "tripsLaborable": 10533,
+      "tripsFestivo": 7582,
+      "deltaPct": -28.0,
+      "distanceKm": 12.6,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29054-29025",
+      "originCode": "29054",
+      "originName": "Fuengirola",
+      "originLat": 36.5399,
+      "originLng": -4.6247,
+      "destCode": "29025",
+      "destName": "Benalmádena",
+      "destLat": 36.5988,
+      "destLng": -4.5168,
+      "tripsLaborable": 10518,
+      "tripsFestivo": 9809,
+      "deltaPct": -6.7,
+      "distanceKm": 11.7,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29901-29025",
+      "originCode": "29901",
+      "originName": "Torremolinos",
+      "originLat": 36.6203,
+      "originLng": -4.4998,
+      "destCode": "29025",
+      "destName": "Benalmádena",
+      "destLat": 36.5988,
+      "destLng": -4.5168,
+      "tripsLaborable": 10438,
+      "tripsFestivo": 10826,
+      "deltaPct": 3.7,
+      "distanceKm": 2.8,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29067-29094",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29094",
+      "destName": "Vélez-Málaga",
+      "destLat": 36.7824,
+      "destLng": -4.1024,
+      "tripsLaborable": 10199,
+      "tripsFestivo": 8906,
+      "deltaPct": -12.7,
+      "distanceKm": 29.2,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29067-29007",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29007",
+      "destName": "Alhaurín de la Torre",
+      "destLat": 36.6623,
+      "destLng": -4.5606,
+      "tripsLaborable": 9710,
+      "tripsFestivo": 6416,
+      "deltaPct": -33.9,
+      "distanceKm": 14.0,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29051-29042",
+      "originCode": "29051",
+      "originName": "Estepona",
+      "originLat": 36.4256,
+      "originLng": -5.1459,
+      "destCode": "29042",
+      "destName": "Coín",
+      "destLat": 36.6591,
+      "destLng": -4.7586,
+      "tripsLaborable": 8147,
+      "tripsFestivo": 7317,
+      "deltaPct": -10.2,
+      "distanceKm": 43.3,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29094-29082",
+      "originCode": "29094",
+      "originName": "Vélez-Málaga",
+      "originLat": 36.7824,
+      "originLng": -4.1024,
+      "destCode": "29082",
+      "destName": "Rincón de la Victoria",
+      "destLat": 36.7172,
+      "destLng": -4.2797,
+      "tripsLaborable": 7968,
+      "tripsFestivo": 6801,
+      "deltaPct": -14.6,
+      "distanceKm": 17.4,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29025-29007",
+      "originCode": "29025",
+      "originName": "Benalmádena",
+      "originLat": 36.5988,
+      "originLng": -4.5168,
+      "destCode": "29007",
+      "destName": "Alhaurín de la Torre",
+      "destLat": 36.6623,
+      "destLng": -4.5606,
+      "tripsLaborable": 7532,
+      "tripsFestivo": 7263,
+      "deltaPct": -3.6,
+      "distanceKm": 8.1,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29070-29007",
+      "originCode": "29070",
+      "originName": "Mijas",
+      "originLat": 36.5957,
+      "originLng": -4.6373,
+      "destCode": "29007",
+      "destName": "Alhaurín de la Torre",
+      "destLat": 36.6623,
+      "destLng": -4.5606,
+      "tripsLaborable": 7504,
+      "tripsFestivo": 6637,
+      "deltaPct": -11.6,
+      "distanceKm": 10.1,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29008-29067",
+      "originCode": "29008",
+      "originName": "Alhaurín el Grande",
+      "originLat": 36.6431,
+      "originLng": -4.6873,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 7200,
+      "tripsFestivo": 3502,
+      "deltaPct": -51.4,
+      "distanceKm": 25.3,
+      "isToCapital": true,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29054-29008",
+      "originCode": "29054",
+      "originName": "Fuengirola",
+      "originLat": 36.5399,
+      "originLng": -4.6247,
+      "destCode": "29008",
+      "destName": "Alhaurín el Grande",
+      "destLat": 36.6431,
+      "destLng": -4.6873,
+      "tripsLaborable": 7012,
+      "tripsFestivo": 6539,
+      "deltaPct": -6.7,
+      "distanceKm": 12.8,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29082-29092",
+      "originCode": "29082",
+      "originName": "Rincón de la Victoria",
+      "originLat": 36.7172,
+      "originLng": -4.2797,
+      "destCode": "29092",
+      "destName": "Totalán",
+      "destLat": 36.7652,
+      "destLng": -4.2974,
+      "tripsLaborable": 6484,
+      "tripsFestivo": 5972,
+      "deltaPct": -7.9,
+      "distanceKm": 5.6,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29015-29039",
+      "originCode": "29015",
+      "originName": "Antequera",
+      "originLat": 37.0194,
+      "originLng": -4.5612,
+      "destCode": "29039",
+      "destName": "Casabermeja",
+      "destLat": 36.8943,
+      "destLng": -4.4272,
+      "tripsLaborable": 6308,
+      "tripsFestivo": 4710,
+      "deltaPct": -25.3,
+      "distanceKm": 18.3,
+      "isToCapital": false,
+      "comarca": "Comarca de Antequera"
+    },
+    {
+      "id": "29901-29007",
+      "originCode": "29901",
+      "originName": "Torremolinos",
+      "originLat": 36.6203,
+      "originLng": -4.4998,
+      "destCode": "29007",
+      "destName": "Alhaurín de la Torre",
+      "destLat": 36.6623,
+      "destLng": -4.5606,
+      "tripsLaborable": 6263,
+      "tripsFestivo": 6495,
+      "deltaPct": 3.7,
+      "distanceKm": 7.2,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29067-29038",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29038",
+      "destName": "Cártama",
+      "destLat": 36.7115,
+      "destLng": -4.6305,
+      "tripsLaborable": 5788,
+      "tripsFestivo": 3893,
+      "deltaPct": -32.7,
+      "distanceKm": 18.7,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29007-29901",
+      "originCode": "29007",
+      "originName": "Alhaurín de la Torre",
+      "originLat": 36.6623,
+      "originLng": -4.5606,
+      "destCode": "29901",
+      "destName": "Torremolinos",
+      "destLat": 36.6203,
+      "destLng": -4.4998,
+      "tripsLaborable": 5484,
+      "tripsFestivo": 4711,
+      "deltaPct": -14.1,
+      "distanceKm": 7.2,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29051-29008",
+      "originCode": "29051",
+      "originName": "Estepona",
+      "originLat": 36.4256,
+      "originLng": -5.1459,
+      "destCode": "29008",
+      "destName": "Alhaurín el Grande",
+      "destLat": 36.6431,
+      "destLng": -4.6873,
+      "tripsLaborable": 5431,
+      "tripsFestivo": 4878,
+      "deltaPct": -10.2,
+      "distanceKm": 47.6,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29094-29092",
+      "originCode": "29094",
+      "originName": "Vélez-Málaga",
+      "originLat": 36.7824,
+      "originLng": -4.1024,
+      "destCode": "29092",
+      "destName": "Totalán",
+      "destLat": 36.7652,
+      "destLng": -4.2974,
+      "tripsLaborable": 5312,
+      "tripsFestivo": 4534,
+      "deltaPct": -14.6,
+      "distanceKm": 17.5,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29051-29067",
+      "originCode": "29051",
+      "originName": "Estepona",
+      "originLat": 36.4256,
+      "originLng": -5.1459,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 5173,
+      "tripsFestivo": 5354,
+      "deltaPct": 3.5,
+      "distanceKm": 72.6,
+      "isToCapital": true,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29015-29067",
+      "originCode": "29015",
+      "originName": "Antequera",
+      "originLat": 37.0194,
+      "originLng": -4.5612,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 5152,
+      "tripsFestivo": 2663,
+      "deltaPct": -48.3,
+      "distanceKm": 35.4,
+      "isToCapital": true,
+      "comarca": "Comarca de Antequera"
+    },
+    {
+      "id": "29042-29067",
+      "originCode": "29042",
+      "originName": "Coín",
+      "originLat": 36.6591,
+      "originLng": -4.7586,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 5092,
+      "tripsFestivo": 2554,
+      "deltaPct": -49.8,
+      "distanceKm": 30.9,
+      "isToCapital": true,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29025-29070",
+      "originCode": "29025",
+      "originName": "Benalmádena",
+      "originLat": 36.5988,
+      "originLng": -4.5168,
+      "destCode": "29070",
+      "destName": "Mijas",
+      "destLat": 36.5957,
+      "destLng": -4.6373,
+      "tripsLaborable": 5021,
+      "tripsFestivo": 4842,
+      "deltaPct": -3.6,
+      "distanceKm": 10.8,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29008-29042",
+      "originCode": "29008",
+      "originName": "Alhaurín el Grande",
+      "originLat": 36.6431,
+      "originLng": -4.6873,
+      "destCode": "29042",
+      "destName": "Coín",
+      "destLat": 36.6591,
+      "destLng": -4.7586,
+      "tripsLaborable": 4582,
+      "tripsFestivo": 3485,
+      "deltaPct": -23.9,
+      "distanceKm": 6.6,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29042-29008",
+      "originCode": "29042",
+      "originName": "Coín",
+      "originLat": 36.6591,
+      "originLng": -4.7586,
+      "destCode": "29008",
+      "destName": "Alhaurín el Grande",
+      "destLat": 36.6431,
+      "destLng": -4.6873,
+      "tripsLaborable": 4336,
+      "tripsFestivo": 3265,
+      "deltaPct": -24.7,
+      "distanceKm": 6.6,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29901-29070",
+      "originCode": "29901",
+      "originName": "Torremolinos",
+      "originLat": 36.6203,
+      "originLng": -4.4998,
+      "destCode": "29070",
+      "destName": "Mijas",
+      "destLat": 36.5957,
+      "destLng": -4.6373,
+      "tripsLaborable": 4175,
+      "tripsFestivo": 4330,
+      "deltaPct": 3.7,
+      "distanceKm": 12.6,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29038-29007",
+      "originCode": "29038",
+      "originName": "Cártama",
+      "originLat": 36.7115,
+      "originLng": -4.6305,
+      "destCode": "29007",
+      "destName": "Alhaurín de la Torre",
+      "destLat": 36.6623,
+      "destLng": -4.5606,
+      "tripsLaborable": 3938,
+      "tripsFestivo": 3202,
+      "deltaPct": -18.7,
+      "distanceKm": 8.3,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29082-29071",
+      "originCode": "29082",
+      "originName": "Rincón de la Victoria",
+      "originLat": 36.7172,
+      "originLng": -4.2797,
+      "destCode": "29071",
+      "destName": "Moclinejo",
+      "destLat": 36.7717,
+      "destLng": -4.2557,
+      "tripsLaborable": 3891,
+      "tripsFestivo": 3584,
+      "deltaPct": -7.9,
+      "distanceKm": 6.4,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29015-29011",
+      "originCode": "29015",
+      "originName": "Antequera",
+      "originLat": 37.0194,
+      "originLng": -4.5612,
+      "destCode": "29011",
+      "destName": "Almogía",
+      "destLat": 36.8253,
+      "destLng": -4.5393,
+      "tripsLaborable": 3784,
+      "tripsFestivo": 2826,
+      "deltaPct": -25.3,
+      "distanceKm": 21.7,
+      "isToCapital": false,
+      "comarca": "Comarca de Antequera"
+    },
+    {
+      "id": "29012-29067",
+      "originCode": "29012",
+      "originName": "Álora",
+      "originLat": 36.8231,
+      "originLng": -4.7031,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 3762,
+      "tripsFestivo": 1773,
+      "deltaPct": -52.9,
+      "distanceKm": 27.5,
+      "isToCapital": true,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29075-29094",
+      "originCode": "29075",
+      "originName": "Nerja",
+      "originLat": 36.7585,
+      "originLng": -3.8758,
+      "destCode": "29094",
+      "destName": "Vélez-Málaga",
+      "destLat": 36.7824,
+      "destLng": -4.1024,
+      "tripsLaborable": 3762,
+      "tripsFestivo": 3753,
+      "deltaPct": -0.2,
+      "distanceKm": 20.4,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29067-29015",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29015",
+      "destName": "Antequera",
+      "destLat": 37.0194,
+      "destLng": -4.5612,
+      "tripsLaborable": 3577,
+      "tripsFestivo": 2870,
+      "deltaPct": -19.8,
+      "distanceKm": 35.4,
+      "isToCapital": false,
+      "comarca": "Comarca de Antequera"
+    },
+    {
+      "id": "29067-29051",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29051",
+      "destName": "Estepona",
+      "destLat": 36.4256,
+      "destLng": -5.1459,
+      "tripsLaborable": 3551,
+      "tripsFestivo": 3855,
+      "deltaPct": 8.6,
+      "distanceKm": 72.6,
+      "isToCapital": false,
+      "comarca": "Costa del Sol Occidental"
+    },
+    {
+      "id": "29067-29008",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29008",
+      "destName": "Alhaurín el Grande",
+      "destLat": 36.6431,
+      "destLng": -4.6873,
+      "tripsLaborable": 3482,
+      "tripsFestivo": 2630,
+      "deltaPct": -24.5,
+      "distanceKm": 25.3,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29080-29067",
+      "originCode": "29080",
+      "originName": "Pizarra",
+      "originLat": 36.7654,
+      "originLng": -4.7086,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 3373,
+      "tripsFestivo": 1538,
+      "deltaPct": -54.4,
+      "distanceKm": 26.1,
+      "isToCapital": true,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29007-29025",
+      "originCode": "29007",
+      "originName": "Alhaurín de la Torre",
+      "originLat": 36.6623,
+      "originLng": -4.5606,
+      "destCode": "29025",
+      "destName": "Benalmádena",
+      "destLat": 36.5988,
+      "destLng": -4.5168,
+      "tripsLaborable": 3290,
+      "tripsFestivo": 2827,
+      "deltaPct": -14.1,
+      "distanceKm": 8.1,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29008-29070",
+      "originCode": "29008",
+      "originName": "Alhaurín el Grande",
+      "originLat": 36.6431,
+      "originLng": -4.6873,
+      "destCode": "29070",
+      "destName": "Mijas",
+      "destLat": 36.5957,
+      "destLng": -4.6373,
+      "tripsLaborable": 2749,
+      "tripsFestivo": 2091,
+      "deltaPct": -23.9,
+      "distanceKm": 6.9,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29067-29042",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29042",
+      "destName": "Coín",
+      "destLat": 36.6591,
+      "destLng": -4.7586,
+      "tripsLaborable": 2741,
+      "tripsFestivo": 2135,
+      "deltaPct": -22.1,
+      "distanceKm": 30.9,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29042-29080",
+      "originCode": "29042",
+      "originName": "Coín",
+      "originLat": 36.6591,
+      "originLng": -4.7586,
+      "destCode": "29080",
+      "destName": "Pizarra",
+      "destLat": 36.7654,
+      "destLng": -4.7086,
+      "tripsLaborable": 2601,
+      "tripsFestivo": 1959,
+      "deltaPct": -24.7,
+      "distanceKm": 12.6,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29082-29094",
+      "originCode": "29082",
+      "originName": "Rincón de la Victoria",
+      "originLat": 36.7172,
+      "originLng": -4.2797,
+      "destCode": "29094",
+      "destName": "Vélez-Málaga",
+      "destLat": 36.7824,
+      "destLng": -4.1024,
+      "tripsLaborable": 2594,
+      "tripsFestivo": 2389,
+      "deltaPct": -7.9,
+      "distanceKm": 17.4,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29015-29043",
+      "originCode": "29015",
+      "originName": "Antequera",
+      "originLat": 37.0194,
+      "originLng": -4.5612,
+      "destCode": "29043",
+      "destName": "Colmenar",
+      "destLat": 36.9056,
+      "destLng": -4.3364,
+      "tripsLaborable": 2523,
+      "tripsFestivo": 1884,
+      "deltaPct": -25.3,
+      "distanceKm": 23.6,
+      "isToCapital": false,
+      "comarca": "Comarca de Antequera"
+    },
+    {
+      "id": "29075-29067",
+      "originCode": "29075",
+      "originName": "Nerja",
+      "originLat": 36.7585,
+      "originLng": -3.8758,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 2508,
+      "tripsFestivo": 2025,
+      "deltaPct": -19.3,
+      "distanceKm": 48.8,
+      "isToCapital": true,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29038-29008",
+      "originCode": "29038",
+      "originName": "Cártama",
+      "originLat": 36.7115,
+      "originLng": -4.6305,
+      "destCode": "29008",
+      "destName": "Alhaurín el Grande",
+      "destLat": 36.6431,
+      "destLng": -4.6873,
+      "tripsLaborable": 2363,
+      "tripsFestivo": 1922,
+      "deltaPct": -18.7,
+      "distanceKm": 9.1,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29075-29071",
+      "originCode": "29075",
+      "originName": "Nerja",
+      "originLat": 36.7585,
+      "originLng": -3.8758,
+      "destCode": "29071",
+      "destName": "Moclinejo",
+      "destLat": 36.7717,
+      "destLng": -4.2557,
+      "tripsLaborable": 2258,
+      "tripsFestivo": 2252,
+      "deltaPct": -0.3,
+      "distanceKm": 33.9,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29007-29038",
+      "originCode": "29007",
+      "originName": "Alhaurín de la Torre",
+      "originLat": 36.6623,
+      "originLng": -4.5606,
+      "destCode": "29038",
+      "destName": "Cártama",
+      "destLat": 36.7115,
+      "destLng": -4.6305,
+      "tripsLaborable": 2193,
+      "tripsFestivo": 1884,
+      "deltaPct": -14.1,
+      "distanceKm": 8.3,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29012-29080",
+      "originCode": "29012",
+      "originName": "Álora",
+      "originLat": 36.8231,
+      "originLng": -4.7031,
+      "destCode": "29080",
+      "destName": "Pizarra",
+      "destLat": 36.7654,
+      "destLng": -4.7086,
+      "tripsLaborable": 2038,
+      "tripsFestivo": 1543,
+      "deltaPct": -24.3,
+      "distanceKm": 6.4,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29008-29038",
+      "originCode": "29008",
+      "originName": "Alhaurín el Grande",
+      "originLat": 36.6431,
+      "originLng": -4.6873,
+      "destCode": "29038",
+      "destName": "Cártama",
+      "destLat": 36.7115,
+      "destLng": -4.6305,
+      "tripsLaborable": 1833,
+      "tripsFestivo": 1394,
+      "deltaPct": -23.9,
+      "distanceKm": 9.1,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29042-29038",
+      "originCode": "29042",
+      "originName": "Coín",
+      "originLat": 36.6591,
+      "originLng": -4.7586,
+      "destCode": "29038",
+      "destName": "Cártama",
+      "destLat": 36.7115,
+      "destLng": -4.6305,
+      "tripsLaborable": 1734,
+      "tripsFestivo": 1306,
+      "deltaPct": -24.7,
+      "distanceKm": 12.8,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29067-29075",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29075",
+      "destName": "Nerja",
+      "destLat": 36.7585,
+      "destLng": -3.8758,
+      "tripsLaborable": 1682,
+      "tripsFestivo": 1886,
+      "deltaPct": 12.1,
+      "distanceKm": 48.8,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29067-29012",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29012",
+      "destName": "Álora",
+      "destLat": 36.8231,
+      "destLng": -4.7031,
+      "tripsLaborable": 1673,
+      "tripsFestivo": 1224,
+      "deltaPct": -26.8,
+      "distanceKm": 27.5,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29039-29067",
+      "originCode": "29039",
+      "originName": "Casabermeja",
+      "originLat": 36.8943,
+      "originLng": -4.4272,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 1630,
+      "tripsFestivo": 731,
+      "deltaPct": -55.2,
+      "distanceKm": 19.2,
+      "isToCapital": true,
+      "comarca": "Montes de Málaga"
+    },
+    {
+      "id": "29038-29080",
+      "originCode": "29038",
+      "originName": "Cártama",
+      "originLat": 36.7115,
+      "originLng": -4.6305,
+      "destCode": "29080",
+      "destName": "Pizarra",
+      "destLat": 36.7654,
+      "destLng": -4.7086,
+      "tripsLaborable": 1575,
+      "tripsFestivo": 1281,
+      "deltaPct": -18.7,
+      "distanceKm": 9.2,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29011-29067",
+      "originCode": "29011",
+      "originName": "Almogía",
+      "originLat": 36.8253,
+      "originLng": -4.5393,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 1536,
+      "tripsFestivo": 712,
+      "deltaPct": -53.6,
+      "distanceKm": 15.6,
+      "isToCapital": true,
+      "comarca": "Montes de Málaga"
+    },
+    {
+      "id": "29075-29082",
+      "originCode": "29075",
+      "originName": "Nerja",
+      "originLat": 36.7585,
+      "originLng": -3.8758,
+      "destCode": "29082",
+      "destName": "Rincón de la Victoria",
+      "destLat": 36.7172,
+      "destLng": -4.2797,
+      "tripsLaborable": 1505,
+      "tripsFestivo": 1501,
+      "deltaPct": -0.3,
+      "distanceKm": 36.3,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29080-29012",
+      "originCode": "29080",
+      "originName": "Pizarra",
+      "originLat": 36.7654,
+      "originLng": -4.7086,
+      "destCode": "29012",
+      "destName": "Álora",
+      "destLat": 36.8231,
+      "destLng": -4.7031,
+      "tripsLaborable": 1496,
+      "tripsFestivo": 1140,
+      "deltaPct": -23.8,
+      "distanceKm": 6.4,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29067-29080",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29080",
+      "destName": "Pizarra",
+      "destLat": 36.7654,
+      "destLng": -4.7086,
+      "tripsLaborable": 1421,
+      "tripsFestivo": 1006,
+      "deltaPct": -29.2,
+      "distanceKm": 26.1,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29012-29038",
+      "originCode": "29012",
+      "originName": "Álora",
+      "originLat": 36.8231,
+      "originLng": -4.7031,
+      "destCode": "29038",
+      "destName": "Cártama",
+      "destLat": 36.7115,
+      "destLng": -4.6305,
+      "tripsLaborable": 1222,
+      "tripsFestivo": 926,
+      "deltaPct": -24.2,
+      "distanceKm": 14.0,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29043-29067",
+      "originCode": "29043",
+      "originName": "Colmenar",
+      "originLat": 36.9056,
+      "originLng": -4.3364,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 981,
+      "tripsFestivo": 485,
+      "deltaPct": -50.6,
+      "distanceKm": 21.8,
+      "isToCapital": true,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29080-29038",
+      "originCode": "29080",
+      "originName": "Pizarra",
+      "originLat": 36.7654,
+      "originLng": -4.7086,
+      "destCode": "29038",
+      "destName": "Cártama",
+      "destLat": 36.7115,
+      "destLng": -4.6305,
+      "tripsLaborable": 898,
+      "tripsFestivo": 684,
+      "deltaPct": -23.8,
+      "distanceKm": 9.2,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29012-29011",
+      "originCode": "29012",
+      "originName": "Álora",
+      "originLat": 36.8231,
+      "originLng": -4.7031,
+      "destCode": "29011",
+      "destName": "Almogía",
+      "destLat": 36.8253,
+      "destLng": -4.5393,
+      "tripsLaborable": 815,
+      "tripsFestivo": 617,
+      "deltaPct": -24.3,
+      "distanceKm": 14.6,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29067-29039",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29039",
+      "destName": "Casabermeja",
+      "destLat": 36.8943,
+      "destLng": -4.4272,
+      "tripsLaborable": 610,
+      "tripsFestivo": 425,
+      "deltaPct": -30.3,
+      "distanceKm": 19.2,
+      "isToCapital": false,
+      "comarca": "Montes de Málaga"
+    },
+    {
+      "id": "29080-29042",
+      "originCode": "29080",
+      "originName": "Pizarra",
+      "originLat": 36.7654,
+      "originLng": -4.7086,
+      "destCode": "29042",
+      "destName": "Coín",
+      "destLat": 36.6591,
+      "destLng": -4.7586,
+      "tripsLaborable": 598,
+      "tripsFestivo": 456,
+      "deltaPct": -23.7,
+      "distanceKm": 12.6,
+      "isToCapital": false,
+      "comarca": "Valle del Guadalhorce"
+    },
+    {
+      "id": "29067-29011",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29011",
+      "destName": "Almogía",
+      "destLat": 36.8253,
+      "destLng": -4.5393,
+      "tripsLaborable": 563,
+      "tripsFestivo": 405,
+      "deltaPct": -28.1,
+      "distanceKm": 15.6,
+      "isToCapital": false,
+      "comarca": "Montes de Málaga"
+    },
+    {
+      "id": "29011-29039",
+      "originCode": "29011",
+      "originName": "Almogía",
+      "originLat": 36.8253,
+      "originLng": -4.5393,
+      "destCode": "29039",
+      "destName": "Casabermeja",
+      "destLat": 36.8943,
+      "destLng": -4.4272,
+      "tripsLaborable": 556,
+      "tripsFestivo": 452,
+      "deltaPct": -18.7,
+      "distanceKm": 12.6,
+      "isToCapital": false,
+      "comarca": "Montes de Málaga"
+    },
+    {
+      "id": "29043-29039",
+      "originCode": "29043",
+      "originName": "Colmenar",
+      "originLat": 36.9056,
+      "originLng": -4.3364,
+      "destCode": "29039",
+      "destName": "Casabermeja",
+      "destLat": 36.8943,
+      "destLng": -4.4272,
+      "tripsLaborable": 553,
+      "tripsFestivo": 436,
+      "deltaPct": -21.2,
+      "distanceKm": 8.2,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29039-29043",
+      "originCode": "29039",
+      "originName": "Casabermeja",
+      "originLat": 36.8943,
+      "originLng": -4.4272,
+      "destCode": "29043",
+      "destName": "Colmenar",
+      "destLat": 36.9056,
+      "destLng": -4.3364,
+      "tripsLaborable": 543,
+      "tripsFestivo": 436,
+      "deltaPct": -19.7,
+      "distanceKm": 8.2,
+      "isToCapital": false,
+      "comarca": "Montes de Málaga"
+    },
+    {
+      "id": "29071-29067",
+      "originCode": "29071",
+      "originName": "Moclinejo",
+      "originLat": 36.7717,
+      "originLng": -4.2557,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 539,
+      "tripsFestivo": 258,
+      "deltaPct": -52.1,
+      "distanceKm": 15.8,
+      "isToCapital": true,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29067-29043",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29043",
+      "destName": "Colmenar",
+      "destLat": 36.9056,
+      "destLng": -4.3364,
+      "tripsLaborable": 421,
+      "tripsFestivo": 323,
+      "deltaPct": -23.3,
+      "distanceKm": 21.8,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29092-29067",
+      "originCode": "29092",
+      "originName": "Totalán",
+      "originLat": 36.7652,
+      "originLng": -4.2974,
+      "destCode": "29067",
+      "destName": "Málaga",
+      "destLat": 36.7213,
+      "destLng": -4.4214,
+      "tripsLaborable": 387,
+      "tripsFestivo": 171,
+      "deltaPct": -55.8,
+      "distanceKm": 12.1,
+      "isToCapital": true,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29011-29012",
+      "originCode": "29011",
+      "originName": "Almogía",
+      "originLat": 36.8253,
+      "originLng": -4.5393,
+      "destCode": "29012",
+      "destName": "Álora",
+      "destLat": 36.8231,
+      "destLng": -4.7031,
+      "tripsLaborable": 334,
+      "tripsFestivo": 271,
+      "deltaPct": -18.9,
+      "distanceKm": 14.6,
+      "isToCapital": false,
+      "comarca": "Montes de Málaga"
+    },
+    {
+      "id": "29043-29092",
+      "originCode": "29043",
+      "originName": "Colmenar",
+      "originLat": 36.9056,
+      "originLng": -4.3364,
+      "destCode": "29092",
+      "destName": "Totalán",
+      "destLat": 36.7652,
+      "destLng": -4.2974,
+      "tripsLaborable": 332,
+      "tripsFestivo": 262,
+      "deltaPct": -21.1,
+      "distanceKm": 16.0,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29039-29011",
+      "originCode": "29039",
+      "originName": "Casabermeja",
+      "originLat": 36.8943,
+      "originLng": -4.4272,
+      "destCode": "29011",
+      "destName": "Almogía",
+      "destLat": 36.8253,
+      "destLng": -4.5393,
+      "tripsLaborable": 326,
+      "tripsFestivo": 261,
+      "deltaPct": -19.9,
+      "distanceKm": 12.6,
+      "isToCapital": false,
+      "comarca": "Montes de Málaga"
+    },
+    {
+      "id": "29011-29038",
+      "originCode": "29011",
+      "originName": "Almogía",
+      "originLat": 36.8253,
+      "originLng": -4.5393,
+      "destCode": "29038",
+      "destName": "Cártama",
+      "destLat": 36.7115,
+      "destLng": -4.6305,
+      "tripsLaborable": 222,
+      "tripsFestivo": 181,
+      "deltaPct": -18.5,
+      "distanceKm": 15.0,
+      "isToCapital": false,
+      "comarca": "Montes de Málaga"
+    },
+    {
+      "id": "29043-29071",
+      "originCode": "29043",
+      "originName": "Colmenar",
+      "originLat": 36.9056,
+      "originLng": -4.3364,
+      "destCode": "29071",
+      "destName": "Moclinejo",
+      "destLat": 36.7717,
+      "destLng": -4.2557,
+      "tripsLaborable": 221,
+      "tripsFestivo": 174,
+      "deltaPct": -21.3,
+      "distanceKm": 16.5,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29039-29015",
+      "originCode": "29039",
+      "originName": "Casabermeja",
+      "originLat": 36.8943,
+      "originLng": -4.4272,
+      "destCode": "29015",
+      "destName": "Antequera",
+      "destLat": 37.0194,
+      "destLng": -4.5612,
+      "tripsLaborable": 217,
+      "tripsFestivo": 174,
+      "deltaPct": -19.8,
+      "distanceKm": 18.3,
+      "isToCapital": false,
+      "comarca": "Montes de Málaga"
+    },
+    {
+      "id": "29067-29071",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29071",
+      "destName": "Moclinejo",
+      "destLat": 36.7717,
+      "destLng": -4.2557,
+      "tripsLaborable": 189,
+      "tripsFestivo": 141,
+      "deltaPct": -25.4,
+      "distanceKm": 15.8,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29071-29092",
+      "originCode": "29071",
+      "originName": "Moclinejo",
+      "originLat": 36.7717,
+      "originLng": -4.2557,
+      "destCode": "29092",
+      "destName": "Totalán",
+      "destLat": 36.7652,
+      "destLng": -4.2974,
+      "tripsLaborable": 172,
+      "tripsFestivo": 150,
+      "deltaPct": -12.8,
+      "distanceKm": 3.8,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    },
+    {
+      "id": "29067-29092",
+      "originCode": "29067",
+      "originName": "Málaga",
+      "originLat": 36.7213,
+      "originLng": -4.4214,
+      "destCode": "29092",
+      "destName": "Totalán",
+      "destLat": 36.7652,
+      "destLng": -4.2974,
+      "tripsLaborable": 127,
+      "tripsFestivo": 87,
+      "deltaPct": -31.5,
+      "distanceKm": 12.1,
+      "isToCapital": false,
+      "comarca": "La Axarquía"
+    }
+  ],
+  "municipalities": [
+    {
+      "ineCode": "29067",
+      "name": "Málaga",
+      "comarca": "Málaga - Costa del Sol",
+      "province": "malaga",
+      "lat": 36.7213,
+      "lng": -4.4214,
+      "population": 586384,
+      "isCapital": true,
+      "outboundLaborable": 126645,
+      "inboundLaborable": 239895,
+      "outboundFestivo": 113910,
+      "inboundFestivo": 146173,
+      "tripsToCapitalLaborable": 0,
+      "tripsToCapitalFestivo": 0,
+      "capitalDependencyLaborable": 0.0,
+      "capitalDependencyFestivo": 0.0,
+      "netOutflowRatioLaborable": 0.53,
+      "netOutflowRatioFestivo": 0.78,
+      "dormitoryScoreLaborable": 0.0,
+      "dormitoryScoreFestivo": 0.0,
+      "workdayIndex": 1.11,
+      "avgDistanceKm": 24.4,
+      "boundaryCoords": [
+        [
+          36.7213,
+          -4.3675
+        ],
+        [
+          36.75709,
+          -4.37675
+        ],
+        [
+          36.77731,
+          -4.4214
+        ],
+        [
+          36.75313,
+          -4.46111
+        ],
+        [
+          36.7213,
+          -4.48272
+        ],
+        [
+          36.68151,
+          -4.47104
+        ],
+        [
+          36.67456,
+          -4.4214
+        ],
+        [
+          36.68767,
+          -4.37944
+        ],
+        [
+          36.7213,
+          -4.3675
+        ]
+      ]
+    },
+    {
+      "ineCode": "29082",
+      "name": "Rincón de la Victoria",
+      "comarca": "La Axarquía",
+      "province": "malaga",
+      "lat": 36.7172,
+      "lng": -4.2797,
+      "population": 51300,
+      "isCapital": false,
+      "outboundLaborable": 40527,
+      "inboundLaborable": 20006,
+      "outboundFestivo": 24721,
+      "inboundFestivo": 15884,
+      "tripsToCapitalLaborable": 27558,
+      "tripsToCapitalFestivo": 12776,
+      "capitalDependencyLaborable": 68.0,
+      "capitalDependencyFestivo": 51.7,
+      "netOutflowRatioLaborable": 2.03,
+      "netOutflowRatioFestivo": 1.56,
+      "dormitoryScoreLaborable": 84.9,
+      "dormitoryScoreFestivo": 65.3,
+      "workdayIndex": 1.64,
+      "avgDistanceKm": 11.2,
+      "boundaryCoords": [
+        [
+          36.7172,
+          -4.24282
+        ],
+        [
+          36.73408,
+          -4.25865
+        ],
+        [
+          36.743,
+          -4.2797
+        ],
+        [
+          36.73819,
+          -4.30588
+        ],
+        [
+          36.7172,
+          -4.3106
+        ],
+        [
+          36.69955,
+          -4.30171
+        ],
+        [
+          36.68751,
+          -4.2797
+        ],
+        [
+          36.69908,
+          -4.2571
+        ],
+        [
+          36.7172,
+          -4.24282
+        ]
+      ]
+    },
+    {
+      "ineCode": "29901",
+      "name": "Torremolinos",
+      "comarca": "Costa del Sol Occidental",
+      "province": "malaga",
+      "lat": 36.6203,
+      "lng": -4.4998,
+      "population": 70434,
+      "isCapital": false,
+      "outboundLaborable": 53529,
+      "inboundLaborable": 36374,
+      "outboundFestivo": 44965,
+      "inboundFestivo": 34994,
+      "tripsToCapitalLaborable": 32653,
+      "tripsToCapitalFestivo": 23314,
+      "capitalDependencyLaborable": 61.0,
+      "capitalDependencyFestivo": 51.8,
+      "netOutflowRatioLaborable": 1.47,
+      "netOutflowRatioFestivo": 1.28,
+      "dormitoryScoreLaborable": 69.2,
+      "dormitoryScoreFestivo": 58.7,
+      "workdayIndex": 1.19,
+      "avgDistanceKm": 10.4,
+      "boundaryCoords": [
+        [
+          36.6203,
+          -4.47442
+        ],
+        [
+          36.63695,
+          -4.47906
+        ],
+        [
+          36.64004,
+          -4.4998
+        ],
+        [
+          36.63423,
+          -4.51715
+        ],
+        [
+          36.6203,
+          -4.52913
+        ],
+        [
+          36.60586,
+          -4.51779
+        ],
+        [
+          36.60132,
+          -4.4998
+        ],
+        [
+          36.60372,
+          -4.47914
+        ],
+        [
+          36.6203,
+          -4.47442
+        ]
+      ]
+    },
+    {
+      "ineCode": "29007",
+      "name": "Alhaurín de la Torre",
+      "comarca": "Valle del Guadalhorce",
+      "province": "malaga",
+      "lat": 36.6623,
+      "lng": -4.5606,
+      "population": 43674,
+      "isCapital": false,
+      "outboundLaborable": 35376,
+      "inboundLaborable": 34947,
+      "outboundFestivo": 19811,
+      "inboundFestivo": 30013,
+      "tripsToCapitalLaborable": 24409,
+      "tripsToCapitalFestivo": 10389,
+      "capitalDependencyLaborable": 69.0,
+      "capitalDependencyFestivo": 52.4,
+      "netOutflowRatioLaborable": 1.01,
+      "netOutflowRatioFestivo": 0.66,
+      "dormitoryScoreLaborable": 72.4,
+      "dormitoryScoreFestivo": 54.0,
+      "workdayIndex": 1.79,
+      "avgDistanceKm": 12.0,
+      "boundaryCoords": [
+        [
+          36.6623,
+          -4.52403
+        ],
+        [
+          36.68278,
+          -4.53507
+        ],
+        [
+          36.69709,
+          -4.5606
+        ],
+        [
+          36.68374,
+          -4.58732
+        ],
+        [
+          36.6623,
+          -4.59538
+        ],
+        [
+          36.6378,
+          -4.59114
+        ],
+        [
+          36.63107,
+          -4.5606
+        ],
+        [
+          36.64336,
+          -4.53699
+        ],
+        [
+          36.6623,
+          -4.52403
+        ]
+      ]
+    },
+    {
+      "ineCode": "29025",
+      "name": "Benalmádena",
+      "comarca": "Costa del Sol Occidental",
+      "province": "malaga",
+      "lat": 36.5988,
+      "lng": -4.5168,
+      "population": 75801,
+      "isCapital": false,
+      "outboundLaborable": 54577,
+      "inboundLaborable": 40108,
+      "outboundFestivo": 44753,
+      "inboundFestivo": 38810,
+      "tripsToCapitalLaborable": 29472,
+      "tripsToCapitalFestivo": 20542,
+      "capitalDependencyLaborable": 54.0,
+      "capitalDependencyFestivo": 45.9,
+      "netOutflowRatioLaborable": 1.36,
+      "netOutflowRatioFestivo": 1.15,
+      "dormitoryScoreLaborable": 63.3,
+      "dormitoryScoreFestivo": 53.3,
+      "workdayIndex": 1.22,
+      "avgDistanceKm": 11.4,
+      "boundaryCoords": [
+        [
+          36.5988,
+          -4.48495
+        ],
+        [
+          36.61463,
+          -4.49708
+        ],
+        [
+          36.6192,
+          -4.5168
+        ],
+        [
+          36.6168,
+          -4.53921
+        ],
+        [
+          36.5988,
+          -4.54551
+        ],
+        [
+          36.58496,
+          -4.53404
+        ],
+        [
+          36.57356,
+          -4.5168
+        ],
+        [
+          36.58208,
+          -4.49597
+        ],
+        [
+          36.5988,
+          -4.48495
+        ]
+      ]
+    },
+    {
+      "ineCode": "29038",
+      "name": "Cártama",
+      "comarca": "Valle del Guadalhorce",
+      "province": "malaga",
+      "lat": 36.7115,
+      "lng": -4.6305,
+      "population": 28412,
+      "isCapital": false,
+      "outboundLaborable": 21877,
+      "inboundLaborable": 13890,
+      "outboundFestivo": 12470,
+      "inboundFestivo": 10268,
+      "tripsToCapitalLaborable": 14001,
+      "tripsToCapitalFestivo": 6065,
+      "capitalDependencyLaborable": 64.0,
+      "capitalDependencyFestivo": 48.6,
+      "netOutflowRatioLaborable": 1.58,
+      "netOutflowRatioFestivo": 1.21,
+      "dormitoryScoreLaborable": 76.8,
+      "dormitoryScoreFestivo": 59.0,
+      "workdayIndex": 1.75,
+      "avgDistanceKm": 15.1,
+      "boundaryCoords": [
+        [
+          36.7115,
+          -4.59406
+        ],
+        [
+          36.73739,
+          -4.59821
+        ],
+        [
+          36.74482,
+          -4.6305
+        ],
+        [
+          36.73131,
+          -4.65522
+        ],
+        [
+          36.7115,
+          -4.67577
+        ],
+        [
+          36.68734,
+          -4.66064
+        ],
+        [
+          36.6847,
+          -4.6305
+        ],
+        [
+          36.68616,
+          -4.59889
+        ],
+        [
+          36.7115,
+          -4.59406
+        ]
+      ]
+    },
+    {
+      "ineCode": "29054",
+      "name": "Fuengirola",
+      "comarca": "Costa del Sol Occidental",
+      "province": "malaga",
+      "lat": 36.5399,
+      "lng": -4.6247,
+      "population": 85598,
+      "isCapital": false,
+      "outboundLaborable": 54782,
+      "inboundLaborable": 42487,
+      "outboundFestivo": 47113,
+      "inboundFestivo": 39889,
+      "tripsToCapitalLaborable": 19722,
+      "tripsToCapitalFestivo": 14417,
+      "capitalDependencyLaborable": 36.0,
+      "capitalDependencyFestivo": 30.6,
+      "netOutflowRatioLaborable": 1.29,
+      "netOutflowRatioFestivo": 1.18,
+      "dormitoryScoreLaborable": 50.2,
+      "dormitoryScoreFestivo": 43.4,
+      "workdayIndex": 1.16,
+      "avgDistanceKm": 15.7,
+      "boundaryCoords": [
+        [
+          36.5399,
+          -4.60042
+        ],
+        [
+          36.55139,
+          -4.6104
+        ],
+        [
+          36.56104,
+          -4.6247
+        ],
+        [
+          36.55404,
+          -4.6423
+        ],
+        [
+          36.5399,
+          -4.64403
+        ],
+        [
+          36.52515,
+          -4.64306
+        ],
+        [
+          36.51948,
+          -4.6247
+        ],
+        [
+          36.52943,
+          -4.61167
+        ],
+        [
+          36.5399,
+          -4.60042
+        ]
+      ]
+    },
+    {
+      "ineCode": "29070",
+      "name": "Mijas",
+      "comarca": "Costa del Sol Occidental",
+      "province": "malaga",
+      "lat": 36.5957,
+      "lng": -4.6373,
+      "population": 91691,
+      "isCapital": false,
+      "outboundLaborable": 60516,
+      "inboundLaborable": 42210,
+      "outboundFestivo": 49018,
+      "inboundFestivo": 39783,
+      "tripsToCapitalLaborable": 22996,
+      "tripsToCapitalFestivo": 15833,
+      "capitalDependencyLaborable": 38.0,
+      "capitalDependencyFestivo": 32.3,
+      "netOutflowRatioLaborable": 1.43,
+      "netOutflowRatioFestivo": 1.23,
+      "dormitoryScoreLaborable": 53.9,
+      "dormitoryScoreFestivo": 45.6,
+      "workdayIndex": 1.23,
+      "avgDistanceKm": 13.5,
+      "boundaryCoords": [
+        [
+          36.5957,
+          -4.58724
+        ],
+        [
+          36.62272,
+          -4.60365
+        ],
+        [
+          36.62509,
+          -4.6373
+        ],
+        [
+          36.62374,
+          -4.67222
+        ],
+        [
+          36.5957,
+          -4.68588
+        ],
+        [
+          36.57587,
+          -4.662
+        ],
+        [
+          36.55672,
+          -4.6373
+        ],
+        [
+          36.56765,
+          -4.60236
+        ],
+        [
+          36.5957,
+          -4.58724
+        ]
+      ]
+    },
+    {
+      "ineCode": "29069",
+      "name": "Marbella",
+      "comarca": "Costa del Sol Occidental",
+      "province": "malaga",
+      "lat": 36.5099,
+      "lng": -4.8864,
+      "population": 156295,
+      "isCapital": false,
+      "outboundLaborable": 70334,
+      "inboundLaborable": 24407,
+      "outboundFestivo": 64003,
+      "inboundFestivo": 23823,
+      "tripsToCapitalLaborable": 14770,
+      "tripsToCapitalFestivo": 11521,
+      "capitalDependencyLaborable": 21.0,
+      "capitalDependencyFestivo": 18.0,
+      "netOutflowRatioLaborable": 2.88,
+      "netOutflowRatioFestivo": 2.69,
+      "dormitoryScoreLaborable": 51.9,
+      "dormitoryScoreFestivo": 48.3,
+      "workdayIndex": 1.1,
+      "avgDistanceKm": 27.2,
+      "boundaryCoords": [
+        [
+          36.5099,
+          -4.84645
+        ],
+        [
+          36.54067,
+          -4.84811
+        ],
+        [
+          36.55292,
+          -4.8864
+        ],
+        [
+          36.53187,
+          -4.91373
+        ],
+        [
+          36.5099,
+          -4.93961
+        ],
+        [
+          36.47898,
+          -4.92487
+        ],
+        [
+          36.47732,
+          -4.8864
+        ],
+        [
+          36.48029,
+          -4.84956
+        ],
+        [
+          36.5099,
+          -4.84645
+        ]
+      ]
+    },
+    {
+      "ineCode": "29094",
+      "name": "Vélez-Málaga",
+      "comarca": "La Axarquía",
+      "province": "malaga",
+      "lat": 36.7824,
+      "lng": -4.1024,
+      "population": 85377,
+      "isCapital": false,
+      "outboundLaborable": 43541,
+      "inboundLaborable": 16555,
+      "outboundFestivo": 32221,
+      "inboundFestivo": 15048,
+      "tripsToCapitalLaborable": 16981,
+      "tripsToCapitalFestivo": 9550,
+      "capitalDependencyLaborable": 39.0,
+      "capitalDependencyFestivo": 29.6,
+      "netOutflowRatioLaborable": 2.63,
+      "netOutflowRatioFestivo": 2.14,
+      "dormitoryScoreLaborable": 65.5,
+      "dormitoryScoreFestivo": 57.3,
+      "workdayIndex": 1.35,
+      "avgDistanceKm": 20.9,
+      "boundaryCoords": [
+        [
+          36.7824,
+          -4.05222
+        ],
+        [
+          36.80301,
+          -4.07666
+        ],
+        [
+          36.82214,
+          -4.1024
+        ],
+        [
+          36.81127,
+          -4.13845
+        ],
+        [
+          36.7824,
+          -4.14056
+        ],
+        [
+          36.7549,
+          -4.13673
+        ],
+        [
+          36.74106,
+          -4.1024
+        ],
+        [
+          36.75981,
+          -4.07419
+        ],
+        [
+          36.7824,
+          -4.05222
+        ]
+      ]
+    },
+    {
+      "ineCode": "29008",
+      "name": "Alhaurín el Grande",
+      "comarca": "Valle del Guadalhorce",
+      "province": "malaga",
+      "lat": 36.6431,
+      "lng": -4.6873,
+      "population": 26825,
+      "isCapital": false,
+      "outboundLaborable": 16364,
+      "inboundLaborable": 50549,
+      "outboundFestivo": 10472,
+      "inboundFestivo": 44935,
+      "tripsToCapitalLaborable": 7200,
+      "tripsToCapitalFestivo": 3502,
+      "capitalDependencyLaborable": 44.0,
+      "capitalDependencyFestivo": 33.4,
+      "netOutflowRatioLaborable": 0.32,
+      "netOutflowRatioFestivo": 0.23,
+      "dormitoryScoreLaborable": 44.8,
+      "dormitoryScoreFestivo": 34.3,
+      "workdayIndex": 1.56,
+      "avgDistanceKm": 15.2,
+      "boundaryCoords": [
+        [
+          36.6431,
+          -4.64876
+        ],
+        [
+          36.66568,
+          -4.65916
+        ],
+        [
+          36.66711,
+          -4.6873
+        ],
+        [
+          36.66449,
+          -4.71396
+        ],
+        [
+          36.6431,
+          -4.72757
+        ],
+        [
+          36.62536,
+          -4.70941
+        ],
+        [
+          36.61362,
+          -4.6873
+        ],
+        [
+          36.62006,
+          -4.65859
+        ],
+        [
+          36.6431,
+          -4.64876
+        ]
+      ]
+    },
+    {
+      "ineCode": "29042",
+      "name": "Coín",
+      "comarca": "Valle del Guadalhorce",
+      "province": "malaga",
+      "lat": 36.6591,
+      "lng": -4.7586,
+      "population": 25023,
+      "isCapital": false,
+      "outboundLaborable": 13763,
+      "inboundLaborable": 43850,
+      "outboundFestivo": 9084,
+      "inboundFestivo": 39634,
+      "tripsToCapitalLaborable": 5092,
+      "tripsToCapitalFestivo": 2554,
+      "capitalDependencyLaborable": 37.0,
+      "capitalDependencyFestivo": 28.1,
+      "netOutflowRatioLaborable": 0.31,
+      "netOutflowRatioFestivo": 0.23,
+      "dormitoryScoreLaborable": 39.8,
+      "dormitoryScoreFestivo": 30.6,
+      "workdayIndex": 1.52,
+      "avgDistanceKm": 17.5,
+      "boundaryCoords": [
+        [
+          36.6591,
+          -4.7266
+        ],
+        [
+          36.68175,
+          -4.73037
+        ],
+        [
+          36.69348,
+          -4.7586
+        ],
+        [
+          36.67806,
+          -4.78224
+        ],
+        [
+          36.6591,
+          -4.79749
+        ],
+        [
+          36.6346,
+          -4.78914
+        ],
+        [
+          36.63117,
+          -4.7586
+        ],
+        [
+          36.63768,
+          -4.7319
+        ],
+        [
+          36.6591,
+          -4.7266
+        ]
+      ]
+    },
+    {
+      "ineCode": "29012",
+      "name": "Álora",
+      "comarca": "Valle del Guadalhorce",
+      "province": "malaga",
+      "lat": 36.8231,
+      "lng": -4.7031,
+      "population": 13512,
+      "isCapital": false,
+      "outboundLaborable": 7837,
+      "inboundLaborable": 3503,
+      "outboundFestivo": 4859,
+      "inboundFestivo": 2635,
+      "tripsToCapitalLaborable": 3762,
+      "tripsToCapitalFestivo": 1773,
+      "capitalDependencyLaborable": 48.0,
+      "capitalDependencyFestivo": 36.5,
+      "netOutflowRatioLaborable": 2.24,
+      "netOutflowRatioFestivo": 1.84,
+      "dormitoryScoreLaborable": 73.3,
+      "dormitoryScoreFestivo": 59.1,
+      "workdayIndex": 1.61,
+      "avgDistanceKm": 18.6,
+      "boundaryCoords": [
+        [
+          36.8231,
+          -4.65883
+        ],
+        [
+          36.84274,
+          -4.67857
+        ],
+        [
+          36.85509,
+          -4.7031
+        ],
+        [
+          36.84834,
+          -4.73463
+        ],
+        [
+          36.8231,
+          -4.73922
+        ],
+        [
+          36.80115,
+          -4.73052
+        ],
+        [
+          36.78727,
+          -4.7031
+        ],
+        [
+          36.80189,
+          -4.6766
+        ],
+        [
+          36.8231,
+          -4.65883
+        ]
+      ]
+    },
+    {
+      "ineCode": "29080",
+      "name": "Pizarra",
+      "comarca": "Valle del Guadalhorce",
+      "province": "malaga",
+      "lat": 36.7654,
+      "lng": -4.7086,
+      "population": 9945,
+      "isCapital": false,
+      "outboundLaborable": 6365,
+      "inboundLaborable": 7635,
+      "outboundFestivo": 3818,
+      "inboundFestivo": 5789,
+      "tripsToCapitalLaborable": 3373,
+      "tripsToCapitalFestivo": 1538,
+      "capitalDependencyLaborable": 53.0,
+      "capitalDependencyFestivo": 40.3,
+      "netOutflowRatioLaborable": 0.83,
+      "netOutflowRatioFestivo": 0.66,
+      "dormitoryScoreLaborable": 58.6,
+      "dormitoryScoreFestivo": 45.5,
+      "workdayIndex": 1.67,
+      "avgDistanceKm": 17.8,
+      "boundaryCoords": [
+        [
+          36.7654,
+          -4.68019
+        ],
+        [
+          36.78344,
+          -4.68608
+        ],
+        [
+          36.78616,
+          -4.7086
+        ],
+        [
+          36.78101,
+          -4.72808
+        ],
+        [
+          36.7654,
+          -4.74055
+        ],
+        [
+          36.75017,
+          -4.72761
+        ],
+        [
+          36.74407,
+          -4.7086
+        ],
+        [
+          36.74731,
+          -4.68602
+        ],
+        [
+          36.7654,
+          -4.68019
+        ]
+      ]
+    },
+    {
+      "ineCode": "29092",
+      "name": "Totalán",
+      "comarca": "La Axarquía",
+      "province": "malaga",
+      "lat": 36.7652,
+      "lng": -4.2974,
+      "population": 769,
+      "isCapital": false,
+      "outboundLaborable": 387,
+      "inboundLaborable": 12427,
+      "outboundFestivo": 171,
+      "inboundFestivo": 11005,
+      "tripsToCapitalLaborable": 387,
+      "tripsToCapitalFestivo": 171,
+      "capitalDependencyLaborable": 100.0,
+      "capitalDependencyFestivo": 100.0,
+      "netOutflowRatioLaborable": 0.03,
+      "netOutflowRatioFestivo": 0.02,
+      "dormitoryScoreLaborable": 80.4,
+      "dormitoryScoreFestivo": 78.8,
+      "workdayIndex": 2.26,
+      "avgDistanceKm": 12.1,
+      "boundaryCoords": [
+        [
+          36.7652,
+          -4.28072
+        ],
+        [
+          36.77514,
+          -4.28499
+        ],
+        [
+          36.78158,
+          -4.2974
+        ],
+        [
+          36.77499,
+          -4.30963
+        ],
+        [
+          36.7652,
+          -4.31436
+        ],
+        [
+          36.75363,
+          -4.31185
+        ],
+        [
+          36.75089,
+          -4.2974
+        ],
+        [
+          36.75595,
+          -4.28585
+        ],
+        [
+          36.7652,
+          -4.28072
+        ]
+      ]
+    },
+    {
+      "ineCode": "29071",
+      "name": "Moclinejo",
+      "comarca": "La Axarquía",
+      "province": "malaga",
+      "lat": 36.7717,
+      "lng": -4.2557,
+      "population": 1245,
+      "isCapital": false,
+      "outboundLaborable": 711,
+      "inboundLaborable": 19839,
+      "outboundFestivo": 408,
+      "inboundFestivo": 17487,
+      "tripsToCapitalLaborable": 539,
+      "tripsToCapitalFestivo": 258,
+      "capitalDependencyLaborable": 75.8,
+      "capitalDependencyFestivo": 63.2,
+      "netOutflowRatioLaborable": 0.04,
+      "netOutflowRatioFestivo": 0.02,
+      "dormitoryScoreLaborable": 62.9,
+      "dormitoryScoreFestivo": 51.8,
+      "workdayIndex": 1.74,
+      "avgDistanceKm": 12.9,
+      "boundaryCoords": [
+        [
+          36.7717,
+          -4.23269
+        ],
+        [
+          36.78277,
+          -4.24188
+        ],
+        [
+          36.7869,
+          -4.2557
+        ],
+        [
+          36.78471,
+          -4.27195
+        ],
+        [
+          36.7717,
+          -4.27589
+        ],
+        [
+          36.76135,
+          -4.26862
+        ],
+        [
+          36.75339,
+          -4.2557
+        ],
+        [
+          36.75993,
+          -4.24101
+        ],
+        [
+          36.7717,
+          -4.23269
+        ]
+      ]
+    },
+    {
+      "ineCode": "29039",
+      "name": "Casabermeja",
+      "comarca": "Montes de Málaga",
+      "province": "malaga",
+      "lat": 36.8943,
+      "lng": -4.4272,
+      "population": 3994,
+      "isCapital": false,
+      "outboundLaborable": 2716,
+      "inboundLaborable": 8027,
+      "outboundFestivo": 1602,
+      "inboundFestivo": 6023,
+      "tripsToCapitalLaborable": 1630,
+      "tripsToCapitalFestivo": 731,
+      "capitalDependencyLaborable": 60.0,
+      "capitalDependencyFestivo": 45.6,
+      "netOutflowRatioLaborable": 0.34,
+      "netOutflowRatioFestivo": 0.27,
+      "dormitoryScoreLaborable": 56.5,
+      "dormitoryScoreFestivo": 43.6,
+      "workdayIndex": 1.7,
+      "avgDistanceKm": 16.1,
+      "boundaryCoords": [
+        [
+          36.8943,
+          -4.39884
+        ],
+        [
+          36.91381,
+          -4.4028
+        ],
+        [
+          36.91866,
+          -4.4272
+        ],
+        [
+          36.90973,
+          -4.44649
+        ],
+        [
+          36.8943,
+          -4.46151
+        ],
+        [
+          36.87658,
+          -4.44935
+        ],
+        [
+          36.87337,
+          -4.4272
+        ],
+        [
+          36.87508,
+          -4.40316
+        ],
+        [
+          36.8943,
+          -4.39884
+        ]
+      ]
+    },
+    {
+      "ineCode": "29011",
+      "name": "Almogía",
+      "comarca": "Montes de Málaga",
+      "province": "malaga",
+      "lat": 36.8253,
+      "lng": -4.5393,
+      "population": 4012,
+      "isCapital": false,
+      "outboundLaborable": 2648,
+      "inboundLaborable": 5488,
+      "outboundFestivo": 1616,
+      "inboundFestivo": 4109,
+      "tripsToCapitalLaborable": 1536,
+      "tripsToCapitalFestivo": 712,
+      "capitalDependencyLaborable": 58.0,
+      "capitalDependencyFestivo": 44.1,
+      "netOutflowRatioLaborable": 0.48,
+      "netOutflowRatioFestivo": 0.39,
+      "dormitoryScoreLaborable": 56.7,
+      "dormitoryScoreFestivo": 44.0,
+      "workdayIndex": 1.64,
+      "avgDistanceKm": 14.8,
+      "boundaryCoords": [
+        [
+          36.8253,
+          -4.50421
+        ],
+        [
+          36.84291,
+          -4.51729
+        ],
+        [
+          36.85677,
+          -4.5393
+        ],
+        [
+          36.84572,
+          -4.56481
+        ],
+        [
+          36.8253,
+          -4.56913
+        ],
+        [
+          36.80326,
+          -4.56683
+        ],
+        [
+          36.79572,
+          -4.5393
+        ],
+        [
+          36.80916,
+          -4.51914
+        ],
+        [
+          36.8253,
+          -4.50421
+        ]
+      ]
+    },
+    {
+      "ineCode": "29043",
+      "name": "Colmenar",
+      "comarca": "La Axarquía",
+      "province": "malaga",
+      "lat": 36.9056,
+      "lng": -4.3364,
+      "population": 3538,
+      "isCapital": false,
+      "outboundLaborable": 2087,
+      "inboundLaborable": 3487,
+      "outboundFestivo": 1357,
+      "inboundFestivo": 2643,
+      "tripsToCapitalLaborable": 981,
+      "tripsToCapitalFestivo": 485,
+      "capitalDependencyLaborable": 47.0,
+      "capitalDependencyFestivo": 35.7,
+      "netOutflowRatioLaborable": 0.6,
+      "netOutflowRatioFestivo": 0.51,
+      "dormitoryScoreLaborable": 50.5,
+      "dormitoryScoreFestivo": 39.6,
+      "workdayIndex": 1.54,
+      "avgDistanceKm": 16.7,
+      "boundaryCoords": [
+        [
+          36.9056,
+          -4.30343
+        ],
+        [
+          36.92279,
+          -4.31491
+        ],
+        [
+          36.9255,
+          -4.3364
+        ],
+        [
+          36.92405,
+          -4.35948
+        ],
+        [
+          36.9056,
+          -4.36753
+        ],
+        [
+          36.89215,
+          -4.35322
+        ],
+        [
+          36.87986,
+          -4.3364
+        ],
+        [
+          36.88764,
+          -4.31394
+        ],
+        [
+          36.9056,
+          -4.30343
+        ]
+      ]
+    },
+    {
+      "ineCode": "29051",
+      "name": "Estepona",
+      "comarca": "Costa del Sol Occidental",
+      "province": "malaga",
+      "lat": 36.4256,
+      "lng": -5.1459,
+      "population": 76975,
+      "isCapital": false,
+      "outboundLaborable": 32329,
+      "inboundLaborable": 3551,
+      "outboundFestivo": 29744,
+      "inboundFestivo": 3855,
+      "tripsToCapitalLaborable": 5173,
+      "tripsToCapitalFestivo": 5354,
+      "capitalDependencyLaborable": 16.0,
+      "capitalDependencyFestivo": 18.0,
+      "netOutflowRatioLaborable": 9.1,
+      "netOutflowRatioFestivo": 7.72,
+      "dormitoryScoreLaborable": 48.6,
+      "dormitoryScoreFestivo": 48.2,
+      "workdayIndex": 1.09,
+      "avgDistanceKm": 41.0,
+      "boundaryCoords": [
+        [
+          36.4256,
+          -5.10998
+        ],
+        [
+          36.45252,
+          -5.11244
+        ],
+        [
+          36.46209,
+          -5.1459
+        ],
+        [
+          36.44512,
+          -5.17016
+        ],
+        [
+          36.4256,
+          -5.19254
+        ],
+        [
+          36.39928,
+          -5.1786
+        ],
+        [
+          36.39864,
+          -5.1459
+        ],
+        [
+          36.39953,
+          -5.1135
+        ],
+        [
+          36.4256,
+          -5.10998
+        ]
+      ]
+    },
+    {
+      "ineCode": "29015",
+      "name": "Antequera",
+      "comarca": "Comarca de Antequera",
+      "province": "malaga",
+      "lat": 37.0194,
+      "lng": -4.5612,
+      "population": 41318,
+      "isCapital": false,
+      "outboundLaborable": 17767,
+      "inboundLaborable": 3794,
+      "outboundFestivo": 12083,
+      "inboundFestivo": 3044,
+      "tripsToCapitalLaborable": 5152,
+      "tripsToCapitalFestivo": 2663,
+      "capitalDependencyLaborable": 29.0,
+      "capitalDependencyFestivo": 22.0,
+      "netOutflowRatioLaborable": 4.68,
+      "netOutflowRatioFestivo": 3.97,
+      "dormitoryScoreLaborable": 59.9,
+      "dormitoryScoreFestivo": 53.1,
+      "workdayIndex": 1.47,
+      "avgDistanceKm": 24.7,
+      "boundaryCoords": [
+        [
+          37.0194,
+          -4.50571
+        ],
+        [
+          37.04287,
+          -4.53181
+        ],
+        [
+          37.06472,
+          -4.5612
+        ],
+        [
+          37.05134,
+          -4.6012
+        ],
+        [
+          37.0194,
+          -4.60236
+        ],
+        [
+          36.98794,
+          -4.60061
+        ],
+        [
+          36.97353,
+          -4.5612
+        ],
+        [
+          36.99505,
+          -4.5307
+        ],
+        [
+          37.0194,
+          -4.50571
+        ]
+      ]
+    },
+    {
+      "ineCode": "29075",
+      "name": "Nerja",
+      "comarca": "La Axarquía",
+      "province": "malaga",
+      "lat": 36.7585,
+      "lng": -3.8758,
+      "population": 21811,
+      "isCapital": false,
+      "outboundLaborable": 10033,
+      "inboundLaborable": 1682,
+      "outboundFestivo": 9531,
+      "inboundFestivo": 1886,
+      "tripsToCapitalLaborable": 2508,
+      "tripsToCapitalFestivo": 2025,
+      "capitalDependencyLaborable": 25.0,
+      "capitalDependencyFestivo": 21.2,
+      "netOutflowRatioLaborable": 5.96,
+      "netOutflowRatioFestivo": 5.05,
+      "dormitoryScoreLaborable": 54.1,
+      "dormitoryScoreFestivo": 50.1,
+      "workdayIndex": 1.05,
+      "avgDistanceKm": 32.9,
+      "boundaryCoords": [
+        [
+          36.7585,
+          -3.83899
+        ],
+        [
+          36.77938,
+          -3.84974
+        ],
+        [
+          36.78008,
+          -3.8758
+        ],
+        [
+          36.77896,
+          -3.90134
+        ],
+        [
+          36.7585,
+          -3.91321
+        ],
+        [
+          36.74251,
+          -3.89575
+        ],
+        [
+          36.73021,
+          -3.8758
+        ],
+        [
+          36.73706,
+          -3.84904
+        ],
+        [
+          36.7585,
+          -3.83899
+        ]
+      ]
+    }
+  ],
+  "comparison": {
+    "province": "malaga",
+    "provinceName": "Málaga",
+    "hourlyProfile": [
+      {
+        "hour": "00:00",
+        "laborableTrips": 5398,
+        "festivoTrips": 8604,
+        "capitalInboundLaborable": 1842,
+        "capitalInboundFestivo": 2339
+      },
+      {
+        "hour": "01:00",
+        "laborableTrips": 3374,
+        "festivoTrips": 6453,
+        "capitalInboundLaborable": 1151,
+        "capitalInboundFestivo": 1754
+      },
+      {
+        "hour": "02:00",
+        "laborableTrips": 2699,
+        "festivoTrips": 4840,
+        "capitalInboundLaborable": 921,
+        "capitalInboundFestivo": 1316
+      },
+      {
+        "hour": "03:00",
+        "laborableTrips": 2699,
+        "festivoTrips": 3764,
+        "capitalInboundLaborable": 921,
+        "capitalInboundFestivo": 1023
+      },
+      {
+        "hour": "04:00",
+        "laborableTrips": 4048,
+        "festivoTrips": 3226,
+        "capitalInboundLaborable": 1382,
+        "capitalInboundFestivo": 877
+      },
+      {
+        "hour": "05:00",
+        "laborableTrips": 10121,
+        "festivoTrips": 3764,
+        "capitalInboundLaborable": 3454,
+        "capitalInboundFestivo": 1023
+      },
+      {
+        "hour": "06:00",
+        "laborableTrips": 28338,
+        "festivoTrips": 5377,
+        "capitalInboundLaborable": 9673,
+        "capitalInboundFestivo": 1462
+      },
+      {
+        "hour": "07:00",
+        "laborableTrips": 60049,
+        "festivoTrips": 8604,
+        "capitalInboundLaborable": 30958,
+        "capitalInboundFestivo": 2339
+      },
+      {
+        "hour": "08:00",
+        "laborableTrips": 70170,
+        "festivoTrips": 15056,
+        "capitalInboundLaborable": 36176,
+        "capitalInboundFestivo": 4093
+      },
+      {
+        "hour": "09:00",
+        "laborableTrips": 48579,
+        "festivoTrips": 26349,
+        "capitalInboundLaborable": 25045,
+        "capitalInboundFestivo": 7162
+      },
+      {
+        "hour": "10:00",
+        "laborableTrips": 37784,
+        "festivoTrips": 39792,
+        "capitalInboundLaborable": 12897,
+        "capitalInboundFestivo": 10817
+      },
+      {
+        "hour": "11:00",
+        "laborableTrips": 36434,
+        "festivoTrips": 48933,
+        "capitalInboundLaborable": 12436,
+        "capitalInboundFestivo": 13302
+      },
+      {
+        "hour": "12:00",
+        "laborableTrips": 39133,
+        "festivoTrips": 51622,
+        "capitalInboundLaborable": 13357,
+        "capitalInboundFestivo": 14033
+      },
+      {
+        "hour": "13:00",
+        "laborableTrips": 44531,
+        "festivoTrips": 47320,
+        "capitalInboundLaborable": 15200,
+        "capitalInboundFestivo": 12863
+      },
+      {
+        "hour": "14:00",
+        "laborableTrips": 52627,
+        "festivoTrips": 39792,
+        "capitalInboundLaborable": 13473,
+        "capitalInboundFestivo": 10817
+      },
+      {
+        "hour": "15:00",
+        "laborableTrips": 41832,
+        "festivoTrips": 31188,
+        "capitalInboundLaborable": 10709,
+        "capitalInboundFestivo": 8478
+      },
+      {
+        "hour": "16:00",
+        "laborableTrips": 34410,
+        "festivoTrips": 30651,
+        "capitalInboundLaborable": 11745,
+        "capitalInboundFestivo": 8332
+      },
+      {
+        "hour": "17:00",
+        "laborableTrips": 37109,
+        "festivoTrips": 34415,
+        "capitalInboundLaborable": 12666,
+        "capitalInboundFestivo": 9355
+      },
+      {
+        "hour": "18:00",
+        "laborableTrips": 39808,
+        "festivoTrips": 36566,
+        "capitalInboundLaborable": 10191,
+        "capitalInboundFestivo": 9940
+      },
+      {
+        "hour": "19:00",
+        "laborableTrips": 32386,
+        "festivoTrips": 32802,
+        "capitalInboundLaborable": 8291,
+        "capitalInboundFestivo": 8917
+      },
+      {
+        "hour": "20:00",
+        "laborableTrips": 21591,
+        "festivoTrips": 24736,
+        "capitalInboundLaborable": 7370,
+        "capitalInboundFestivo": 6724
+      },
+      {
+        "hour": "21:00",
+        "laborableTrips": 11470,
+        "festivoTrips": 16670,
+        "capitalInboundLaborable": 3915,
+        "capitalInboundFestivo": 4531
+      },
+      {
+        "hour": "22:00",
+        "laborableTrips": 6072,
+        "festivoTrips": 10217,
+        "capitalInboundLaborable": 2073,
+        "capitalInboundFestivo": 2777
+      },
+      {
+        "hour": "23:00",
+        "laborableTrips": 4048,
+        "festivoTrips": 6990,
+        "capitalInboundLaborable": 1382,
+        "capitalInboundFestivo": 1900
+      }
+    ],
+    "comarcaComparison": [
+      {
+        "comarca": "Costa del Sol Occidental",
+        "laborableTrips": 326067,
+        "festivoTrips": 279596,
+        "deltaPct": -14.3,
+        "dormitoryCount": 2
+      },
+      {
+        "comarca": "Valle del Guadalhorce",
+        "laborableTrips": 101582,
+        "festivoTrips": 60514,
+        "deltaPct": -40.4,
+        "dormitoryCount": 5
+      },
+      {
+        "comarca": "La Axarquía",
+        "laborableTrips": 97286,
+        "festivoTrips": 68409,
+        "deltaPct": -29.7,
+        "dormitoryCount": 4
+      },
+      {
+        "comarca": "Comarca de Antequera",
+        "laborableTrips": 17767,
+        "festivoTrips": 12083,
+        "deltaPct": -32.0,
+        "dormitoryCount": 0
+      },
+      {
+        "comarca": "Montes de Málaga",
+        "laborableTrips": 5364,
+        "festivoTrips": 3218,
+        "deltaPct": -40.0,
+        "dormitoryCount": 2
+      }
+    ],
+    "distanceDistribution": [
+      {
+        "bucket": "< 5 km",
+        "laborableTrips": 23162,
+        "festivoTrips": 23082
+      },
+      {
+        "bucket": "5–10 km",
+        "laborableTrips": 109587,
+        "festivoTrips": 96511
+      },
+      {
+        "bucket": "10–20 km",
+        "laborableTrips": 272775,
+        "festivoTrips": 196398
+      },
+      {
+        "bucket": "20–35 km",
+        "laborableTrips": 206862,
+        "festivoTrips": 166241
+      },
+      {
+        "bucket": "> 35 km",
+        "laborableTrips": 62325,
+        "festivoTrips": 55498
+      }
+    ]
+  }
+}

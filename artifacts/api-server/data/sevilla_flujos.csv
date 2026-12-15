@@ -1,0 +1,116 @@
+id,originCode,originName,destCode,destName,comarca,tripsLaborable,tripsFestivo,deltaPct,distanceKm,isToCapital
+41038-41091,41038,Dos Hermanas,41091,Sevilla,Comarca Metropolitana,52924,23329,-55.9,13.1,True
+41059-41091,41059,Mairena del Aljarafe,41091,Sevilla,El Aljarafe,26119,10719,-59.0,8.7,True
+41091-41038,41091,Sevilla,41038,Dos Hermanas,Comarca Metropolitana,25594,17517,-31.6,13.1,False
+41004-41091,41004,Alcalá de Guadaíra,41091,Sevilla,Los Alcores,24024,10955,-54.4,13.8,True
+41038-41004,41038,Dos Hermanas,41004,Alcalá de Guadaíra,Comarca Metropolitana,20792,15742,-24.3,9.7,False
+41021-41091,41021,Camas,41091,Sevilla,El Aljarafe,17435,7420,-57.4,4.5,True
+41081-41091,41081,La Rinconada,41091,Sevilla,La Vega,17394,7535,-56.7,11.0,True
+41093-41091,41093,Tomares,41091,Sevilla,El Aljarafe,16523,6655,-59.7,5.7,True
+41091-41004,41091,Sevilla,41004,Alcalá de Guadaíra,Los Alcores,14616,10348,-29.2,13.8,False
+41086-41091,41086,San Juan de Aznalfarache,41091,Sevilla,El Aljarafe,13402,5602,-58.2,5.4,True
+41004-41058,41004,Alcalá de Guadaíra,41058,Mairena del Alcor,Los Alcores,12502,9231,-26.2,8.9,False
+41038-41034,41038,Dos Hermanas,41034,Coria del Río,Comarca Metropolitana,12475,9446,-24.3,11.8,False
+41017-41091,41017,Bormujos,41091,Sevilla,El Aljarafe,11809,5205,-55.9,7.9,True
+41091-41059,41091,Sevilla,41059,Mairena del Aljarafe,El Aljarafe,11001,7010,-36.3,8.7,False
+41034-41091,41034,Coria del Río,41091,Sevilla,Comarca Metropolitana,10119,4768,-52.9,12.8,True
+41029-41091,41029,Castilleja de la Cuesta,41091,Sevilla,El Aljarafe,10068,4361,-56.7,6.0,True
+41091-41021,41091,Sevilla,41021,Camas,El Aljarafe,8704,5752,-33.9,4.5,False
+41095-41091,41095,Utrera,41091,Sevilla,Campiña de Sevilla,8440,4426,-47.6,28.9,True
+41038-41070,41038,Dos Hermanas,41070,Palomares del Río,Comarca Metropolitana,8317,6297,-24.3,12.9,False
+41095-41069,41095,Utrera,41069,Los Palacios y Villafranca,Campiña de Sevilla,8192,6352,-22.5,13.0,False
+41007-41091,41007,La Algaba,41091,Sevilla,La Vega,8116,3454,-57.4,8.5,True
+41091-41081,41091,Sevilla,41081,La Rinconada,La Vega,7869,5293,-32.7,11.0,False
+41040-41091,41040,Espartinas,41091,Sevilla,El Aljarafe,7765,3246,-58.2,12.5,True
+41047-41091,41047,Gines,41091,Sevilla,El Aljarafe,7609,3238,-57.4,8.2,True
+41004-41038,41004,Alcalá de Guadaíra,41038,Dos Hermanas,Los Alcores,7501,5539,-26.2,9.7,False
+41069-41091,41069,Los Palacios y Villafranca,41091,Sevilla,Bajo Guadalquivir,7446,3791,-49.1,26.0,True
+41091-41093,41091,Sevilla,41093,Tomares,El Aljarafe,6702,4191,-37.5,5.7,False
+41058-41091,41058,Mairena del Alcor,41091,Sevilla,Los Alcores,6622,3120,-52.9,21.0,True
+41059-41070,41059,Mairena del Aljarafe,41070,Palomares del Río,El Aljarafe,6432,5166,-19.7,2.5,False
+41091-41086,41091,Sevilla,41086,San Juan de Aznalfarache,El Aljarafe,6377,4139,-35.1,5.4,False
+41069-41095,41069,Los Palacios y Villafranca,41095,Utrera,Bajo Guadalquivir,6338,4846,-23.5,13.0,False
+41091-41017,41091,Sevilla,41017,Bormujos,El Aljarafe,5987,4098,-31.6,7.9,False
+41081-41007,41081,La Rinconada,41007,La Algaba,La Vega,5560,4360,-21.6,4.2,False
+41049-41091,41049,Guillena,41091,Sevilla,Vega Media,5229,2503,-52.1,18.3,True
+41091-41095,41091,Sevilla,41095,Utrera,Campiña de Sevilla,5201,4235,-18.6,28.9,False
+41091-41029,41091,Sevilla,41029,Castilleja de la Cuesta,El Aljarafe,5183,3486,-32.7,6.0,False
+41004-41102,41004,Alcalá de Guadaíra,41102,El Viso del Alcor,Los Alcores,5001,3692,-26.2,11.9,False
+41095-41038,41095,Utrera,41038,Dos Hermanas,Campiña de Sevilla,4916,3811,-22.5,16.4,False
+41070-41091,41070,Palomares del Río,41091,Sevilla,El Aljarafe,4731,1942,-59.0,9.8,True
+41034-41070,41034,Coria del Río,41070,Palomares del Río,Comarca Metropolitana,4670,3648,-21.9,3.9,False
+41091-41034,41091,Sevilla,41034,Coria del Río,Comarca Metropolitana,4657,3407,-26.8,12.8,False
+41024-41102,41024,Carmona,41102,El Viso del Alcor,Los Alcores,4356,3458,-20.6,11.2,False
+41024-41091,41024,Carmona,41091,Sevilla,Los Alcores,4291,2315,-46.0,31.2,True
+41102-41091,41102,El Viso del Alcor,41091,Sevilla,Los Alcores,4208,2047,-51.4,23.5,True
+41091-41069,41091,Sevilla,41069,Los Palacios y Villafranca,Bajo Guadalquivir,4182,3306,-20.9,26.0,False
+41016-41091,41016,Bollullos de la Mitación,41091,Sevilla,El Aljarafe,4114,1876,-54.4,14.6,True
+41018-41091,41018,Brenes,41091,Sevilla,La Vega,4048,1877,-53.6,20.5,True
+41058-41102,41058,Mairena del Alcor,41102,El Viso del Alcor,Los Alcores,4047,3002,-25.8,3.0,False
+41059-41017,41059,Mairena del Aljarafe,41017,Bormujos,El Aljarafe,3860,3100,-19.7,3.3,False
+41069-41038,41069,Los Palacios y Villafranca,41038,Dos Hermanas,Bajo Guadalquivir,3803,2907,-23.6,13.6,False
+41087-41091,41087,Sanlúcar la Mayor,41091,Sevilla,El Aljarafe,3615,1759,-51.3,19.2,True
+41021-41029,41021,Camas,41029,Castilleja de la Cuesta,El Aljarafe,3390,3070,-9.4,2.4,False
+41081-41049,41081,La Rinconada,41049,Guillena,La Vega,3336,2616,-21.6,9.2,False
+41017-41047,41017,Bormujos,41047,Gines,El Aljarafe,3322,2748,-17.3,1.7,False
+41102-41058,41102,El Viso del Alcor,41058,Mairena del Alcor,Los Alcores,3290,2429,-26.2,3.0,False
+41095-41004,41095,Utrera,41004,Alcalá de Guadaíra,Campiña de Sevilla,3277,2541,-22.5,18.2,False
+41091-41047,41091,Sevilla,41047,Gines,El Aljarafe,3264,2157,-33.9,8.2,False
+41091-41007,41091,Sevilla,41007,La Algaba,La Vega,3229,2134,-33.9,8.5,False
+41091-41058,41091,Sevilla,41058,Mairena del Alcor,Los Alcores,3151,2305,-26.8,21.0,False
+41093-41029,41093,Tomares,41029,Castilleja de la Cuesta,El Aljarafe,2903,2590,-10.8,1.6,False
+41034-41059,41034,Coria del Río,41059,Mairena del Aljarafe,Comarca Metropolitana,2802,2189,-21.9,6.4,False
+41091-41040,41091,Sevilla,41040,Espartinas,El Aljarafe,2786,1808,-35.1,12.5,False
+41086-41093,41086,San Juan de Aznalfarache,41093,Tomares,El Aljarafe,2737,2390,-12.7,1.9,False
+41091-41024,41091,Sevilla,41024,Carmona,Los Alcores,2711,2271,-16.2,31.2,False
+41024-41058,41024,Carmona,41058,Mairena del Alcor,Los Alcores,2613,2075,-20.6,14.0,False
+41059-41086,41059,Mairena del Aljarafe,41086,San Juan de Aznalfarache,El Aljarafe,2573,2066,-19.7,3.3,False
+41069-41034,41069,Los Palacios y Villafranca,41034,Coria del Río,Bajo Guadalquivir,2535,1938,-23.6,18.2,False
+41058-41004,41058,Mairena del Alcor,41004,Alcalá de Guadaíra,Los Alcores,2428,1801,-25.8,8.9,False
+41040-41047,41040,Espartinas,41047,Gines,El Aljarafe,2380,1821,-23.5,4.3,False
+41087-41040,41087,Sanlúcar la Mayor,41040,Espartinas,El Aljarafe,2301,1750,-23.9,6.8,False
+41029-41093,41029,Castilleja de la Cuesta,41093,Tomares,El Aljarafe,2262,1978,-12.6,1.6,False
+41081-41021,41081,La Rinconada,41021,Camas,La Vega,2224,1744,-21.6,10.6,False
+41091-41102,41091,Sevilla,41102,El Viso del Alcor,Los Alcores,2166,1636,-24.5,23.5,False
+41007-41081,41007,La Algaba,41081,La Rinconada,La Vega,2090,1716,-17.9,4.2,False
+41021-41093,41021,Camas,41093,Tomares,El Aljarafe,2034,1842,-9.4,3.5,False
+41091-41049,41091,Sevilla,41049,Guillena,Vega Media,1999,1486,-25.7,18.3,False
+41017-41093,41017,Bormujos,41093,Tomares,El Aljarafe,1993,1649,-17.3,2.2,False
+41102-41024,41102,El Viso del Alcor,41024,Carmona,Los Alcores,1974,1457,-26.2,11.2,False
+41049-41081,41049,Guillena,41081,La Rinconada,Vega Media,1972,1638,-16.9,9.2,False
+41018-41081,41018,Brenes,41081,La Rinconada,La Vega,1944,1482,-23.8,11.7,False
+41091-41087,41091,Sevilla,41087,Sanlúcar la Mayor,El Aljarafe,1917,1448,-24.5,19.2,False
+41034-41086,41034,Coria del Río,41086,San Juan de Aznalfarache,Comarca Metropolitana,1868,1459,-21.9,8.2,False
+41091-41016,41091,Sevilla,41016,Bollullos de la Mitación,El Aljarafe,1829,1295,-29.2,14.6,False
+41016-41040,41016,Bollullos de la Mitación,41040,Espartinas,El Aljarafe,1824,1391,-23.7,4.7,False
+41047-41017,41047,Gines,41017,Bormujos,El Aljarafe,1790,1514,-15.4,1.7,False
+41093-41086,41093,Tomares,41086,San Juan de Aznalfarache,El Aljarafe,1742,1554,-10.8,1.9,False
+41024-41018,41024,Carmona,41018,Brenes,Los Alcores,1742,1383,-20.6,21.9,False
+41091-41018,41091,Sevilla,41018,Brenes,La Vega,1673,1204,-28.0,20.5,False
+41086-41059,41086,San Juan de Aznalfarache,41059,Mairena del Aljarafe,El Aljarafe,1642,1434,-12.7,3.3,False
+41091-41070,41091,Sevilla,41070,Palomares del Río,El Aljarafe,1624,1035,-36.3,9.8,False
+41058-41024,41058,Mairena del Alcor,41024,Carmona,Los Alcores,1619,1201,-25.8,14.0,False
+41040-41016,41040,Espartinas,41016,Bollullos de la Mitación,El Aljarafe,1428,1093,-23.5,4.7,False
+41087-41016,41087,Sanlúcar la Mayor,41016,Bollullos de la Mitación,El Aljarafe,1381,1050,-24.0,7.7,False
+41029-41017,41029,Castilleja de la Cuesta,41017,Bormujos,El Aljarafe,1357,1187,-12.5,2.2,False
+41021-41047,41021,Camas,41047,Gines,El Aljarafe,1356,1228,-9.4,4.2,False
+41017-41029,41017,Bormujos,41029,Castilleja de la Cuesta,El Aljarafe,1329,1099,-17.3,2.2,False
+41102-41004,41102,El Viso del Alcor,41004,Alcalá de Guadaíra,Los Alcores,1316,972,-26.1,11.9,False
+41070-41059,41070,Palomares del Río,41059,Mairena del Aljarafe,El Aljarafe,1274,994,-22.0,2.5,False
+41007-41021,41007,La Algaba,41021,Camas,La Vega,1254,1030,-17.9,6.8,False
+41049-41007,41049,Guillena,41007,La Algaba,Vega Media,1183,983,-16.9,9.8,False
+41018-41007,41018,Brenes,41007,La Algaba,La Vega,1167,890,-23.7,15.9,False
+41093-41017,41093,Tomares,41017,Bormujos,El Aljarafe,1161,1036,-10.8,2.2,False
+41086-41029,41086,San Juan de Aznalfarache,41029,Castilleja de la Cuesta,El Aljarafe,1095,956,-12.7,3.4,False
+41016-41059,41016,Bollullos de la Mitación,41059,Mairena del Aljarafe,El Aljarafe,1095,835,-23.7,6.4,False
+41047-41029,41047,Gines,41029,Castilleja de la Cuesta,El Aljarafe,1074,908,-15.5,2.3,False
+41040-41017,41040,Espartinas,41017,Bormujos,El Aljarafe,952,728,-23.5,4.9,False
+41087-41047,41087,Sanlúcar la Mayor,41047,Gines,El Aljarafe,920,700,-23.9,11.0,False
+41029-41047,41029,Castilleja de la Cuesta,41047,Gines,El Aljarafe,905,791,-12.6,2.3,False
+41007-41029,41007,La Algaba,41029,Castilleja de la Cuesta,La Vega,836,686,-17.9,9.0,False
+41049-41021,41049,Guillena,41021,Camas,Vega Media,789,655,-17.0,15.8,False
+41018-41049,41018,Brenes,41049,Guillena,La Vega,778,593,-23.8,16.1,False
+41070-41034,41070,Palomares del Río,41034,Coria del Río,El Aljarafe,764,597,-21.9,3.9,False
+41016-41017,41016,Bollullos de la Mitación,41017,Bormujos,El Aljarafe,730,556,-23.8,7.0,False
+41047-41093,41047,Gines,41093,Tomares,El Aljarafe,716,606,-15.4,3.3,False
+41070-41086,41070,Palomares del Río,41086,San Juan de Aznalfarache,El Aljarafe,510,398,-22.0,4.7,False

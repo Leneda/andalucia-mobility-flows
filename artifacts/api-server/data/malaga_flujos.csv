@@ -1,0 +1,101 @@
+id,originCode,originName,destCode,destName,comarca,tripsLaborable,tripsFestivo,deltaPct,distanceKm,isToCapital
+29901-29067,29901,Torremolinos,29067,Málaga,Costa del Sol Occidental,32653,23314,-28.6,13.2,True
+29025-29067,29025,Benalmádena,29067,Málaga,Costa del Sol Occidental,29472,20542,-30.3,16.1,True
+29069-29042,29069,Marbella,29042,Coín,Costa del Sol Occidental,27782,26241,-5.5,20.1,False
+29082-29067,29082,Rincón de la Victoria,29067,Málaga,La Axarquía,27558,12776,-53.6,12.6,True
+29007-29067,29007,Alhaurín de la Torre,29067,Málaga,Valle del Guadalhorce,24409,10389,-57.4,14.0,True
+29070-29067,29070,Mijas,29067,Málaga,Costa del Sol Occidental,22996,15833,-31.1,23.8,True
+29054-29067,29054,Fuengirola,29067,Málaga,Costa del Sol Occidental,19722,14417,-26.9,27.1,True
+29070-29054,29070,Mijas,29054,Fuengirola,Costa del Sol Occidental,18760,16592,-11.6,6.3,False
+29067-29901,29067,Málaga,29901,Torremolinos,Costa del Sol Occidental,18338,18177,-0.9,13.2,False
+29054-29070,29054,Fuengirola,29070,Mijas,Costa del Sol Occidental,17530,16348,-6.7,6.3,False
+29094-29067,29094,Vélez-Málaga,29067,Málaga,La Axarquía,16981,9550,-43.8,29.2,True
+29069-29008,29069,Marbella,29008,Alhaurín el Grande,Costa del Sol Occidental,16669,15745,-5.5,23.1,False
+29067-29025,29067,Málaga,29025,Benalmádena,Costa del Sol Occidental,15862,15348,-3.2,16.1,False
+29069-29067,29069,Marbella,29067,Málaga,Costa del Sol Occidental,14770,11521,-22.0,47.7,True
+29038-29067,29038,Cártama,29067,Málaga,Valle del Guadalhorce,14001,6065,-56.7,18.7,True
+29051-29069,29051,Estepona,29069,Marbella,Costa del Sol Occidental,13578,12195,-10.2,25.0,False
+29094-29071,29094,Vélez-Málaga,29071,Moclinejo,La Axarquía,13280,11336,-14.6,13.7,False
+29067-29070,29067,Málaga,29070,Mijas,Costa del Sol Occidental,12735,12172,-4.4,23.8,False
+29067-29054,29067,Málaga,29054,Fuengirola,Costa del Sol Occidental,12614,12801,1.5,27.1,False
+29025-29901,29025,Benalmádena,29901,Torremolinos,Costa del Sol Occidental,12552,12106,-3.6,2.8,False
+29070-29008,29070,Mijas,29008,Alhaurín el Grande,Costa del Sol Occidental,11256,9956,-11.5,6.9,False
+29069-29054,29069,Marbella,29054,Fuengirola,Costa del Sol Occidental,11113,10496,-5.6,23.6,False
+29067-29069,29067,Málaga,29069,Marbella,Costa del Sol Occidental,10829,11628,7.4,47.7,False
+29067-29082,29067,Málaga,29082,Rincón de la Victoria,La Axarquía,10533,7582,-28.0,12.6,False
+29054-29025,29054,Fuengirola,29025,Benalmádena,Costa del Sol Occidental,10518,9809,-6.7,11.7,False
+29901-29025,29901,Torremolinos,29025,Benalmádena,Costa del Sol Occidental,10438,10826,3.7,2.8,False
+29067-29094,29067,Málaga,29094,Vélez-Málaga,La Axarquía,10199,8906,-12.7,29.2,False
+29067-29007,29067,Málaga,29007,Alhaurín de la Torre,Valle del Guadalhorce,9710,6416,-33.9,14.0,False
+29051-29042,29051,Estepona,29042,Coín,Costa del Sol Occidental,8147,7317,-10.2,43.3,False
+29094-29082,29094,Vélez-Málaga,29082,Rincón de la Victoria,La Axarquía,7968,6801,-14.6,17.4,False
+29025-29007,29025,Benalmádena,29007,Alhaurín de la Torre,Costa del Sol Occidental,7532,7263,-3.6,8.1,False
+29070-29007,29070,Mijas,29007,Alhaurín de la Torre,Costa del Sol Occidental,7504,6637,-11.6,10.1,False
+29008-29067,29008,Alhaurín el Grande,29067,Málaga,Valle del Guadalhorce,7200,3502,-51.4,25.3,True
+29054-29008,29054,Fuengirola,29008,Alhaurín el Grande,Costa del Sol Occidental,7012,6539,-6.7,12.8,False
+29082-29092,29082,Rincón de la Victoria,29092,Totalán,La Axarquía,6484,5972,-7.9,5.6,False
+29015-29039,29015,Antequera,29039,Casabermeja,Comarca de Antequera,6308,4710,-25.3,18.3,False
+29901-29007,29901,Torremolinos,29007,Alhaurín de la Torre,Costa del Sol Occidental,6263,6495,3.7,7.2,False
+29067-29038,29067,Málaga,29038,Cártama,Valle del Guadalhorce,5788,3893,-32.7,18.7,False
+29007-29901,29007,Alhaurín de la Torre,29901,Torremolinos,Valle del Guadalhorce,5484,4711,-14.1,7.2,False
+29051-29008,29051,Estepona,29008,Alhaurín el Grande,Costa del Sol Occidental,5431,4878,-10.2,47.6,False
+29094-29092,29094,Vélez-Málaga,29092,Totalán,La Axarquía,5312,4534,-14.6,17.5,False
+29051-29067,29051,Estepona,29067,Málaga,Costa del Sol Occidental,5173,5354,3.5,72.6,True
+29015-29067,29015,Antequera,29067,Málaga,Comarca de Antequera,5152,2663,-48.3,35.4,True
+29042-29067,29042,Coín,29067,Málaga,Valle del Guadalhorce,5092,2554,-49.8,30.9,True
+29025-29070,29025,Benalmádena,29070,Mijas,Costa del Sol Occidental,5021,4842,-3.6,10.8,False
+29008-29042,29008,Alhaurín el Grande,29042,Coín,Valle del Guadalhorce,4582,3485,-23.9,6.6,False
+29042-29008,29042,Coín,29008,Alhaurín el Grande,Valle del Guadalhorce,4336,3265,-24.7,6.6,False
+29901-29070,29901,Torremolinos,29070,Mijas,Costa del Sol Occidental,4175,4330,3.7,12.6,False
+29038-29007,29038,Cártama,29007,Alhaurín de la Torre,Valle del Guadalhorce,3938,3202,-18.7,8.3,False
+29082-29071,29082,Rincón de la Victoria,29071,Moclinejo,La Axarquía,3891,3584,-7.9,6.4,False
+29015-29011,29015,Antequera,29011,Almogía,Comarca de Antequera,3784,2826,-25.3,21.7,False
+29012-29067,29012,Álora,29067,Málaga,Valle del Guadalhorce,3762,1773,-52.9,27.5,True
+29075-29094,29075,Nerja,29094,Vélez-Málaga,La Axarquía,3762,3753,-0.2,20.4,False
+29067-29015,29067,Málaga,29015,Antequera,Comarca de Antequera,3577,2870,-19.8,35.4,False
+29067-29051,29067,Málaga,29051,Estepona,Costa del Sol Occidental,3551,3855,8.6,72.6,False
+29067-29008,29067,Málaga,29008,Alhaurín el Grande,Valle del Guadalhorce,3482,2630,-24.5,25.3,False
+29080-29067,29080,Pizarra,29067,Málaga,Valle del Guadalhorce,3373,1538,-54.4,26.1,True
+29007-29025,29007,Alhaurín de la Torre,29025,Benalmádena,Valle del Guadalhorce,3290,2827,-14.1,8.1,False
+29008-29070,29008,Alhaurín el Grande,29070,Mijas,Valle del Guadalhorce,2749,2091,-23.9,6.9,False
+29067-29042,29067,Málaga,29042,Coín,Valle del Guadalhorce,2741,2135,-22.1,30.9,False
+29042-29080,29042,Coín,29080,Pizarra,Valle del Guadalhorce,2601,1959,-24.7,12.6,False
+29082-29094,29082,Rincón de la Victoria,29094,Vélez-Málaga,La Axarquía,2594,2389,-7.9,17.4,False
+29015-29043,29015,Antequera,29043,Colmenar,Comarca de Antequera,2523,1884,-25.3,23.6,False
+29075-29067,29075,Nerja,29067,Málaga,La Axarquía,2508,2025,-19.3,48.8,True
+29038-29008,29038,Cártama,29008,Alhaurín el Grande,Valle del Guadalhorce,2363,1922,-18.7,9.1,False
+29075-29071,29075,Nerja,29071,Moclinejo,La Axarquía,2258,2252,-0.3,33.9,False
+29007-29038,29007,Alhaurín de la Torre,29038,Cártama,Valle del Guadalhorce,2193,1884,-14.1,8.3,False
+29012-29080,29012,Álora,29080,Pizarra,Valle del Guadalhorce,2038,1543,-24.3,6.4,False
+29008-29038,29008,Alhaurín el Grande,29038,Cártama,Valle del Guadalhorce,1833,1394,-23.9,9.1,False
+29042-29038,29042,Coín,29038,Cártama,Valle del Guadalhorce,1734,1306,-24.7,12.8,False
+29067-29075,29067,Málaga,29075,Nerja,La Axarquía,1682,1886,12.1,48.8,False
+29067-29012,29067,Málaga,29012,Álora,Valle del Guadalhorce,1673,1224,-26.8,27.5,False
+29039-29067,29039,Casabermeja,29067,Málaga,Montes de Málaga,1630,731,-55.2,19.2,True
+29038-29080,29038,Cártama,29080,Pizarra,Valle del Guadalhorce,1575,1281,-18.7,9.2,False
+29011-29067,29011,Almogía,29067,Málaga,Montes de Málaga,1536,712,-53.6,15.6,True
+29075-29082,29075,Nerja,29082,Rincón de la Victoria,La Axarquía,1505,1501,-0.3,36.3,False
+29080-29012,29080,Pizarra,29012,Álora,Valle del Guadalhorce,1496,1140,-23.8,6.4,False
+29067-29080,29067,Málaga,29080,Pizarra,Valle del Guadalhorce,1421,1006,-29.2,26.1,False
+29012-29038,29012,Álora,29038,Cártama,Valle del Guadalhorce,1222,926,-24.2,14.0,False
+29043-29067,29043,Colmenar,29067,Málaga,La Axarquía,981,485,-50.6,21.8,True
+29080-29038,29080,Pizarra,29038,Cártama,Valle del Guadalhorce,898,684,-23.8,9.2,False
+29012-29011,29012,Álora,29011,Almogía,Valle del Guadalhorce,815,617,-24.3,14.6,False
+29067-29039,29067,Málaga,29039,Casabermeja,Montes de Málaga,610,425,-30.3,19.2,False
+29080-29042,29080,Pizarra,29042,Coín,Valle del Guadalhorce,598,456,-23.7,12.6,False
+29067-29011,29067,Málaga,29011,Almogía,Montes de Málaga,563,405,-28.1,15.6,False
+29011-29039,29011,Almogía,29039,Casabermeja,Montes de Málaga,556,452,-18.7,12.6,False
+29043-29039,29043,Colmenar,29039,Casabermeja,La Axarquía,553,436,-21.2,8.2,False
+29039-29043,29039,Casabermeja,29043,Colmenar,Montes de Málaga,543,436,-19.7,8.2,False
+29071-29067,29071,Moclinejo,29067,Málaga,La Axarquía,539,258,-52.1,15.8,True
+29067-29043,29067,Málaga,29043,Colmenar,La Axarquía,421,323,-23.3,21.8,False
+29092-29067,29092,Totalán,29067,Málaga,La Axarquía,387,171,-55.8,12.1,True
+29011-29012,29011,Almogía,29012,Álora,Montes de Málaga,334,271,-18.9,14.6,False
+29043-29092,29043,Colmenar,29092,Totalán,La Axarquía,332,262,-21.1,16.0,False
+29039-29011,29039,Casabermeja,29011,Almogía,Montes de Málaga,326,261,-19.9,12.6,False
+29011-29038,29011,Almogía,29038,Cártama,Montes de Málaga,222,181,-18.5,15.0,False
+29043-29071,29043,Colmenar,29071,Moclinejo,La Axarquía,221,174,-21.3,16.5,False
+29039-29015,29039,Casabermeja,29015,Antequera,Montes de Málaga,217,174,-19.8,18.3,False
+29067-29071,29067,Málaga,29071,Moclinejo,La Axarquía,189,141,-25.4,15.8,False
+29071-29092,29071,Moclinejo,29092,Totalán,La Axarquía,172,150,-12.8,3.8,False
+29067-29092,29067,Málaga,29092,Totalán,La Axarquía,127,87,-31.5,12.1,False

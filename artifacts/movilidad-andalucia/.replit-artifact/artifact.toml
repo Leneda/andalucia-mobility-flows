@@ -1,0 +1,28 @@
+kind = "data-app"
+previewPath = "/"
+title = "Movilidad Andalucía — MITMA & DERA"
+description = "Dashboard interactivo de movilidad intermunicipal en Sevilla y Málaga a partir de datos del MITMA y cartografía municipal DERA. Analiza flujos origen-destino, compara días laborables y festivos, detecta pueblos dormitorio con umbral configurable, muestra mapas interactivos y permite exportar resultados en CSV."
+version = "1.0.0"
+id = "artifacts/movilidad-andalucia"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22272
+
+[services.development]
+run = "pnpm --filter @workspace/movilidad-andalucia run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/movilidad-andalucia", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/movilidad-andalucia/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22272"
+BASE_PATH = "/"
