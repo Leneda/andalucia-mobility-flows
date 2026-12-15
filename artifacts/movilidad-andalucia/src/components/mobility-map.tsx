@@ -19,7 +19,7 @@ function toLatLng(c: number[]): [number, number] {
 }
 
 function muniTip(m: MunicipalityMobility, flowTrips?: number) {
-  const tipo = m.isCapital ? "Capital" : m.isDormitory ? "Pueblo dormitorio" : "Resto de municipios";
+  const tipo = m.isCapital ? "Capital" : m.isDormitory ? "Alta dependencia de la capital" : "Resto de municipios";
   return `<div style="min-width:190px">
     <div style="font-weight:600;font-size:13px">${m.name}</div>
     <div style="opacity:.7;margin-bottom:6px">${m.comarca} · ${tipo}</div>

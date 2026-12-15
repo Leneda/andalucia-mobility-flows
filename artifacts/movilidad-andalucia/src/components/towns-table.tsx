@@ -35,7 +35,7 @@ function Badge({ m }: { m: MunicipalityMobility }) {
   if (m.isCapital)
     return <span className="inline-flex px-2 py-0.5 rounded text-[11px] font-semibold bg-[#1E4FA8]/12 text-[#1E4FA8] dark:text-[#8db0f0] border border-[#1E4FA8]/25">Capital</span>;
   if (m.isDormitory)
-    return <span className="inline-flex px-2 py-0.5 rounded text-[11px] font-semibold bg-[#B3412E]/12 text-[#B3412E] dark:text-[#f0a08f] border border-[#B3412E]/25">Pueblo dormitorio</span>;
+    return <span className="inline-flex px-2 py-0.5 rounded text-[11px] font-semibold bg-[#B3412E]/12 text-[#B3412E] dark:text-[#f0a08f] border border-[#B3412E]/25">Alta dependencia</span>;
   return <span className="inline-flex px-2 py-0.5 rounded text-[11px] font-medium bg-muted text-muted-foreground border border-border">Resto</span>;
 }
 

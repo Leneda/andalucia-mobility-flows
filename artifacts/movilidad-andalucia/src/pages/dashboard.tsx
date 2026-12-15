@@ -17,6 +17,7 @@ import { Slider } from "@/components/ui/slider";
 import {
   RefreshCw, ChevronDown, Check, Sun, Moon, Download, Printer, ArrowUp, ArrowDown,
   Workflow, CheckCircle2, Circle, AlertTriangle, FileCode2, Database, Layers,
+  Leaf, Bus, Gauge, Building2, Sparkles,
 } from "lucide-react";
 import { MobilityMap, MAP_COLORS } from "@/components/mobility-map";
 import { TownsTable } from "@/components/towns-table";
@@ -238,7 +239,7 @@ export default function Dashboard() {
       codigo_ine: m.ineCode, municipio: m.name, comarca: m.comarca, poblacion: m.population, viajes_salientes: m.outboundTrips,
       viajes_entrantes: m.inboundTrips, viajes_capital: m.tripsToCapital, dependencia_capital_pct: m.capitalDependencyPct,
       ratio_salida_neta: m.netOutflowRatio, indice_laborable: m.workdayIndex,
-      clasificacion: m.isCapital ? "Capital" : m.isDormitory ? "Pueblo dormitorio" : "Resto",
+      clasificacion: m.isCapital ? "Capital" : m.isDormitory ? "Alta dependencia" : "Resto",
     })),
     [towns],
   );
@@ -272,8 +273,8 @@ export default function Dashboard() {
             <h1 className="font-display font-extrabold text-[30px] md:text-[38px] leading-[1.05] mt-2">
               EcoMove Andalucía
             </h1>
-            <p className="text-muted-foreground mt-1.5 text-[14px] max-w-[640px]">
-              Viajes diarios, municipios más conectados y detección de pueblos dormitorio en Sevilla y Málaga.
+            <p className="text-foreground/85 mt-1.5 text-[15px] max-w-[660px] font-medium">
+              Ayudamos a tomar mejores decisiones de transporte y reducir desplazamientos innecesarios.
             </p>
             <div className="flex flex-wrap items-center gap-1.5 mt-3">
               <span className="text-[12px] text-muted-foreground shrink-0">Fuentes de datos:</span>
@@ -349,14 +350,14 @@ export default function Dashboard() {
             </div>
             <div className="w-[260px]">
               <label className="text-[12px] text-muted-foreground mb-1 flex justify-between font-medium">
-                <span>Umbral pueblo dormitorio</span><span className="tnum" style={{ color: CHART_COLORS.capital }}>{thresholdDraft}%</span>
+                <span>Umbral de alta dependencia</span><span className="tnum" style={{ color: CHART_COLORS.capital }}>{thresholdDraft}%</span>
               </label>
               <div className="h-9 flex items-center">
-                <Slider min={15} max={80} step={1} value={[thresholdDraft]} onValueChange={(v) => setThresholdDraft(v[0])} onValueCommit={(v) => setThreshold(v[0])} aria-label="Umbral pueblo dormitorio" />
+                <Slider min={15} max={80} step={1} value={[thresholdDraft]} onValueChange={(v) => setThresholdDraft(v[0])} onValueCommit={(v) => setThreshold(v[0])} aria-label="Umbral de alta dependencia" />
               </div>
             </div>
-            <p className="text-[12px] text-muted-foreground max-w-[260px] leading-snug pb-1">
-              Un municipio se clasifica como dormitorio cuando más del <b className="text-foreground">{thresholdDraft}%</b> de sus viajes salientes terminan en {capitalName}.
+            <p className="text-[12px] text-muted-foreground max-w-[280px] leading-snug pb-1">
+              Se señala un municipio con alta dependencia cuando más del <b className="text-foreground">{thresholdDraft}%</b> de sus viajes salientes terminan en {capitalName}.
             </p>
           </div>
         </div>
@@ -385,9 +386,9 @@ export default function Dashboard() {
               delay={120}
               loading={sLoading}
               tone="capital"
-              label="Pueblos dormitorio detectados"
+              label="Alta dependencia de la capital"
               value={summary ? summary.dormitoryCount : "--"}
-              sub={summary ? `de ${Math.max(1, summary.totalMunicipalities - 1)} evaluados · umbral ${summary.threshold}%` : null}
+              sub={summary ? `de ${Math.max(1, summary.totalMunicipalities - 1)} municipios · umbral ${summary.threshold}%` : null}
             />
             <Kpi
               delay={180}
@@ -401,6 +402,53 @@ export default function Dashboard() {
                 </span>
               }
             />
+          </div>
+        )}
+
+        {/* Conclusión automática */}
+        {!summaryQ.isError && (
+          <div className="mb-4 rounded-xl border border-border bg-card px-4 py-3.5">
+            <div className="flex items-center gap-2 text-[12px] font-semibold uppercase tracking-[0.12em] text-muted-foreground mb-2">
+              <Sparkles className="w-3.5 h-3.5" style={{ color: CHART_COLORS.sage }} />
+              Conclusión automática · {summary?.provinceName ?? (province === "sevilla" ? "Sevilla" : "Málaga")} ({dayType === "laborable" ? "laborable" : "festivo"})
+            </div>
+            {sLoading || tLoading ? (
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
+                <Skeleton className="h-5 w-full" />
+                <Skeleton className="h-5 w-full" />
+                <Skeleton className="h-5 w-full" />
+              </div>
+            ) : (
+              <ul className="grid grid-cols-1 md:grid-cols-3 gap-3 text-[13.5px] leading-snug">
+                {dormRank[0] && (
+                  <li className="flex items-start gap-2">
+                    <span className="mt-1.5 w-2 h-2 rounded-full shrink-0" style={{ background: CHART_COLORS.capital }} />
+                    <span>
+                      <b className="text-foreground">{dormRank[0].name}</b> presenta una dependencia elevada de {capitalName} (
+                      <b className="tnum" style={{ color: CHART_COLORS.capital }}>{dormRank[0].capitalDependencyPct.toFixed(0)}%</b>).
+                    </span>
+                  </li>
+                )}
+                {summary && (
+                  <li className="flex items-start gap-2">
+                    <span className="mt-1.5 w-2 h-2 rounded-full shrink-0" style={{ background: CHART_COLORS.laborable }} />
+                    <span>
+                      La movilidad {delta < 0 ? "cae" : "aumenta"} un{" "}
+                      <b className="tnum text-foreground">{Math.abs(delta).toFixed(1).replace(".", ",")}%</b> en festivos.
+                    </span>
+                  </li>
+                )}
+                {summary && (
+                  <li className="flex items-start gap-2">
+                    <span className="mt-1.5 w-2 h-2 rounded-full shrink-0" style={{ background: CHART_COLORS.festivo }} />
+                    <span>
+                      <b className="text-foreground">{summary.topOriginName}</b> es el principal origen de desplazamientos hacia {capitalName} (
+                      <b className="tnum">{nf.format(summary.topOriginTrips)}</b> viajes/día).
+                    </span>
+                  </li>
+                )}
+              </ul>
+            )}
           </div>
         )}
 
@@ -426,7 +474,7 @@ export default function Dashboard() {
                   <div className="absolute left-3 bottom-3 z-[440] rounded-lg bg-card/95 border border-border px-3 py-2 text-[12px] space-y-1 shadow-sm">
                     {[
                       { c: MAP_COLORS.capital, l: "Capital" },
-                      { c: MAP_COLORS.dormitory, l: "Pueblo dormitorio" },
+                      { c: MAP_COLORS.dormitory, l: "Alta dependencia de la capital" },
                       { c: MAP_COLORS.rest, l: "Resto de municipios" },
                     ].map((x) => (
                       <div key={x.l} className="flex items-center gap-2"><span className="w-2.5 h-2.5 rounded-sm" style={{ background: x.c }} />{x.l}</div>
@@ -440,9 +488,10 @@ export default function Dashboard() {
           </ChartCard>
 
           <ChartCard
-            title="Dependencia de la capital"
-            desc="Municipios con mayor proporción de viajes hacia la capital"
-            action={<CsvButton data={dormRank.map((m) => ({ municipio: m.name, comarca: m.comarca, dependencia_pct: m.capitalDependencyPct, dormitorio: m.isDormitory ? "si" : "no" }))} filename={`dependencia-capital-${province}.csv`} show={!tLoading} isDark={isDark} />}
+            className="border-[#B3412E]/35"
+            title="Municipios con alta dependencia de la capital"
+            desc={`Proporción de viajes salientes hacia ${capitalName} · umbral actual ${threshold}%`}
+            action={<CsvButton data={dormRank.map((m) => ({ municipio: m.name, comarca: m.comarca, dependencia_pct: m.capitalDependencyPct, alta_dependencia: m.isDormitory ? "si" : "no" }))} filename={`dependencia-capital-${province}.csv`} show={!tLoading} isDark={isDark} />}
           >
             {tLoading ? (
               <div className="space-y-3">{[...Array(8)].map((_, i) => <Skeleton key={i} className="h-9 w-full" />)}</div>
@@ -499,6 +548,57 @@ export default function Dashboard() {
             </ResponsiveContainer>
           )}
         </ChartCard>
+
+        {/* Impacto esperado (enfoque Ecotech) */}
+        <section className="mt-6 mb-4 rounded-xl border border-[#4E7D74]/30 bg-card p-5">
+          <div className="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+            <div>
+              <div className="flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] font-semibold" style={{ color: CHART_COLORS.sage }}>
+                <Leaf className="w-3.5 h-3.5" />
+                Enfoque Ecotech y sostenibilidad urbana
+              </div>
+              <h2 className="font-display text-[20px] font-bold mt-1">Impacto esperado</h2>
+            </div>
+            <p className="text-[13px] text-muted-foreground max-w-[460px]">
+              Convertimos los patrones de movilidad intermunicipal en decisiones concretas para descarbonizar los corredores metropolitanos.
+            </p>
+          </div>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            {[
+              {
+                icon: Bus,
+                title: "Mejor planificación del transporte público",
+                desc: "Refuerzo de líneas de cercanías y autobuses metropolitanos en corredores con alta dependencia diaria.",
+              },
+              {
+                icon: Gauge,
+                title: "Menos congestión",
+                desc: "Identificación de cuellos de botella en accesos a la capital durante las franjas de mayor demanda.",
+              },
+              {
+                icon: Leaf,
+                title: "Menos emisiones",
+                desc: "Reducción de desplazamientos innecesarios en vehículo privado mediante alternativas sostenibles.",
+              },
+              {
+                icon: Building2,
+                title: "Mejor desarrollo urbano",
+                desc: "Fomento de servicios y empleo local en municipios residenciales para equilibrar el territorio.",
+              },
+            ].map((item) => {
+              const Icon = item.icon;
+              return (
+                <div key={item.title} className="rounded-lg border border-border bg-background/70 p-3.5">
+                  <div className="w-8 h-8 rounded-md flex items-center justify-center mb-2.5" style={{ background: "rgba(78,125,116,0.14)", color: CHART_COLORS.sage }}>
+                    <Icon className="w-4 h-4" />
+                  </div>
+                  <h3 className="text-[14px] font-semibold leading-snug">{item.title}</h3>
+                  <p className="text-[12.5px] text-muted-foreground mt-1 leading-relaxed">{item.desc}</p>
+                </div>
+              );
+            })}
+          </div>
+        </section>
 
         {/* Paneles secundarios bajo demanda */}
         <div className="mt-8 mb-4 rounded-xl border border-border bg-card/60 p-4 print:border-0 print:p-0">
