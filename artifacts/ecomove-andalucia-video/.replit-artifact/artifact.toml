@@ -1,0 +1,29 @@
+kind = "video"
+videoAspectRatio = "16:9"
+previewPath = "/ecomove-andalucia-video/"
+title = "EcoMove Andalucía — Animated Video"
+description = "Animated product film presenting EcoMove Andalucía, an interactive sustainable mobility observatory analyzing MITMA daily travel flows and DERA cartography across Sevilla and Málaga."
+version = "1.0.0"
+id = "artifacts/ecomove-andalucia-video"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/ecomove-andalucia-video/" ]
+localPort = 19945
+
+[services.development]
+run = "pnpm --filter @workspace/ecomove-andalucia-video run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/ecomove-andalucia-video", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/ecomove-andalucia-video/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19945"
+BASE_PATH = "/ecomove-andalucia-video/"

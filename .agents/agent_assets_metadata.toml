@@ -1,0 +1,9 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "Qu9SOwu6y-61bz6ZS93f3"
+uri = "file://artifacts/ecomove-andalucia-video/public/audio/bg_music.mp3"
+type = "audio"
+title = "background music"
+description = "Generated music: Ambient atmospheric electronic instrumental scoring a civic data visualization film about sustainable mobility in Andalusia. Soft pulsing synths, light Spanish guitar plucks, warm pa…"
