@@ -1,0 +1,19 @@
+kind = "design-system"
+previewPath = "/ecomove-andalucia-ds/"
+title = "EcoMove Andalucía Design System"
+description = "Design system extracted from EcoMove Andalucía (Movilidad Andalucía — MITMA & DERA), capturing its Mediterranean civic cartography palette in light and dark modes, typography (Bricolage Grotesque, IBM Plex Sans, IBM Plex Mono), and the 5 UI component families used across the application."
+version = "1.0.0"
+id = "artifacts/ecomove-andalucia-ds"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/ecomove-andalucia-ds/" ]
+localPort = 25238
+
+[services.development]
+run = "pnpm --filter @workspace/ecomove-andalucia-ds run dev"
+
+[services.env]
+PORT = "25238"
+BASE_PATH = "/ecomove-andalucia-ds/"
