@@ -24,7 +24,13 @@ Tailwind v3 consumers keep their existing `@tailwind` directives and add
 Import every provided primitive, `cn`, and toast API directly from this package:
 
 ```tsx
-import { Button } from "@workspace/ecomove-andalucia-ds/components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+} from "@workspace/ecomove-andalucia-ds/components/ui/card";
+import { Slider } from "@workspace/ecomove-andalucia-ds/components/ui/slider";
 import { cn } from "@workspace/ecomove-andalucia-ds/lib/utils";
 import {
   toast,
@@ -42,8 +48,8 @@ local toast hook while rendering the packaged `Toaster`.
 ## Verify
 
 After wiring the workspace dependency, import and render
-`@workspace/ecomove-andalucia-ds/components/ui/button`. Run the app's typecheck
-and dev server. The import must resolve and the Button must use this package's
+`@workspace/ecomove-andalucia-ds/components/ui/card`. Run the app's typecheck
+and dev server. The import must resolve and the Card must use this package's
 theme before broader UI work begins.
 
 ## Ongoing rules

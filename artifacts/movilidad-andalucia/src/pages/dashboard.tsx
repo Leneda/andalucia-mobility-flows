@@ -11,9 +11,15 @@ import { CSVLink } from "react-csv";
 import {
   AreaChart, Area, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer,
 } from "recharts";
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
-import { Skeleton } from "@/components/ui/skeleton";
-import { Slider } from "@/components/ui/slider";
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+} from "@workspace/ecomove-andalucia-ds/components/ui/card";
+import { Skeleton } from "@workspace/ecomove-andalucia-ds/components/ui/skeleton";
+import { Slider } from "@workspace/ecomove-andalucia-ds/components/ui/slider";
 import {
   RefreshCw, ChevronDown, Check, Sun, Moon, Download, Printer, ArrowUp, ArrowDown,
   Workflow, CheckCircle2, Circle, AlertTriangle, FileCode2, Database, Layers,
