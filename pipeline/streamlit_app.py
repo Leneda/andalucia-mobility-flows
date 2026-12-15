@@ -18,7 +18,7 @@ import streamlit as st
 from streamlit_folium import st_folium
 
 st.set_page_config(
-    page_title="Movilidad Andalucía — MITMA & DERA",
+    page_title="EcoMove Andalucía",
     layout="wide",
 )
 
@@ -31,9 +31,9 @@ def load_province_data(province: str) -> dict:
         return json.load(fh)
 
 
-st.title("Observatorio de Movilidad Intermunicipal de Andalucía (MITMA + DERA)")
+st.title("EcoMove Andalucía")
 st.caption(
-    "Análisis de flujos origen-destino, comparativa laborable vs. festivo y detección de pueblos dormitorio en Sevilla y Málaga."
+    "Viajes diarios, municipios más conectados y detección de pueblos dormitorio en Sevilla y Málaga."
 )
 
 # Controles laterales

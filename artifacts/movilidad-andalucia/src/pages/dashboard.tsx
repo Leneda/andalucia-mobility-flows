@@ -166,6 +166,7 @@ export default function Dashboard() {
   const [autoRefresh, setAutoRefresh] = useState(false);
   const [intervalMs, setIntervalMs] = useState(5 * 60 * 1000);
   const [dropdownOpen, setDropdownOpen] = useState(false);
+  const [secondaryTab, setSecondaryTab] = useState<"none" | "metricas" | "comparativa" | "tabla" | "pipeline">("none");
   const [isSpinning, setIsSpinning] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
@@ -266,13 +267,13 @@ export default function Dashboard() {
           <div className="pt-1">
             <div className="flex items-center gap-2 text-[11px] uppercase tracking-[0.18em] text-muted-foreground font-semibold">
               <span className="inline-block w-5 h-[3px] rounded-full" style={{ background: CHART_COLORS.festivo }} />
-              Observatorio territorial · Junta de datos abiertos
+              Observatorio de movilidad sostenible · Andalucía
             </div>
             <h1 className="font-display font-extrabold text-[30px] md:text-[38px] leading-[1.05] mt-2">
-              Movilidad Andalucía <span className="text-muted-foreground font-bold">— MITMA & DERA</span>
+              EcoMove Andalucía
             </h1>
             <p className="text-muted-foreground mt-1.5 text-[14px] max-w-[640px]">
-              Viajes diarios intermunicipales en Sevilla y Málaga: laborable frente a festivo y detección de pueblos dormitorio.
+              Viajes diarios, municipios más conectados y detección de pueblos dormitorio en Sevilla y Málaga.
             </p>
             <div className="flex flex-wrap items-center gap-1.5 mt-3">
               <span className="text-[12px] text-muted-foreground shrink-0">Fuentes de datos:</span>
@@ -360,27 +361,43 @@ export default function Dashboard() {
           </div>
         </div>
 
-        {/* KPIs */}
+        {/* KPIs principales (4 métricas clave para la demo) */}
         {summaryQ.isError ? (
           <Card className="mb-4"><CardContent className="p-0"><ErrorBox onRetry={() => summaryQ.refetch()} /></CardContent></Card>
         ) : (
-          <div className="grid grid-cols-2 lg:grid-cols-4 xl:grid-cols-8 gap-3 mb-4">
-            <Kpi delay={0} loading={sLoading} label="Viajes totales" value={summary ? cf.format(summary.totalTrips) : "--"} sub={summary ? `${summary.provinceName} · ${dayType === "laborable" ? "laborable" : "festivo"}` : null} />
-            <Kpi delay={40} loading={sLoading} label="Intermunicipales" value={summary ? cf.format(summary.interMunicipalTrips) : "--"} sub={summary && summary.totalTrips ? `${((summary.interMunicipalTrips / summary.totalTrips) * 100).toFixed(1)}% del total` : null} />
-            <Kpi delay={80} loading={sLoading} label={`Entrada a ${capitalName}`} value={summary ? cf.format(summary.capitalInboundTrips) : "--"} sub="Viajes con destino capital" />
-            <Kpi delay={120} loading={sLoading} label={`Salida de ${capitalName}`} value={summary ? cf.format(summary.capitalOutboundTrips) : "--"} sub="Viajes con origen capital" />
-            <Kpi delay={160} loading={sLoading} tone="capital" label="Pueblos dormitorio" value={summary ? summary.dormitoryCount : "--"} sub={summary ? `de ${summary.totalMunicipalities} municipios · umbral ${summary.threshold}%` : null} />
-            <Kpi delay={200} loading={sLoading} label="Distancia media" value={summary ? `${summary.avgDistanceKm.toFixed(1)} km` : "--"} sub="Por viaje intermunicipal" />
-            <Kpi delay={240} loading={sLoading} tone="festivo" label="Hora punta" value={summary?.peakHour ?? "--"} sub={summary ? `Origen líder: ${summary.topOriginName}` : null} />
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 mb-4">
             <Kpi
-              delay={280}
+              delay={0}
               loading={sLoading}
-              label="Laborable vs festivo"
+              label="Viajes diarios"
+              value={summary ? cf.format(summary.interMunicipalTrips) : "--"}
+              sub={summary ? `${summary.provinceName} · día ${dayType === "laborable" ? "laborable" : "festivo"}` : null}
+            />
+            <Kpi
+              delay={60}
+              loading={sLoading}
+              tone="festivo"
+              label="Municipios más conectados"
+              value={summary ? summary.topOriginName : "--"}
+              sub={summary ? `${cf.format(summary.topOriginTrips)} viajes/día con ${capitalName} · ${summary.totalMunicipalities} municipios` : null}
+            />
+            <Kpi
+              delay={120}
+              loading={sLoading}
+              tone="capital"
+              label="Pueblos dormitorio detectados"
+              value={summary ? summary.dormitoryCount : "--"}
+              sub={summary ? `de ${Math.max(1, summary.totalMunicipalities - 1)} evaluados · umbral ${summary.threshold}%` : null}
+            />
+            <Kpi
+              delay={180}
+              loading={sLoading}
+              label="Variación laborable / festivo"
               value={summary ? `${delta > 0 ? "+" : ""}${delta.toFixed(1)}%` : "--"}
               sub={
                 <span className="inline-flex items-center gap-1" style={{ color: delta >= 0 ? CHART_COLORS.sage : CHART_COLORS.capital }}>
                   {delta >= 0 ? <ArrowUp className="w-3 h-3" /> : <ArrowDown className="w-3 h-3" />}
-                  Diferencia de volumen
+                  Festivo frente a laborable
                 </span>
               }
             />
@@ -483,147 +500,189 @@ export default function Dashboard() {
           )}
         </ChartCard>
 
-        {/* Comparison */}
-        <div className="flex items-baseline gap-3 mt-8 mb-3">
-          <h2 className="font-display text-[22px] font-bold">Laborable frente a festivo</h2>
-          <span className="text-[13px] text-muted-foreground">{compQ.data?.provinceName ?? ""}</span>
-        </div>
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 mb-4">
-          <ChartCard
-            className="lg:col-span-2"
-            title="Perfil horario de 24 horas"
-            desc="Viajes por hora y entradas a la capital"
-            action={<CsvButton data={hourly} filename={`perfil-horario-${province}.csv`} show={!cLoading} isDark={isDark} />}
-          >
-            {cLoading ? <Skeleton className="w-full h-[300px]" /> : compQ.isError ? <ErrorBox onRetry={() => compQ.refetch()} /> : (
-              <ResponsiveContainer width="100%" height={300} debounce={0}>
-                <AreaChart data={hourly}>
-                  <defs>
-                    <linearGradient id="gLab" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor={CHART_COLORS.laborable} stopOpacity={0.45} />
-                      <stop offset="100%" stopColor={CHART_COLORS.laborable} stopOpacity={0.03} />
-                    </linearGradient>
-                    <linearGradient id="gFes" x1="0" y1="0" x2="0" y2="1">
-                      <stop offset="0%" stopColor={CHART_COLORS.festivo} stopOpacity={0.45} />
-                      <stop offset="100%" stopColor={CHART_COLORS.festivo} stopOpacity={0.03} />
-                    </linearGradient>
-                  </defs>
-                  <CartesianGrid strokeDasharray="3 3" stroke={gridColor} />
-                  <XAxis dataKey="hour" tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
-                  <YAxis tickFormatter={(v) => cf.format(v)} tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
-                  <Tooltip content={<ChartTooltip />} isAnimationActive={false} cursor={{ fill: "rgba(0,0,0,0.05)", stroke: "none" }} />
-                  <Legend content={<ChartLegend />} />
-                  <Area type="monotone" dataKey="laborableTrips" name="Laborable" stroke={CHART_COLORS.laborable} fill="url(#gLab)" fillOpacity={1} strokeWidth={2} isAnimationActive={false} />
-                  <Area type="monotone" dataKey="festivoTrips" name="Festivo" stroke={CHART_COLORS.festivo} fill="url(#gFes)" fillOpacity={1} strokeWidth={2} isAnimationActive={false} />
-                  <Area type="monotone" dataKey="capitalInboundLaborable" name="Entrada capital (laborable)" stroke={CHART_COLORS.capital} fill="none" strokeWidth={1.5} strokeDasharray="4 3" isAnimationActive={false} />
-                  <Area type="monotone" dataKey="capitalInboundFestivo" name="Entrada capital (festivo)" stroke={CHART_COLORS.sage} fill="none" strokeWidth={1.5} strokeDasharray="2 3" isAnimationActive={false} />
-                </AreaChart>
-              </ResponsiveContainer>
-            )}
-          </ChartCard>
+        {/* Paneles secundarios bajo demanda */}
+        <div className="mt-8 mb-4 rounded-xl border border-border bg-card/60 p-4 print:border-0 print:p-0">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2 className="font-display text-[19px] font-bold">Paneles secundarios</h2>
+              <p className="text-[13px] text-muted-foreground">
+                Abre vistas detalladas para profundizar en entradas a la capital, perfil horario, tabla municipal o pipeline técnico.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 print:hidden">
+              {(
+                [
+                  { id: "metricas", label: "Métricas detalladas" },
+                  { id: "comparativa", label: "Laborable vs. festivo" },
+                  { id: "tabla", label: "Tabla de municipios" },
+                  { id: "pipeline", label: "Pipeline MITMA + DERA" },
+                ] as const
+              ).map((tab) => {
+                const active = secondaryTab === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    type="button"
+                    onClick={() => setSecondaryTab((cur) => (cur === tab.id ? "none" : tab.id))}
+                    className={`px-3 py-1.5 rounded-lg text-[13px] font-medium border transition-colors ${
+                      active
+                        ? "bg-primary text-primary-foreground border-primary"
+                        : "bg-background text-foreground border-border hover:bg-accent"
+                    }`}
+                  >
+                    {tab.label}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
 
-          <ChartCard title="Movilidad por comarca" desc="Viajes intermunicipales generados" action={<CsvButton data={comarcas} filename={`movilidad-comarca-${province}.csv`} show={!cLoading} isDark={isDark} />}>
-            {cLoading ? <Skeleton className="w-full h-[320px]" /> : compQ.isError ? <ErrorBox onRetry={() => compQ.refetch()} /> : (
-              <ResponsiveContainer width="100%" height={Math.max(320, comarcas.length * 34 + 50)} debounce={0}>
-                <BarChart data={comarcas} layout="vertical" margin={{ left: 4, right: 12 }}>
-                  <CartesianGrid strokeDasharray="3 3" stroke={gridColor} horizontal={false} />
-                  <XAxis type="number" tickFormatter={(v) => cf.format(v)} tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
-                  <YAxis type="category" dataKey="comarca" width={140} tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
-                  <Tooltip content={<ChartTooltip />} isAnimationActive={false} cursor={false} />
-                  <Legend content={<ChartLegend />} />
-                  <Bar dataKey="laborableTrips" name="Laborable" fill={CHART_COLORS.laborable} fillOpacity={0.85} activeBar={{ fillOpacity: 1 }} isAnimationActive={false} radius={[0, 2, 2, 0]} />
-                  <Bar dataKey="festivoTrips" name="Festivo" fill={CHART_COLORS.festivo} fillOpacity={0.85} activeBar={{ fillOpacity: 1 }} isAnimationActive={false} radius={[0, 2, 2, 0]} />
-                </BarChart>
-              </ResponsiveContainer>
-            )}
-          </ChartCard>
-
-          <ChartCard title="Distribución por distancia" desc="Viajes según tramo de distancia recorrida" action={<CsvButton data={distances} filename={`distribucion-distancia-${province}.csv`} show={!cLoading} isDark={isDark} />}>
-            {cLoading ? <Skeleton className="w-full h-[320px]" /> : compQ.isError ? <ErrorBox onRetry={() => compQ.refetch()} /> : (
-              <ResponsiveContainer width="100%" height={320} debounce={0}>
-                <BarChart data={distances}>
-                  <CartesianGrid strokeDasharray="3 3" stroke={gridColor} vertical={false} />
-                  <XAxis dataKey="bucket" tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
-                  <YAxis tickFormatter={(v) => cf.format(v)} tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
-                  <Tooltip content={<ChartTooltip />} isAnimationActive={false} cursor={false} />
-                  <Legend content={<ChartLegend />} />
-                  <Bar dataKey="laborableTrips" name="Laborable" fill={CHART_COLORS.laborable} fillOpacity={0.85} activeBar={{ fillOpacity: 1 }} isAnimationActive={false} radius={[2, 2, 0, 0]} />
-                  <Bar dataKey="festivoTrips" name="Festivo" fill={CHART_COLORS.festivo} fillOpacity={0.85} activeBar={{ fillOpacity: 1 }} isAnimationActive={false} radius={[2, 2, 0, 0]} />
-                </BarChart>
-              </ResponsiveContainer>
-            )}
-          </ChartCard>
-        </div>
-
-        {/* Table */}
-        <div className="flex items-baseline gap-3 mt-8 mb-3">
-          <h2 className="font-display text-[22px] font-bold">Pueblos dormitorio</h2>
-          {townsQ.data && (
-            <span className="text-[13px] text-muted-foreground">
-              <b style={{ color: CHART_COLORS.capital }}>{townsQ.data.dormitoryCount}</b> de {townsQ.data.totalEvaluated} municipios evaluados con umbral {townsQ.data.threshold}%
-            </span>
-          )}
-        </div>
-        <ChartCard
-          className="mb-4"
-          title="Indicadores municipales"
-          desc="Tabla completa ordenable con geometría DERA y métricas MITMA"
-          action={<CsvButton data={townsCsv} filename={`municipios-${province}-${dayType}.csv`} show={!tLoading} isDark={isDark} />}
-        >
-          {tLoading ? (
-            <div className="space-y-2"><Skeleton className="h-8 w-64" /><Skeleton className="h-10 w-full" />{[...Array(8)].map((_, i) => <Skeleton key={i} className="h-8 w-full" />)}</div>
-          ) : townsQ.isError ? <ErrorBox onRetry={() => townsQ.refetch()} /> : (
-            <TownsTable data={towns} />
-          )}
-        </ChartCard>
-
-        {/* Pipeline */}
-        <ChartCard
-          title="Pipeline Python (MITMA + DERA)"
-          desc="Proceso ETL que alimenta este observatorio"
-          action={<CsvButton data={pipe?.steps ?? []} filename="pipeline-etl.csv" show={!pLoading} isDark={isDark} />}
-        >
-          {pLoading ? (
-            <div className="grid md:grid-cols-3 gap-4"><Skeleton className="h-40" /><Skeleton className="h-40 md:col-span-2" /></div>
-          ) : pipeQ.isError || !pipe ? <ErrorBox onRetry={() => pipeQ.refetch()} /> : (
-            <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
-              <dl className="md:col-span-2 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2.5 text-[13px]">
-                <dt className="text-muted-foreground flex items-center gap-1.5"><FileCode2 className="w-3.5 h-3.5" />Python</dt><dd className="tnum">{pipe.pythonVersion}</dd>
-                <dt className="text-muted-foreground flex items-center gap-1.5"><Database className="w-3.5 h-3.5" />Dataset MITMA</dt><dd>{pipe.mitmaDataset}</dd>
-                <dt className="text-muted-foreground flex items-center gap-1.5"><Layers className="w-3.5 h-3.5" />Capa DERA</dt><dd>{pipe.deraLayer}</dd>
-                <dt className="text-muted-foreground">Provincias</dt><dd>{pipe.provincesCovered.join(", ")}</dd>
-                <dt className="text-muted-foreground">Registros</dt><dd className="tnum font-semibold">{nf.format(pipe.totalRecordsProcessed)}</dd>
-                <dt className="text-muted-foreground">Generado</dt><dd className="tnum">{new Date(pipe.generatedAt).toLocaleString("es-ES")}</dd>
-                <dt className="text-muted-foreground">Script ETL</dt><dd><code className="tnum text-[12px] px-1.5 py-0.5 rounded bg-muted">{pipe.scriptPath}</code></dd>
-                <dt className="text-muted-foreground">Streamlit</dt><dd><code className="tnum text-[12px] px-1.5 py-0.5 rounded bg-muted">streamlit run {pipe.streamlitPath}</code></dd>
-              </dl>
-              <ol className="md:col-span-3 relative">
-                {pipe.steps.map((s, i) => {
-                  const ok = /ok|complet|success|done/i.test(s.status);
-                  return (
-                    <li key={s.id} className="relative pl-8 pb-4 last:pb-0">
-                      {i < pipe.steps.length - 1 && <span className="absolute left-[9px] top-5 bottom-0 w-px bg-border" />}
-                      <span className="absolute left-0 top-0.5">
-                        {ok ? <CheckCircle2 className="w-[19px] h-[19px]" style={{ color: CHART_COLORS.sage }} /> : <Circle className="w-[19px] h-[19px] text-muted-foreground" />}
-                      </span>
-                      <div className="flex flex-wrap items-baseline justify-between gap-2">
-                        <span className="text-[13px] font-medium">{s.name}</span>
-                        <span className="tnum text-[12px] text-muted-foreground">{nf.format(s.records)} registros</span>
-                      </div>
-                      <div className="flex items-center gap-2 mt-0.5 text-[12px] text-muted-foreground">
-                        <Workflow className="w-3 h-3" /> {s.tool}
-                        <span className="px-1.5 rounded text-[11px] font-medium" style={{ background: ok ? "rgba(78,125,116,0.14)" : "rgba(127,127,127,0.14)", color: ok ? CHART_COLORS.sage : undefined }}>{s.status}</span>
-                      </div>
-                    </li>
-                  );
-                })}
-              </ol>
+          {secondaryTab === "metricas" && (
+            <div className="grid grid-cols-2 lg:grid-cols-5 gap-3 mt-4 pt-4 border-t border-border">
+              <Kpi delay={0} loading={sLoading} label="Viajes totales" value={summary ? cf.format(summary.totalTrips) : "--"} sub="Incluye movilidad interna" />
+              <Kpi delay={40} loading={sLoading} label={`Entrada a ${capitalName}`} value={summary ? cf.format(summary.capitalInboundTrips) : "--"} sub="Viajes con destino capital" />
+              <Kpi delay={80} loading={sLoading} label={`Salida de ${capitalName}`} value={summary ? cf.format(summary.capitalOutboundTrips) : "--"} sub="Viajes con origen capital" />
+              <Kpi delay={120} loading={sLoading} label="Distancia media" value={summary ? `${summary.avgDistanceKm.toFixed(1)} km` : "--"} sub="Por viaje intermunicipal" />
+              <Kpi delay={160} loading={sLoading} tone="festivo" label="Hora punta" value={summary?.peakHour ?? "--"} sub="Franja de mayor actividad" />
             </div>
           )}
-        </ChartCard>
+
+          {secondaryTab === "comparativa" && (
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 mt-4 pt-4 border-t border-border">
+              <ChartCard
+                className="lg:col-span-2"
+                title="Perfil horario de 24 horas"
+                desc="Viajes por hora y entradas a la capital"
+                action={<CsvButton data={hourly} filename={`perfil-horario-${province}.csv`} show={!cLoading} isDark={isDark} />}
+              >
+                {cLoading ? <Skeleton className="w-full h-[300px]" /> : compQ.isError ? <ErrorBox onRetry={() => compQ.refetch()} /> : (
+                  <ResponsiveContainer width="100%" height={300} debounce={0}>
+                    <AreaChart data={hourly}>
+                      <defs>
+                        <linearGradient id="gLab" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stopColor={CHART_COLORS.laborable} stopOpacity={0.45} />
+                          <stop offset="100%" stopColor={CHART_COLORS.laborable} stopOpacity={0.03} />
+                        </linearGradient>
+                        <linearGradient id="gFes" x1="0" y1="0" x2="0" y2="1">
+                          <stop offset="0%" stopColor={CHART_COLORS.festivo} stopOpacity={0.45} />
+                          <stop offset="100%" stopColor={CHART_COLORS.festivo} stopOpacity={0.03} />
+                        </linearGradient>
+                      </defs>
+                      <CartesianGrid strokeDasharray="3 3" stroke={gridColor} />
+                      <XAxis dataKey="hour" tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
+                      <YAxis tickFormatter={(v) => cf.format(v)} tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
+                      <Tooltip content={<ChartTooltip />} isAnimationActive={false} cursor={{ fill: "rgba(0,0,0,0.05)", stroke: "none" }} />
+                      <Legend content={<ChartLegend />} />
+                      <Area type="monotone" dataKey="laborableTrips" name="Laborable" stroke={CHART_COLORS.laborable} fill="url(#gLab)" fillOpacity={1} strokeWidth={2} isAnimationActive={false} />
+                      <Area type="monotone" dataKey="festivoTrips" name="Festivo" stroke={CHART_COLORS.festivo} fill="url(#gFes)" fillOpacity={1} strokeWidth={2} isAnimationActive={false} />
+                      <Area type="monotone" dataKey="capitalInboundLaborable" name="Entrada capital (laborable)" stroke={CHART_COLORS.capital} fill="none" strokeWidth={1.5} strokeDasharray="4 3" isAnimationActive={false} />
+                      <Area type="monotone" dataKey="capitalInboundFestivo" name="Entrada capital (festivo)" stroke={CHART_COLORS.sage} fill="none" strokeWidth={1.5} strokeDasharray="2 3" isAnimationActive={false} />
+                    </AreaChart>
+                  </ResponsiveContainer>
+                )}
+              </ChartCard>
+
+              <ChartCard title="Movilidad por comarca" desc="Viajes intermunicipales generados" action={<CsvButton data={comarcas} filename={`movilidad-comarca-${province}.csv`} show={!cLoading} isDark={isDark} />}>
+                {cLoading ? <Skeleton className="w-full h-[320px]" /> : compQ.isError ? <ErrorBox onRetry={() => compQ.refetch()} /> : (
+                  <ResponsiveContainer width="100%" height={Math.max(320, comarcas.length * 34 + 50)} debounce={0}>
+                    <BarChart data={comarcas} layout="vertical" margin={{ left: 4, right: 12 }}>
+                      <CartesianGrid strokeDasharray="3 3" stroke={gridColor} horizontal={false} />
+                      <XAxis type="number" tickFormatter={(v) => cf.format(v)} tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
+                      <YAxis type="category" dataKey="comarca" width={140} tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
+                      <Tooltip content={<ChartTooltip />} isAnimationActive={false} cursor={false} />
+                      <Legend content={<ChartLegend />} />
+                      <Bar dataKey="laborableTrips" name="Laborable" fill={CHART_COLORS.laborable} fillOpacity={0.85} activeBar={{ fillOpacity: 1 }} isAnimationActive={false} radius={[0, 2, 2, 0]} />
+                      <Bar dataKey="festivoTrips" name="Festivo" fill={CHART_COLORS.festivo} fillOpacity={0.85} activeBar={{ fillOpacity: 1 }} isAnimationActive={false} radius={[0, 2, 2, 0]} />
+                    </BarChart>
+                  </ResponsiveContainer>
+                )}
+              </ChartCard>
+
+              <ChartCard title="Distribución por distancia" desc="Viajes según tramo de distancia recorrida" action={<CsvButton data={distances} filename={`distribucion-distancia-${province}.csv`} show={!cLoading} isDark={isDark} />}>
+                {cLoading ? <Skeleton className="w-full h-[320px]" /> : compQ.isError ? <ErrorBox onRetry={() => compQ.refetch()} /> : (
+                  <ResponsiveContainer width="100%" height={320} debounce={0}>
+                    <BarChart data={distances}>
+                      <CartesianGrid strokeDasharray="3 3" stroke={gridColor} vertical={false} />
+                      <XAxis dataKey="bucket" tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
+                      <YAxis tickFormatter={(v) => cf.format(v)} tick={{ fontSize: 12, fill: tickColor }} stroke={tickColor} />
+                      <Tooltip content={<ChartTooltip />} isAnimationActive={false} cursor={false} />
+                      <Legend content={<ChartLegend />} />
+                      <Bar dataKey="laborableTrips" name="Laborable" fill={CHART_COLORS.laborable} fillOpacity={0.85} activeBar={{ fillOpacity: 1 }} isAnimationActive={false} radius={[2, 2, 0, 0]} />
+                      <Bar dataKey="festivoTrips" name="Festivo" fill={CHART_COLORS.festivo} fillOpacity={0.85} activeBar={{ fillOpacity: 1 }} isAnimationActive={false} radius={[2, 2, 0, 0]} />
+                    </BarChart>
+                  </ResponsiveContainer>
+                )}
+              </ChartCard>
+            </div>
+          )}
+
+          {secondaryTab === "tabla" && (
+            <div className="mt-4 pt-4 border-t border-border">
+              <ChartCard
+                title="Indicadores municipales"
+                desc="Tabla completa ordenable con geometría DERA y métricas MITMA"
+                action={<CsvButton data={townsCsv} filename={`municipios-${province}-${dayType}.csv`} show={!tLoading} isDark={isDark} />}
+              >
+                {tLoading ? (
+                  <div className="space-y-2"><Skeleton className="h-8 w-64" /><Skeleton className="h-10 w-full" />{[...Array(8)].map((_, i) => <Skeleton key={i} className="h-8 w-full" />)}</div>
+                ) : townsQ.isError ? <ErrorBox onRetry={() => townsQ.refetch()} /> : (
+                  <TownsTable data={towns} />
+                )}
+              </ChartCard>
+            </div>
+          )}
+
+          {secondaryTab === "pipeline" && (
+            <div className="mt-4 pt-4 border-t border-border">
+              <ChartCard
+                title="Pipeline Python (MITMA + DERA)"
+                desc="Proceso ETL que alimenta EcoMove Andalucía"
+                action={<CsvButton data={pipe?.steps ?? []} filename="pipeline-etl.csv" show={!pLoading} isDark={isDark} />}
+              >
+                {pLoading ? (
+                  <div className="grid md:grid-cols-3 gap-4"><Skeleton className="h-40" /><Skeleton className="h-40 md:col-span-2" /></div>
+                ) : pipeQ.isError || !pipe ? <ErrorBox onRetry={() => pipeQ.refetch()} /> : (
+                  <div className="grid grid-cols-1 md:grid-cols-5 gap-6">
+                    <dl className="md:col-span-2 grid grid-cols-[auto_1fr] gap-x-4 gap-y-2.5 text-[13px]">
+                      <dt className="text-muted-foreground flex items-center gap-1.5"><FileCode2 className="w-3.5 h-3.5" />Python</dt><dd className="tnum">{pipe.pythonVersion}</dd>
+                      <dt className="text-muted-foreground flex items-center gap-1.5"><Database className="w-3.5 h-3.5" />Dataset MITMA</dt><dd>{pipe.mitmaDataset}</dd>
+                      <dt className="text-muted-foreground flex items-center gap-1.5"><Layers className="w-3.5 h-3.5" />Capa DERA</dt><dd>{pipe.deraLayer}</dd>
+                      <dt className="text-muted-foreground">Provincias</dt><dd>{pipe.provincesCovered.join(", ")}</dd>
+                      <dt className="text-muted-foreground">Registros</dt><dd className="tnum font-semibold">{nf.format(pipe.totalRecordsProcessed)}</dd>
+                      <dt className="text-muted-foreground">Generado</dt><dd className="tnum">{new Date(pipe.generatedAt).toLocaleString("es-ES")}</dd>
+                      <dt className="text-muted-foreground">Script ETL</dt><dd><code className="tnum text-[12px] px-1.5 py-0.5 rounded bg-muted">{pipe.scriptPath}</code></dd>
+                      <dt className="text-muted-foreground">Streamlit</dt><dd><code className="tnum text-[12px] px-1.5 py-0.5 rounded bg-muted">streamlit run {pipe.streamlitPath}</code></dd>
+                    </dl>
+                    <ol className="md:col-span-3 relative">
+                      {pipe.steps.map((s, i) => {
+                        const ok = /ok|complet|success|done/i.test(s.status);
+                        return (
+                          <li key={s.id} className="relative pl-8 pb-4 last:pb-0">
+                            {i < pipe.steps.length - 1 && <span className="absolute left-[9px] top-5 bottom-0 w-px bg-border" />}
+                            <span className="absolute left-0 top-0.5">
+                              {ok ? <CheckCircle2 className="w-[19px] h-[19px]" style={{ color: CHART_COLORS.sage }} /> : <Circle className="w-[19px] h-[19px] text-muted-foreground" />}
+                            </span>
+                            <div className="flex flex-wrap items-baseline justify-between gap-2">
+                              <span className="text-[13px] font-medium">{s.name}</span>
+                              <span className="tnum text-[12px] text-muted-foreground">{nf.format(s.records)} registros</span>
+                            </div>
+                            <div className="flex items-center gap-2 mt-0.5 text-[12px] text-muted-foreground">
+                              <Workflow className="w-3 h-3" /> {s.tool}
+                              <span className="px-1.5 rounded text-[11px] font-medium" style={{ background: ok ? "rgba(78,125,116,0.14)" : "rgba(127,127,127,0.14)", color: ok ? CHART_COLORS.sage : undefined }}>{s.status}</span>
+                            </div>
+                          </li>
+                        );
+                      })}
+                    </ol>
+                  </div>
+                )}
+              </ChartCard>
+            </div>
+          )}
+        </div>
 
         <p className="text-[11px] text-muted-foreground mt-6 text-center">
-          Datos: Ministerio de Transportes y Movilidad Sostenible (MITMA) · Datos Espaciales de Referencia de Andalucía (DERA, IECA). Cartografía base © OpenStreetMap, CARTO.
+          EcoMove Andalucía · Datos: Ministerio de Transportes y Movilidad Sostenible (MITMA) · Datos Espaciales de Referencia de Andalucía (DERA, IECA). Cartografía base © OpenStreetMap.
         </p>
       </div>
     </div>
